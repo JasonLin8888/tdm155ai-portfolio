@@ -5,8 +5,8 @@ import { CardGrid, Resources, VideoFrame } from "../components/Blocks.jsx";
 import { SiteFooter, SiteHeader } from "../components/Chrome.jsx";
 import Markdown from "../components/Markdown.jsx";
 
-// Every file and folder in content/, at the same path (see lib/content.mjs), built ahead of time.
-export const dynamicParams = false;
+// Every file and folder in content/, at the same path (see lib/content.mjs), built ahead of time. A new file shows up
+// in `pnpm dev` without a restart.
 
 export async function generateStaticParams() {
   return (await getEntries()).map((entry) => ({ slug: entry.slug.split("/") }));
