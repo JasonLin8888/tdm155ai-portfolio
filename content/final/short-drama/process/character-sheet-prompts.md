@@ -39,8 +39,16 @@ cartoon, anime, illustration, 3D render, plastic skin, airbrushed, extra fingers
 
 ## 4. Vanessa Hayes
 
+Revised on December 9: no sword, no fantasy costume, and new expressions, to keep her away from D&D and stereotypical medieval action.
+
 ```
-27-year-old woman, 5'9", strong athletic build, long chestnut hair half swept back, hazel eyes, strong brows, calm direct gaze. Ivory high-neck blouse, fitted dark slate waistcoat, high-waisted tailored trousers, knee-high flat black leather boots, long white-and-grey coat with tiger-stripe lining, a sword in a plain scabbard at her hip, practical and fully covered. Expressions: decisive neutral, loud warm laugh, soft and sincere.
+27-year-old woman, 5'9", strong athletic build, long chestnut hair half swept back, hazel eyes, strong brows. Modern luxury power-dressing: ivory double-breasted tailored blazer with sharp structured shoulders over a fitted black turtleneck, high-waisted wide-leg slate wool trousers, sleek flat black leather ankle boots, a long charcoal wool coat draped over her shoulders, a brushed white-gold cuff with a subtle tiger-stripe engraving and matching stacked rings. Contemporary city fashion, like a luxury brand's winter campaign. Expressions: confident half-smile, focused sharp gaze, amused raised eyebrow.
+```
+
+Add to her negative prompt:
+
+```
+Avoid: swords, weapons, armor, capes, corsets, medieval or fantasy costume, revealing clothing.
 ```
 
 ## 5. The mascot
