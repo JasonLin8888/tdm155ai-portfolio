@@ -39,10 +39,10 @@ cartoon, anime, illustration, 3D render, plastic skin, airbrushed, extra fingers
 
 ## 4. Vanessa Hayes
 
-Revised on December 9: no sword, no fantasy costume, and new expressions, to keep her away from D&D and stereotypical medieval action. I then made her 24 and 6', with stylish long dirty blonde hair and enticing grey-green eyes.
+Revised on December 9 over a few rounds: no sword or fantasy costume, to keep her away from D&D and stereotypical medieval action; then my edits (age 24, 6', dirty blonde hair, grey-green eyes); then softer styling so she reads as a love interest; then slimmer and younger.
 
 ```
-24-year-old woman, 6', athletic build, stylish long dirty blonde hair, enticing grey-green eyes, strong brows. Modern luxury power-dressing: ivory double-breasted tailored blazer with sharp structured shoulders over a fitted black turtleneck, high-waisted wide-leg slate wool trousers, sleek flat black leather ankle boots, a long charcoal wool coat draped over her shoulders, a brushed white-gold cuff with a subtle tiger-stripe engraving and matching stacked rings. Contemporary city fashion, like a luxury brand's winter campaign. Expressions: confident half-smile, focused sharp gaze, amused raised eyebrow.
+24-year-old woman with a youthful, fresh-faced look, 6', slim build, long dirty blonde hair in soft loose waves, enticing grey-green eyes, strong brows, natural glam makeup with a rosy flush and glossy lips. Modern luxury power-dressing: ivory double-breasted tailored blazer with sharp structured shoulders over an ivory silk blouse with a soft open collar, a fine gold necklace, high-waisted wide-leg slate wool trousers, sleek flat black leather ankle boots, a long charcoal wool coat draped over her shoulders, a brushed white-gold cuff with a subtle tiger-stripe engraving and matching stacked rings. Contemporary city fashion, like a luxury brand's winter campaign, warm golden soft-focus light. Expressions: confident half-smile, a fond soft smile looking just past the camera, caught mid-laugh.
 ```
 
 Add to her negative prompt:
