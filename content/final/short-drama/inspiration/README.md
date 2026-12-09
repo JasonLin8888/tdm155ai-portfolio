@@ -1,8 +1,14 @@
 ---
 title: Inspiration
+description: "The webtoons, anime, games and dramas behind the series, and the research I did with Claude."
 subtitle: What I studied
 order: 2
-status: Coming soon
+status: In progress
+author: Claude
 ---
 
-Coming soon.
+What I'm drawing on for the continuation, and the research I did with Claude on December 9, 2026. For the reels and shows I collected during the midterm, see the midterm's [Inspiration board](/midterm/inspiration/inspiration-board).
+
+1. **[What I read and watch](what-i-read-and-watch.md)**: the webtoons, anime, novels, games and real-life experiences behind the story.
+2. **[BL micro-dramas](bl-micro-dramas.md)**: why the BL dramas on DramaBox and Reels are so bingeable, and what to borrow.
+3. **[Protagonist powers](protagonist-powers.md)**: research into main-character powers across anime, manhwa, manhua and games, which led to Oliver's crafter magic.
