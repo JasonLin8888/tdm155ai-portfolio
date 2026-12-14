@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | Oliver is American, of British descent (not British) |
 | Dec 14 | Des is CGI in the video. The painterly anime image is only his design reference: it gets translated into a CGI sheet first, and only the CGI sheet is used for video |
 | Dec 14 | Oliver's prompt rewritten to describe his haircut and face exactly, matching his reference sheet |
 | Dec 14 | Grandpa is simply "Grandad" |
