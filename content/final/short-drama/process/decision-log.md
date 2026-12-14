@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | The mascot: Oliver finds it at his grandpa's countryside house, tied to a family heirloom that helps the underpowered hero grow stronger |
 | Dec 14 | The threat: the dungeons are changing, for an unknown reason. The mystery keeps viewers hooked |
 | Dec 14 | First round of character sheets generated in Higgsfield (Dec 9 prompts) |
 | Dec 14 | The season centers on the hunter academy, like *My Hero Academia*: school is where the romance grows, and missions take the cast into the city. A tournament can be one arc, not the main focus. (A tournament-centered season was suggested and rejected.) |
