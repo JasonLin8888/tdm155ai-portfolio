@@ -26,6 +26,16 @@ The sheet I keep using as Oliver's reference: the hairstyle I want, a messy, lay
 
 ![Oliver's reference sheet](_images/oliver-reference-sheet.jpg)
 
+## Des: reference vs. what Higgsfield made
+
+My reference for Des is a soft, painterly anime illustration: galaxy-blue fur with gold streaks, huge cyan eyes and long floppy ears.
+
+![Des, my reference](_images/des-reference.jpg)
+
+Higgsfield kept turning him into a 3D cartoon instead, with flat periwinkle fur, antlers, and one pose that became an ordinary cat. The cause was the prompt: it asked for a 3D animated style and antlers, which fought the reference image. The fix is a prompt that describes the reference's own art style.
+
+![What Higgsfield made instead](_images/des-higgsfield-mismatch.jpg)
+
 ## What this round taught me
 
 - **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.
