@@ -43,7 +43,7 @@ On December 9 the plan was different: Oliver had given up on a four-year crush, 
 
 ## Still open
 
-- The season's action plot. The shape is set: an academy story like *My Hero Academia*, where school is where the romance grows and missions take the cast into the city. A tournament can appear as one arc, but it isn't the main focus
+- The season's action plot. The shape is set: an academy story like *My Hero Academia*, where school is where the romance grows and missions take the cast into the city. A tournament can appear as one arc, but it isn't the main focus. The threat is decided: the dungeons are changing, and nobody knows why
 - The endgame love interest's name, personality and class
 - The narrator's and the fake-dating friend's names
 - Renaming Vanessa, and whether she stays in the triangle
