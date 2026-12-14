@@ -13,7 +13,7 @@ Not every good idea fits the story. These are the ones I liked most but cut.
 
 **Why I loved her:** she made the tropes fun instead of cringey. She could laugh at the clichés along with the audience, which was going to help skeptical viewers keep watching.
 
-**Why I cut her (December 14):** once the full season plot was drafted, the story already had a character doing her job. Des, the smug mascot, can comment on everything and tease the romance, and he's part of the action. Keeping both meant more characters, more voices and more screen time in a season of only about 30 minutes. Her best lines went to Des.
+**Cut on December 14,** after the first full season plot was drafted. In the draft, her commentary moved to Des, the smug mascot, who is already in every scene.
 
 ## Also set aside
 

@@ -1,6 +1,6 @@
 ---
 title: The story now
-description: "The love triangle, the narrator, and how the story changed between December 9 and 14."
+description: "The opening, the love triangle, and how the story changed between December 9 and 14."
 order: 4
 author: Claude
 ---

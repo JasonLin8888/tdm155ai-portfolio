@@ -12,7 +12,7 @@ How the midterm drama is turning into a full series, worked out in conversations
 1. **[What I want to fix](what-i-want-to-fix.md)**: everything I didn't like about the midterm trailer.
 2. **[The draft I threw out](the-draft-i-threw-out.md)**: Claude's *Spellbound Shift* concept, and why it didn't work for me.
 3. **[Who it's for](who-its-for.md)**: BL fans, plus guys who usually never watch BL, and why that makes the action matter.
-4. **[The story now](the-new-direction.md)**: the love triangle, the narrator, and how the story changed between December 9 and 14.
+4. **[The story now](the-new-direction.md)**: the opening, the love triangle, and how the story changed between December 9 and 14.
 5. **[The world](the-world.md)**: dungeons that arrived in 2012, Harvey the hunter academy, and a city built from my favorite cities.
 6. **[The cast](the-cast.md)**: Oliver the underdog, the endgame love interest, and a side cast built from my own "types".
 7. **[Ideas I let go](ideas-i-let-go.md)**: ideas I really liked but cut, starting with the narrator.
