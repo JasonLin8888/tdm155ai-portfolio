@@ -25,4 +25,4 @@ For BL fans alone, the action isn't strictly necessary. I'm keeping it because i
 3. **Start the romance as respect:** rivalry, fighting back to back, earning trust. By the time it turns romantic, viewers are already invested in both characters.
 4. **Make the endgame love interest someone guys want to be,** not just someone to date.
 5. **Hold back the romance signals early.** Soft-focus romance lighting and a romance-first title would filter out the viewers I most want to reach.
-6. **Let the narrator joke about the clichés** with the audience, so a skeptical viewer can laugh along instead of clicking away.
+6. **Let Des joke about the clichés** with the audience, so a skeptical viewer can laugh along instead of clicking away.

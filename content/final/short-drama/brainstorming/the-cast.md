@@ -15,7 +15,6 @@ The cast as of December 14, 2026.
 | **The endgame love interest** | Still unnamed. The guy Oliver ends up with |
 | **Adrian Ouyang** | The second male lead: Oliver's rival, then revealed as his childhood friend |
 | **The fake-dating friend** | A girl who helps Oliver out by pretending to date him. Still to be created |
-| **The narrator** | Knows everyone's secrets and predicts every twist. Still to be named |
 | **Vanessa Hayes** | Guild master. Her name will change, and her role may change now that the fake-dating friend exists |
 | **Grandad** | Oliver's dad's dad, called simply "Grandad". Alive, and the warm, kind, fairy-tale grandfather from storybooks. He supported Oliver's drawing when his parents didn't, and his house in the English-style countryside (stone cottages, dry-stone walls, rolling hills) is Oliver's place of peace and comfort. Killing him off felt like a cheap way out |
 | **Oliver's parents** | Good parents, on purpose, to avoid the bad-parents trope. They weren't behind his drawing, but they aren't villains |

@@ -26,9 +26,9 @@ Season 1 is built around the love triangle; everything else supports it. It's an
 
 Romance tropes I like: slow burn, childhood friends, rivals to lovers, forced proximity, fake dating and second-male-lead syndrome. My favorite planned scene is jealousy at a party, then carrying someone home drunk.
 
-## The narrator
+## The narrator (cut)
 
-A female narrator who is an active character and sees everything. Her "system" lets her know everyone's secrets. She's witty, sassy and brutally honest, says what everyone is thinking, and keeps predicting the twists because she knows the tropes. Her thought-voice sounds different from her speaking voice.
+I planned a narrator with a system that told her everyone's secrets, but I cut her on December 14. See [Ideas I let go](ideas-i-let-go.md).
 
 ## What the series is saying
 
@@ -53,6 +53,6 @@ On December 9 the plan was different: Oliver had given up on a four-year crush, 
 
 - The season's action plot. The shape is set: an academy story like *My Hero Academia*, where school is where the romance grows and missions take the cast into the city. A tournament can appear as one arc, but it isn't the main focus. The threat is decided: the dungeons are changing, and nobody knows why
 - The endgame love interest's name, personality and class
-- The narrator's and the fake-dating friend's names
+- The fake-dating friend's name
 - Renaming Vanessa, and whether she stays in the triangle
 - The title. The current shortlist ("I'm Just the Blockmate in His Love Triangle") leads with romance, which may work against the plan above

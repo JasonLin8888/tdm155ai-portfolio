@@ -21,7 +21,6 @@ Guys who don't watch BL, and a middle-aged classmate who may not know romance tr
 | Every job gives a power | The team with roles: *Ocean's Eleven*, the Avengers |
 | Twins who tag-team with elements | Tag-team wrestling, the Weasley twins |
 | The mascot's true-power reveal | Toothless, Grogu, a Pokémon evolving |
-| A narrator who knows everyone's secrets | *Gossip Girl* meets Deadpool's sarcastic commentary |
 | Dance as spellcasting (still deciding) | Dance battles: *Step Up* |
 
 Claude suggested building the season around a guild draft tournament. I turned that down: I want the story centered on the hunter academy, like *My Hero Academia*, a shounen action series where a tournament is one arc but not the main focus. School is where the romance develops, and missions take the characters into the city together.
