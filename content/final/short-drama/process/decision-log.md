@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | The mascot's full name is Pygmalion Momus Ardesmonde, nicknamed Des. He's introduced as Des, and the full name comes with his true-power reveal |
 | Dec 14 | Visual style: people and places extremely realistic; the mascot and fantastical elements in a CGI or animated style |
 | Dec 14 | The mascot should be introduced by a nickname taken from his full name |
 | Dec 14 | Place names kept from the draft map: Avalen, Larkhaven, Harvey, Little Ashby in the Ashdown Wolds, Varenholt and the Ironspine Mountains, Montrécy, the Castellan Isles. One unnamed continent; no map shown in the drama |
@@ -17,13 +18,13 @@ Every decision about the series, newest first. This page is updated as I work.
 | Dec 14 | Julian stays as a playboy side character; Corvin stays as a foreign student of European descent from Varenholt |
 | Dec 14 | The world has multiple countries and continents, and needs a map |
 | Dec 14 | Grandpa (Oliver's dad's dad) lives in the English-style countryside |
-| Dec 14 | Mo's full name will end in Ardesmonde or Desmondriel |
+| Dec 14 | The mascot's full name will end in Ardesmonde or Desmondriel |
 | Dec 14 | Names and setting stay Western for an English-speaking audience. I'm borrowing techniques from the Chinese short-drama industry (duanju), with Chinese elements kept light and tied to Chinese characters like Adrian |
-| Dec 14 | Mo's full name will be a Western name |
+| Dec 14 | The mascot's full name will be a Western name |
 | Dec 14 | The story starts with Oliver finding the mascot at his grandpa's house, his place of peace, because Grandpa supported his drawing when his parents didn't |
 | Dec 14 | Grandpa is alive (his death felt like a cheap way out), and Oliver's parents are good parents, avoiding the bad-parents trope |
-| Dec 14 | The mascot is named Mo (Chinese for ink). His full name is revealed with his true power |
-| Dec 14 | Episode 1: a dungeon appears near Grandpa's house where none should exist, and Oliver forms the contract with Mo to protect him |
+| Dec 14 | The mascot is nicknamed Mo, Chinese for ink (later replaced by Des) |
+| Dec 14 | Episode 1: a dungeon appears near Grandpa's house where none should exist, and Oliver forms the contract with the mascot to protect him |
 | Dec 14 | Oliver is a crafter first: he draws objects to life, then unlocks creatures. He starts the story with a contract with the mascot and grows his collection over time |
 | Dec 14 | The goth spell painter becomes a tattoo artist: inscriptions give permanent buffs at a heavy cost in time, magic and pain |
 | Dec 14 | The mascot: Oliver finds it at his grandpa's countryside house, tied to a family heirloom that helps the underpowered hero grow stronger |

@@ -21,7 +21,7 @@ The cast as of December 14, 2026.
 | **Oliver's parents** | Good parents, on purpose, to avoid the bad-parents trope. They weren't behind his drawing, but they aren't villains |
 | **Julian Marchetti** | Side character: the playboy |
 | **Corvin Hale** | Side character: a foreign student of European descent from the neighboring country, Varenholt |
-| **The mascot** | A small creature with a huge true-power reveal. Oliver finds it at his grandpa's house in the countryside, tied to a family heirloom that helps him grow stronger, which also gives him a close bond with his grandparent. Everyone calls him **Mo**. His grand full name, revealed along with his true power, will end in Ardesmonde or Desmondriel; his first name is still undecided |
+| **The mascot** | A small creature with a huge true-power reveal. Oliver finds it at his grandpa's house in the countryside, tied to a family heirloom that helps him grow stronger, which also gives him a close bond with his grandparent. Everyone calls him **Des**. His full name, revealed along with his true power, is **Pygmalion Momus Ardesmonde**: Pygmalion, the artist in Ovid whose sculpture came to life (like Oliver's drawings), and Momus, the Greek god of mockery (he's smug) |
 
 ## The endgame love interest
 
