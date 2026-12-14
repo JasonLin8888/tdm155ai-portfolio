@@ -32,7 +32,7 @@ My reference for Des is a soft, painterly anime illustration: galaxy-blue fur wi
 
 ![Des, my reference](_images/des-reference.jpg)
 
-Higgsfield kept turning him into a 3D cartoon instead, with flat periwinkle fur, antlers, and one pose that became an ordinary cat. The cause was the prompt: it didn't describe his actual colors and details, and it asked for antlers, so it fought the reference image. I still want Des to be CGI in the video, so the plan is to translate the 2D design into a CGI sheet first, describing every detail of the painting, and then use only that CGI sheet for video.
+Higgsfield kept turning him into a 3D cartoon instead, with flat periwinkle fur, antlers, and one pose that became an ordinary cat. The cause was the prompt: it didn't describe his actual colors and details, and it asked for antlers, so it fought the reference image. I tried translating him into CGI, but I didn't like the CGI version, so Des stays in the 2D painterly style of my reference. It fits the story: he was summoned from Grandad's sketchbook, so he looks like a living painting next to the real world.
 
 ![What Higgsfield made instead](_images/des-higgsfield-mismatch.jpg)
 
