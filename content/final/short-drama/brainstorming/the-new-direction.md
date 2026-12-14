@@ -9,7 +9,7 @@ Where the story stands on December 14, 2026. Anything still undecided is marked.
 
 ## How it starts
 
-The story opens with Oliver going back to his grandpa's house in the countryside, the place where he feels at peace, because Grandpa supported his drawing when his parents didn't. There he finds the mascot, tied to a family heirloom, and forms a contract with it.
+The story opens with Oliver going back to his grandpa's house in the countryside, the place where he feels at peace, because Grandpa supported his drawing when his parents didn't. There he finds the mascot, Mo, tied to a family heirloom. Then a dungeon appears near the house where none should exist, the first clue that the dungeons are changing, and Oliver forms a contract with Mo to protect his grandpa. Episode 1 goes from peace to danger to the bond, so it still opens with action.
 
 ## The love triangle
 

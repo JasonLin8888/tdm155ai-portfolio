@@ -19,7 +19,7 @@ The cast as of December 14, 2026.
 | **Vanessa Hayes** | Guild master. Her name will change, and her role may change now that the fake-dating friend exists |
 | **Grandpa** | Alive. He supported Oliver's drawing when his parents didn't, and his countryside house is Oliver's place of peace and comfort. Killing him off felt like a cheap way out |
 | **Oliver's parents** | Good parents, on purpose, to avoid the bad-parents trope. They weren't behind his drawing, but they aren't villains |
-| **The mascot** | A small creature with a huge true-power reveal. Oliver finds it at his grandpa's house in the countryside, tied to a family heirloom that helps him grow stronger, which also gives him a close bond with his grandparent. Its name, *Mio*, may change |
+| **The mascot** | A small creature with a huge true-power reveal. Oliver finds it at his grandpa's house in the countryside, tied to a family heirloom that helps him grow stronger, which also gives him a close bond with his grandparent. Named **Mo** (Chinese for ink, 墨). His grand full name is revealed along with his true power |
 
 ## The endgame love interest
 

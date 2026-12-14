@@ -11,7 +11,8 @@ Every decision about the series, newest first. This page is updated as I work.
 | --- | --- |
 | Dec 14 | The story starts with Oliver finding the mascot at his grandpa's house, his place of peace, because Grandpa supported his drawing when his parents didn't |
 | Dec 14 | Grandpa is alive (his death felt like a cheap way out), and Oliver's parents are good parents, avoiding the bad-parents trope |
-| Dec 14 | The mascot needs a new name |
+| Dec 14 | The mascot is named Mo (Chinese for ink). His full name is revealed with his true power |
+| Dec 14 | Episode 1: a dungeon appears near Grandpa's house where none should exist, and Oliver forms the contract with Mo to protect him |
 | Dec 14 | Oliver is a crafter first: he draws objects to life, then unlocks creatures. He starts the story with a contract with the mascot and grows his collection over time |
 | Dec 14 | The goth spell painter becomes a tattoo artist: inscriptions give permanent buffs at a heavy cost in time, magic and pain |
 | Dec 14 | The mascot: Oliver finds it at his grandpa's countryside house, tied to a family heirloom that helps the underpowered hero grow stronger |
