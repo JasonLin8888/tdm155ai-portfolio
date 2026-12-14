@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | Grandpa's look: the warm, kind, nostalgic fairy-tale grandfather |
 | Dec 14 | The heirloom is Grandpa's sketchbook. A contract falls out, Oliver cuts himself on the old chest, and his blood on the contract summons Des |
 | Dec 14 | How the dungeons are changing: monster levels are rising and dungeon breaks happen more often, as in action manhwa |
 | Dec 14 | The mascot's full name is Pygmalion Momus Ardesmonde, nicknamed Des. He's introduced as Des, and the full name comes with his true-power reveal |
