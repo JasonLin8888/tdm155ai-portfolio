@@ -91,12 +91,18 @@ export default function Markdown({ doc }) {
       remarkPlugins={[remarkGfm]}
       rehypePlugins={[rehypeSlug, rehypeSections]}
       components={{
-        a: ({ href, children }) => {
+        // [Label](https://… "button") on a line of its own: a large call-to-action button.
+        a: ({ href, title, children }) => {
           // A relative link to a file beside the document (a PDF, an image) opens the file itself.
           const file = typeof href === "string" && /\.(?:pdf|png|jpe?g|gif|webp|svg|mp3|m4a|wav)(?:[?#]|$)/i.test(href);
           const resolved = file ? resolveMediaSrc(href, dir) : resolveMarkdownHref(href, dir);
           const external = /^https?:\/\//i.test(resolved);
-          return <a href={resolved} {...(external ? { target: "_blank", rel: "noreferrer" } : {})}>{children}</a>;
+          const button = title === "button";
+          return (
+            <a href={resolved} className={button ? "markdown-button" : undefined} title={button ? undefined : title} {...(external ? { target: "_blank", rel: "noreferrer" } : {})}>
+              {children}{button && external && <span aria-hidden="true"> ↗</span>}
+            </a>
+          );
         },
         img: ({ src, alt }) => {
           const resolved = resolveMediaSrc(src, dir);
@@ -106,7 +112,12 @@ export default function Markdown({ doc }) {
           const source = mermaidSource(node);
           return source === null ? <pre>{children}</pre> : <Diagram source={source} />;
         },
-        p: ({ node, children }) => node?.children?.length === 1 && node.children[0]?.tagName === "img" ? <div className="media-paragraph">{children}</div> : <p>{children}</p>,
+        p: ({ node, children }) => {
+          const only = node?.children?.length === 1 ? node.children[0] : null;
+          if (only?.tagName === "img") return <div className="media-paragraph">{children}</div>;
+          if (only?.tagName === "a" && only.properties?.title === "button") return <div className="button-paragraph">{children}</div>;
+          return <p>{children}</p>;
+        },
       }}
     >
       {body}
