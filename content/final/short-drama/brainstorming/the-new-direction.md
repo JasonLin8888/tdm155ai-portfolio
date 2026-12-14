@@ -38,7 +38,7 @@ On December 9 the plan was different: Oliver had given up on a four-year crush, 
 | Adrian is endgame | Adrian is the second male lead; a new guy is endgame |
 | Oliver's four-year crush on Julian opens the story | Rivals to lovers, the childhood-friend reveal, and fake dating |
 | Nature-themed factions | Guilds that work like consulting or finance firms |
-| A healer, then a crafter | An artist with an underestimated summoner or crafter class |
+| A healer, then a crafter | An artist and crafter who draws things to life, starting with objects and later collecting creatures |
 | Lead with action to reach new viewers | Same, now the core of the plan (see [Who it's for](who-its-for.md)) |
 
 ## Still open

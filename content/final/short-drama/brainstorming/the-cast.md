@@ -11,7 +11,7 @@ The cast as of December 14, 2026.
 
 | Character | Who they are |
 | --- | --- |
-| **Oliver Ashford** | The protagonist: an artist, with an underestimated summoner or crafter class (still choosing). A role guys can accept, and one that makes it natural for him not to be the strongest and to sometimes need saving. Not overpowered, not a returnee; his progression should feel earned. Bright and loud, with a backbone, like the heroine of *Fruits Basket* |
+| **Oliver Ashford** | The protagonist: an artist with an underestimated crafter class. What he draws comes to life, starting with objects; creatures come later. He begins the story by forming a contract with the mascot, then grows his collection as the story goes on. A role guys can accept, and one that makes it natural for him not to be the strongest and to sometimes need saving. Not overpowered, not a returnee; his progression should feel earned. Bright and loud, with a backbone, like the heroine of *Fruits Basket* |
 | **The endgame love interest** | Still unnamed. The guy Oliver ends up with |
 | **Adrian Ouyang** | The second male lead: Oliver's rival, then revealed as his childhood friend |
 | **The fake-dating friend** | A girl who helps Oliver out by pretending to date him. Still to be created |
@@ -31,7 +31,7 @@ In my first year, between shows of the Harvard Asian American Dance Troupe, I ta
 
 - **Guys:** the tall hot nerd, the big gruff guy, the gentle giant, the golden retriever, the effortless pretty boy, the biker, the TikTok dancer, the quiet artist, the devoted charmer, the idol singer, the guitarist, the drummer, and the "performative male" with the tote bag and matcha
 - **Girls:** the CEO, the bookworm who secretly runs cross country, the confident hip-hop dancer, the heiress, the singer, and the soft, quiet girl
-- **Also:** a goth spell painter (inspired by Hwei in *League of Legends*) who later becomes a couple with the quiet artist, and twins who fight by combining elements, like in *Genshin Impact*
+- **Also:** a goth tattoo artist whose inscriptions permanently buff a character, at a heavy cost in time, magic and pain, and who later becomes a couple with the quiet artist, and twins who fight by combining elements, like in *Genshin Impact*
 
 ## Rules for the whole cast
 
