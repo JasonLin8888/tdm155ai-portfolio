@@ -11,3 +11,5 @@ links:
   - title: "Assignment (PDF)"
     href: "/media/weekly/week-02/_files/weekly-assignment-2.pdf"
 ---
+
+![Weekly Assignment 2](_files/weekly-assignment-2.pdf)

@@ -18,7 +18,7 @@ function caption(alt = "") {
   return alt.replace(/^(?:video|audio|youtube)\s*:\s*/i, "").trim();
 }
 
-// ![caption](link): a picture, or a player when the link is a YouTube/Vimeo/Drive video, a video file, or audio.
+// ![caption](link): a picture, or a player when the link is a YouTube/Vimeo/Drive video, a video file, audio, or a PDF.
 function Media({ src, alt = "" }) {
   if (typeof src !== "string") return null;
   const label = caption(alt);
@@ -26,6 +26,14 @@ function Media({ src, alt = "" }) {
   const video = /^video\s*:/i.test(alt) || isVideoFile(src);
   const audio = /^audio\s*:/i.test(alt) || /\.(?:mp3|m4a|wav|ogg)(?:[?#]|$)/i.test(src);
 
+  if (/\.pdf(?:[?#]|$)/i.test(src)) {
+    return (
+      <span className="media-embed pdf-embed">
+        <iframe src={`${src}#view=FitH`} title={label || "PDF"} loading="lazy" />
+        <a className="media-caption" href={src} target="_blank" rel="noreferrer">{label ? `${label} · ` : ""}Open the PDF ↗</a>
+      </span>
+    );
+  }
   if (embed) {
     return (
       <span className="media-embed video-embed">
