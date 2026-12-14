@@ -11,7 +11,7 @@ How the world works, as of December 14, 2026.
 
 Dungeons arrived in 2012 and are now a normal part of the world. There's no hidden or secret second world: everyone knows about hunters, and the city has adapted. That history shows up in the set dressing rather than in exposition, following Henry Jenkins' idea of environmental storytelling: memorials, warning signs, news screens and repaired buildings tell the viewer what happened without anyone explaining it.
 
-**The threat (decided Dec 14):** after years of stability, the dungeons are changing, and nobody knows why. Keeping the cause unknown adds a mystery that keeps viewers coming back.
+**The threat (decided Dec 14):** after years of stability, the dungeons are changing, and nobody knows why. Borrowing from action manhwa, they're getting harder: monster levels are rising, and dungeon breaks, when monsters escape into the world, are happening more often. Keeping the cause unknown adds a mystery that keeps viewers coming back.
 
 I don't want a D&D-style fantasy, a medieval look, or dungeon crawls that look like a tabletop game. Magic cores and toxic corruption from the midterm are gone.
 

@@ -9,7 +9,7 @@ Where the story stands on December 14, 2026. Anything still undecided is marked.
 
 ## How it starts
 
-The story opens with Oliver going back to his grandpa's house in the countryside, the place where he feels at peace, because Grandpa supported his drawing when his parents didn't. There he finds the mascot, Des, tied to a family heirloom. Then a dungeon appears near the house where none should exist, the first clue that the dungeons are changing, and Oliver forms a contract with Des to protect his grandpa. Episode 1 goes from peace to danger to the bond, so it still opens with action.
+The story opens with Oliver going back to his grandpa's house in the countryside, the place where he feels at peace, because Grandpa supported his drawing when his parents didn't. There he finds Grandpa's old sketchbook in a chest. A contract falls out of it, Oliver cuts himself on the chest's old wood or rusty metal, and his blood lands on the contract paper, summoning the mascot, Des. Then a dungeon appears near the house where none should exist, the first clue that the dungeons are changing, and Oliver forms a contract with Des to protect his grandpa. Episode 1 goes from peace to danger to the bond, so it still opens with action.
 
 ## The early twist
 
