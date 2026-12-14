@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | Oliver's personality: a normal guy, neither loud nor too quiet, not messy, with a strong artist's aesthetic (replaces the loud, *Fruits Basket*-style version) |
 | Dec 14 | Cut the narrator with the system of secrets; Des takes over her commentary. Recorded in [Ideas I let go](/final/short-drama/brainstorming/ideas-i-let-go) |
 | Dec 14 | First test shot (Oliver and Des in the kitchen). Des needs volume so characters can touch him; next, try a painted-3D style like *Arcane* that keeps his painterly look |
 | Dec 14 | First full plot draft: 16 episodes, about 30 minutes, in four arcs (Awakening, Partners, Tangled, Festival), to work out the runtime and which characters are needed |
