@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | The endgame love interest is named Ryder |
 | Dec 14 | The fake-dating friend is Dani, reusing her existing Higgsfield sheet |
 | Dec 14 | Vanessa is no longer a love interest, so she keeps her name |
 | Dec 14 | Oliver's girlfriend is Celeste, reused from the midterm |
