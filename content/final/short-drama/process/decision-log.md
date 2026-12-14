@@ -9,6 +9,8 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | Names and setting stay Western for an English-speaking audience. I'm borrowing techniques from the Chinese short-drama industry (duanju), with Chinese elements kept light and tied to Chinese characters like Adrian |
+| Dec 14 | Mo's full name will be a Western name |
 | Dec 14 | The story starts with Oliver finding the mascot at his grandpa's house, his place of peace, because Grandpa supported his drawing when his parents didn't |
 | Dec 14 | Grandpa is alive (his death felt like a cheap way out), and Oliver's parents are good parents, avoiding the bad-parents trope |
 | Dec 14 | The mascot is named Mo (Chinese for ink). His full name is revealed with his true power |

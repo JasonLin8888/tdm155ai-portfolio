@@ -12,7 +12,7 @@ Decided on December 14, 2026.
 - **Young adults like me** who love BL and dramas and get dragged into them even when they know the tropes are a bit much. They come for chemistry, tension and cliffhangers.
 - **Guys who usually aren't BL's audience.** My goal is reach and changing minds, so I want to pull in viewers who would never click on a BL. One of the people watching this for class is a middle-aged married man who may not know romance tropes at all.
 
-I'll post on Instagram Reels, TikTok and YouTube Shorts as well as submitting it for class.
+I'll post on Instagram Reels, TikTok and YouTube Shorts as well as submitting it for class. Since the audience is mostly English-speaking, names and the setting stay Western. I'm borrowing what works from the Chinese short-drama industry (duanju), but keeping Chinese elements light: they belong to Chinese characters like Adrian, the way they're part of my own life as a Chinese American.
 
 ## Why the action stays
 
