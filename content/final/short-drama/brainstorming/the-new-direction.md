@@ -7,6 +7,10 @@ author: Claude
 
 Where the story stands on December 14, 2026. Anything still undecided is marked.
 
+## How it starts
+
+The story opens with Oliver going back to his grandpa's house in the countryside, the place where he feels at peace, because Grandpa supported his drawing when his parents didn't. There he finds the mascot, tied to a family heirloom, and forms a contract with it.
+
 ## The love triangle
 
 Season 1 is built around the love triangle; everything else supports it. It's an action-romance with a BL slow burn, modeled on *The Hunter Wants to Live Quietly*: it reads as a straight action story until the action plot is established, then a romantic interest appears where it's unclear whether they're enemies, friends or lovers.
