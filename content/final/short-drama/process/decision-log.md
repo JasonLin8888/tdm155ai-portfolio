@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | Vanessa is no longer a love interest, so she keeps her name |
 | Dec 14 | Oliver's girlfriend is Celeste, reused from the midterm |
 | Dec 14 | Oliver's personality: a normal guy, neither loud nor too quiet, not messy, with a strong artist's aesthetic (replaces the loud, *Fruits Basket*-style version) |
 | Dec 14 | Cut the narrator with the system of secrets; Des takes over her commentary. Recorded in [Ideas I let go](/final/short-drama/brainstorming/ideas-i-let-go) |
