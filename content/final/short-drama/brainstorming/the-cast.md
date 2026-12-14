@@ -18,6 +18,7 @@ The cast as of December 14, 2026.
 | **Vanessa Hayes** | Guild master. Her name will change, and her role may change now that the fake-dating friend exists |
 | **Grandad** | Oliver's dad's dad, called simply "Grandad". Alive, and the warm, kind, fairy-tale grandfather from storybooks. He supported Oliver's drawing when his parents didn't, and his house in the English-style countryside (stone cottages, dry-stone walls, rolling hills) is Oliver's place of peace and comfort. Killing him off felt like a cheap way out |
 | **Oliver's parents** | Good parents, on purpose, to avoid the bad-parents trope. They weren't behind his drawing, but they aren't villains |
+| **Celeste** | Oliver's girlfriend, brought back from the midterm. Her cheating on him is the early twist that starts the romance |
 | **Julian Marchetti** | Side character: the playboy |
 | **Corvin Hale** | Side character: a foreign student of European descent from the neighboring country, Varenholt |
 | **The mascot** | A small creature with a huge true-power reveal. Oliver finds it at his grandpa's house in the countryside, tied to a family heirloom that helps him grow stronger, which also gives him a close bond with his grandparent. Everyone calls him **Des**. His full name, revealed along with his true power, is **Pygmalion Momus Ardesmonde**: Pygmalion, the artist in Ovid whose sculpture came to life (like Oliver's drawings), and Momus, the Greek god of mockery (he's smug) |

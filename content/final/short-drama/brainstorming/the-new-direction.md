@@ -13,7 +13,7 @@ The story opens with Oliver going back to his grandpa's house in the countryside
 
 ## The early twist
 
-Not the opening, but early on, Oliver finds out his girlfriend has been cheating on him. That betrayal is what starts the romance.
+Not the opening, but early on, Oliver finds out his girlfriend, Celeste (from the midterm), has been cheating on him. That betrayal is what starts the romance.
 
 ## The love triangle
 
