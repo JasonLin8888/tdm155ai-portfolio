@@ -9,7 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
-| Dec 14 | Des's look follows my painterly anime reference, not a 3D cartoon style |
+| Dec 14 | Des is CGI in the video. The painterly anime image is only his design reference: it gets translated into a CGI sheet first, and only the CGI sheet is used for video |
 | Dec 14 | Oliver's prompt rewritten to describe his haircut and face exactly, matching his reference sheet |
 | Dec 14 | Grandpa is simply "Grandad" |
 | Dec 14 | Grandpa's look: the warm, kind, nostalgic fairy-tale grandfather |
