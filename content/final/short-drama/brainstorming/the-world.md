@@ -31,6 +31,10 @@ Guilds work like consulting or finance firms: students compete to get recruited,
 - **One gear-up transformation per main character.**
 - **Jobs give powers:** doctors heal (rare and well paid), lawyers bind contracts and oaths, tailors use thread, needles and scissors, bakers make food buffs, architects build towers. Slow-setup classes include trappers, array makers and ritualists.
 
+## Countries and continents
+
+The changing dungeons are the threat, but the world has other countries and continents too, which makes it feel real. Varenholt is a neighboring country; students like Corvin come from abroad. The world needs a map.
+
 ## The city
 
 An original city, still unnamed, with the feel of Boston, Budapest's beautiful architecture (even on ordinary buildings), Taipei's streets and alleys, and New York's skyline. I care about urban planning and fashion, so the city's layout should make sense, and every outfit should look like it belongs in a luxury collection.

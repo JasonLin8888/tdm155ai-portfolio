@@ -9,6 +9,11 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | Oliver's girlfriend cheating on him becomes an early twist (not the opening), and it starts the romance |
+| Dec 14 | Julian stays as a playboy side character; Corvin stays as a foreign student of European descent from Varenholt |
+| Dec 14 | The world has multiple countries and continents, and needs a map |
+| Dec 14 | Grandpa (Oliver's dad's dad) lives in the English-style countryside |
+| Dec 14 | Mo's full name will end in Ardesmonde or Desmondriel |
 | Dec 14 | Names and setting stay Western for an English-speaking audience. I'm borrowing techniques from the Chinese short-drama industry (duanju), with Chinese elements kept light and tied to Chinese characters like Adrian |
 | Dec 14 | Mo's full name will be a Western name |
 | Dec 14 | The story starts with Oliver finding the mascot at his grandpa's house, his place of peace, because Grandpa supported his drawing when his parents didn't |

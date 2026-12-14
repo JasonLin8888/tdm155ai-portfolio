@@ -17,9 +17,11 @@ The cast as of December 14, 2026.
 | **The fake-dating friend** | A girl who helps Oliver out by pretending to date him. Still to be created |
 | **The narrator** | Knows everyone's secrets and predicts every twist. Still to be named |
 | **Vanessa Hayes** | Guild master. Her name will change, and her role may change now that the fake-dating friend exists |
-| **Grandpa** | Alive. He supported Oliver's drawing when his parents didn't, and his countryside house is Oliver's place of peace and comfort. Killing him off felt like a cheap way out |
+| **Grandpa** | Alive. He supported Oliver's drawing when his parents didn't, and his house in the English-style countryside (stone cottages, dry-stone walls, rolling hills) is Oliver's place of peace and comfort. Killing him off felt like a cheap way out |
 | **Oliver's parents** | Good parents, on purpose, to avoid the bad-parents trope. They weren't behind his drawing, but they aren't villains |
-| **The mascot** | A small creature with a huge true-power reveal. Oliver finds it at his grandpa's house in the countryside, tied to a family heirloom that helps him grow stronger, which also gives him a close bond with his grandparent. Named **Mo** (Chinese for ink, 墨). His grand full name is revealed along with his true power |
+| **Julian Marchetti** | Side character: the playboy |
+| **Corvin Hale** | Side character: a foreign student of European descent from the neighboring country, Varenholt |
+| **The mascot** | A small creature with a huge true-power reveal. Oliver finds it at his grandpa's house in the countryside, tied to a family heirloom that helps him grow stronger, which also gives him a close bond with his grandparent. Everyone calls him **Mo**. His grand full name, revealed along with his true power, will end in Ardesmonde or Desmondriel; his first name is still undecided |
 
 ## The endgame love interest
 

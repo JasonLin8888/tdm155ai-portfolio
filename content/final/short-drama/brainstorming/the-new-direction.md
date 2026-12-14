@@ -11,6 +11,10 @@ Where the story stands on December 14, 2026. Anything still undecided is marked.
 
 The story opens with Oliver going back to his grandpa's house in the countryside, the place where he feels at peace, because Grandpa supported his drawing when his parents didn't. There he finds the mascot, Mo, tied to a family heirloom. Then a dungeon appears near the house where none should exist, the first clue that the dungeons are changing, and Oliver forms a contract with Mo to protect his grandpa. Episode 1 goes from peace to danger to the bond, so it still opens with action.
 
+## The early twist
+
+Not the opening, but early on, Oliver finds out his girlfriend has been cheating on him. That betrayal is what starts the romance.
+
 ## The love triangle
 
 Season 1 is built around the love triangle; everything else supports it. It's an action-romance with a BL slow burn, modeled on *The Hunter Wants to Live Quietly*: it reads as a straight action story until the action plot is established, then a romantic interest appears where it's unclear whether they're enemies, friends or lovers.
