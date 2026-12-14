@@ -24,6 +24,10 @@ My plan for making the episodes, worked out with Claude on December 9, 2026.
 13. **Export** at 1080×1920 and post to TikTok and Reels first, then YouTube Shorts.
 14. **Fill in this site.**
 
+## Visual style
+
+People and places are extremely realistic, like real photography. The mascot and other fantastical elements, like magic, are stylized as CGI or animation, the way *Detective Pikachu* puts CG creatures in a live-action world. (Decided Dec 14.)
+
 ## Tool decisions
 
 | Job | Tool | Why |

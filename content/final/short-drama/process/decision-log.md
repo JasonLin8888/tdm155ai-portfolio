@@ -9,6 +9,8 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | Visual style: people and places extremely realistic; the mascot and fantastical elements in a CGI or animated style |
+| Dec 14 | The mascot should be introduced by a nickname taken from his full name |
 | Dec 14 | Place names kept from the draft map: Avalen, Larkhaven, Harvey, Little Ashby in the Ashdown Wolds, Varenholt and the Ironspine Mountains, Montrécy, the Castellan Isles. One unnamed continent; no map shown in the drama |
 | Dec 14 | First draft of the world map (rejected) |
 | Dec 14 | Oliver's girlfriend cheating on him becomes an early twist (not the opening), and it starts the romance |
