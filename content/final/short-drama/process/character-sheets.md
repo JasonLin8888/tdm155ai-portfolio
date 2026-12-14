@@ -36,6 +36,14 @@ Higgsfield kept turning him into a 3D cartoon instead, with flat periwinkle fur,
 
 ![What Higgsfield made instead](_images/des-higgsfield-mismatch.jpg)
 
+## First test shot: Oliver and Des together
+
+To test whether a 2D Des works beside a photorealistic Oliver, I made one short shot in Grandad's kitchen: Oliver at the table scratching Des's head.
+
+![Frames from the best take of the first test shot](_images/test-shot-1-frames.jpg)
+
+The best take works better than I expected, but the model still struggles to keep Oliver and the world real while Des stays 2D. In another take, Oliver's hand tried to cup Des's head and looked like it was petting a sheet of paper. Des needs volume and mass so characters can touch him, without becoming a glossy 3D render. The answer is a painted-3D style, like *Arcane*: a solid 3D form with hand-painted, brushstroke textures.
+
 ## What this round taught me
 
 - **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.

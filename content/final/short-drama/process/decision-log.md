@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | First test shot (Oliver and Des in the kitchen). Des needs volume so characters can touch him; next, try a painted-3D style like *Arcane* that keeps his painterly look |
 | Dec 14 | First full plot draft: 16 episodes, about 30 minutes, in four arcs (Awakening, Partners, Tangled, Festival), to work out the runtime and which characters are needed |
 | Dec 14 | Des stays in the 2D painterly style of my reference. I didn't like the CGI version. In the story, he looks painted because he was summoned from Grandad's sketchbook |
 | Dec 14 | Oliver is American, of British descent (not British) |
