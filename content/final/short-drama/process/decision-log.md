@@ -1,7 +1,7 @@
 ---
 title: Decision log
 description: "Every decision on the short drama, newest first, so the process is easy to follow."
-order: 4
+order: 5
 author: Claude
 ---
 
@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | First round of character sheets generated in Higgsfield (Dec 9 prompts) |
 | Dec 14 | The season centers on the hunter academy, like *My Hero Academia*: school is where the romance grows, and missions take the cast into the city. A tournament can be one arc, not the main focus. (A tournament-centered season was suggested and rejected.) |
 | Dec 14 | Action ideas matched to action tropes Western viewers already know |
 | Dec 14 | Oliver is an underdog fighter, leaning toward the tailor class |

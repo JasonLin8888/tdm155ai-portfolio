@@ -1,7 +1,7 @@
 ---
 title: Episode packaging
 description: "The title cards, the ending effect and the ending sound that every episode shares."
-order: 3
+order: 4
 author: Claude
 ---
 

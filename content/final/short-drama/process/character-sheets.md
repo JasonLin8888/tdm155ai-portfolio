@@ -1,0 +1,27 @@
+---
+title: Character sheets
+description: "The character sheets as I generate them in Higgsfield, from first drafts to the approved versions."
+order: 3
+author: Claude
+---
+
+Character sheets are generated in Higgsfield from the [character sheet prompts](character-sheet-prompts.md), plus Pinterest references, and refined until each one is right. This page collects them as they progress.
+
+## December 14: first round
+
+![My Higgsfield library on December 14, with sheets still in progress](_images/character-sheets-in-progress-dec-14.jpg)
+
+This round uses the December 9 prompts, so it still includes characters and details from before the story changed. Shown here:
+
+- **Oliver,** in several versions: the cream cable-knit and camel coat, with laughing, animated and teary expressions
+- **Vanessa,** in two versions: the earlier sword-and-long-coat look, and the newer blonde look in modern tailoring
+- **Adrian's mother Mei, Rafa, Sora and Dani**
+- **Julian** in his navy crested blazer, and **Corvin** in the long black military coat
+- **The mascot,** with front, side, back and sleeping views and its three expressions (smug, excited, offended)
+- **A first city map,** an illustrated overview with the old quarter, the night market, the skyline, the campus and the guild halls
+
+## What this round taught me
+
+- **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.
+- **Prompt words can leak into the image.** One of Vanessa's sheets printed part of the prompt as text ("Hyper-realistic Character Actress", with specs underneath). It's one more reason I switched from words like "hyper-realistic" to describing a real photo.
+- **The sheets follow the story.** Julian, Corvin and the Dec 9 city map were made before the December 13–14 story changes, so some of these will be redone or dropped.

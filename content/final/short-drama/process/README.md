@@ -11,5 +11,6 @@ How the series is being made.
 
 1. **[Production plan](production-plan.md)**: the steps from finished characters to finished episodes, the tools I chose, and what didn't work.
 2. **[Character sheet prompts](character-sheet-prompts.md)**: the Higgsfield prompts for the main cast.
-3. **[Episode packaging](episode-packaging.md)**: the title cards, ending effect and ending sound that every episode shares.
-4. **[Decision log](decision-log.md)**: every decision, newest first.
+3. **[Character sheets](character-sheets.md)**: the sheets as I generate them, from first drafts to approved versions.
+4. **[Episode packaging](episode-packaging.md)**: the title cards, ending effect and ending sound that every episode shares.
+5. **[Decision log](decision-log.md)**: every decision, newest first.
