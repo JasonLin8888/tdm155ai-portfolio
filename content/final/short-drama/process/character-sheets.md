@@ -20,8 +20,15 @@ This round uses the December 9 prompts, so it still includes characters and deta
 - **The mascot,** with front, side, back and sleeping views and its three expressions (smug, excited, offended)
 - **A first city map,** an illustrated overview with the old quarter, the night market, the skyline, the campus and the guild halls
 
+## Oliver's reference sheet
+
+The sheet I keep using as Oliver's reference: the hairstyle I want, a messy, layered, honey-blond cut, which plain prompts kept turning into a flat, awkward fringe. Describing the cut in detail fixes it.
+
+![Oliver's reference sheet](_images/oliver-reference-sheet.jpg)
+
 ## What this round taught me
 
 - **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.
 - **Prompt words can leak into the image.** One of Vanessa's sheets printed part of the prompt as text ("Hyper-realistic Character Actress", with specs underneath). It's one more reason I switched from words like "hyper-realistic" to describing a real photo.
+- **Say exactly what makes someone attractive.** Realism words like "visible pores" and "flyaway hair" made Oliver look ordinary, and "fine straight hair falling over his forehead" gave him a bowl-cut fringe. Naming the haircut, face shape and flattering light works much better.
 - **The sheets follow the story.** Julian, Corvin and the Dec 9 city map were made before the December 13–14 story changes, so some of these will be redone or dropped.
