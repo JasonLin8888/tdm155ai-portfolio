@@ -11,7 +11,7 @@ The cast as of December 14, 2026.
 
 | Character | Who they are |
 | --- | --- |
-| **Oliver Ashford** | The protagonist: an underdog fighter with an underestimated class, leaning toward tailor. Not overpowered, not a returnee; his progression should feel earned. Bright and loud, with a backbone, like the heroine of *Fruits Basket* |
+| **Oliver Ashford** | The protagonist: an artist, with an underestimated summoner or crafter class (still choosing). A role guys can accept, and one that makes it natural for him not to be the strongest and to sometimes need saving. Not overpowered, not a returnee; his progression should feel earned. Bright and loud, with a backbone, like the heroine of *Fruits Basket* |
 | **The endgame love interest** | Still unnamed. The guy Oliver ends up with |
 | **Adrian Ouyang** | The second male lead: Oliver's rival, then revealed as his childhood friend |
 | **The fake-dating friend** | A girl who helps Oliver out by pretending to date him. Still to be created |

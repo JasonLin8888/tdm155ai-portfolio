@@ -19,7 +19,7 @@ Once I decided Oliver shouldn't be a healer, I asked Claude to research main-cha
 
 ## What I took from it
 
-- **Oliver:** first a crafter whose magic costs less the better he understands what he's making; by December 14 that became an underdog fighter with an underestimated class, leaning toward tailor. See [The cast](/final/short-drama/brainstorming/the-cast).
+- **Oliver:** first a crafter whose magic costs less the better he understands what he's making; on December 14 he briefly became an underdog fighter leaning toward tailor, then an artist with a summoner or crafter class. See [The cast](/final/short-drama/brainstorming/the-cast).
 - **Hwei's painted spells:** for the goth spell painter.
 - **_Genshin_ reactions:** for a whole guild that fights by tag-teaming, led by twins.
 - **Not _Solo Leveling_:** I don't want the shadow army.

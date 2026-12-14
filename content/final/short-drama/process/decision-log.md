@@ -12,7 +12,8 @@ Every decision about the series, newest first. This page is updated as I work.
 | Dec 14 | First round of character sheets generated in Higgsfield (Dec 9 prompts) |
 | Dec 14 | The season centers on the hunter academy, like *My Hero Academia*: school is where the romance grows, and missions take the cast into the city. A tournament can be one arc, not the main focus. (A tournament-centered season was suggested and rejected.) |
 | Dec 14 | Action ideas matched to action tropes Western viewers already know |
-| Dec 14 | Oliver is an underdog fighter, leaning toward the tailor class |
+| Dec 14 | Oliver is an artist, with a summoner or crafter class: an easy role for guys to accept, and one where he can need saving |
+| Dec 14 | (Earlier the same day: Oliver as an underdog fighter, leaning toward tailor) |
 | Dec 14 | Audience: BL and drama fans, plus guys who usually aren't BL's audience. Goal: reach and changing minds |
 | Dec 14 | Ending sound: the natural warm whoosh into a chord, about 1 second |
 | Dec 14 | Title cards: style B, an elegant serif with a soft glow |
