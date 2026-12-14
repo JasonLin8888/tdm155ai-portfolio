@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 14 | First draft of the world map, with placeholder names, to react to |
 | Dec 14 | Oliver's girlfriend cheating on him becomes an early twist (not the opening), and it starts the romance |
 | Dec 14 | Julian stays as a playboy side character; Corvin stays as a foreign student of European descent from Varenholt |
 | Dec 14 | The world has multiple countries and continents, and needs a map |

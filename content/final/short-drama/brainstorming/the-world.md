@@ -33,7 +33,11 @@ Guilds work like consulting or finance firms: students compete to get recruited,
 
 ## Countries and continents
 
-The changing dungeons are the threat, but the world has other countries and continents too, which makes it feel real. Varenholt is a neighboring country; students like Corvin come from abroad. The world needs a map.
+The changing dungeons are the threat, but the world has other countries and continents too, which makes it feel real. Varenholt is a neighboring country; students like Corvin come from abroad.
+
+Claude drew a first-draft map on December 14 so I'd have something to react to. Every name on it is a placeholder for now.
+
+![World map, first draft](_images/world-map-draft-1.jpg)
 
 ## The city
 
