@@ -33,15 +33,25 @@ Guilds work like consulting or finance firms: students compete to get recruited,
 
 ## Countries and continents
 
-The changing dungeons are the threat, but the world has other countries and continents too, which makes it feel real. Varenholt is a neighboring country; students like Corvin come from abroad.
+The changing dungeons are the threat, but having other countries makes the world feel real. Everything sits on one continent, which doesn't need a name, and the drama never shows a map:
 
-Claude drew a first-draft map on December 14 so I'd have something to react to. Every name on it is a placeholder for now.
+| Place | What it is |
+| --- | --- |
+| **Avalen** | The home country |
+| **Larkhaven** | The main city, on Avalen's east coast |
+| **Harvey** | The hunter academy, just outside Larkhaven |
+| **Little Ashby, in the Ashdown Wolds** | Grandpa's village, in English-style countryside |
+| **Varenholt** | Corvin's country to the north, colder, cut off by the Ironspine Mountains |
+| **Montrécy** | A French-style neighbor to the west |
+| **The Castellan Isles** | Islands to the southwest |
 
-![World map, first draft](_images/world-map-draft-1.jpg)
+Claude drew a first-draft map on December 14 so I'd have something to react to. I didn't like the map, and I dropped its other continents, but I kept these place names.
+
+![The rejected first-draft map](_images/world-map-draft-1.jpg)
 
 ## The city
 
-An original city, still unnamed, with the feel of Boston, Budapest's beautiful architecture (even on ordinary buildings), Taipei's streets and alleys, and New York's skyline. I care about urban planning and fashion, so the city's layout should make sense, and every outfit should look like it belongs in a luxury collection.
+Larkhaven is an original city with the feel of Boston, Budapest's beautiful architecture (even on ordinary buildings), Taipei's streets and alleys, and New York's skyline. I care about urban planning and fashion, so the city's layout should make sense, and every outfit should look like it belongs in a luxury collection.
 
 ## Explored and set aside
 
