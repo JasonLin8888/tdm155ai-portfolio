@@ -1,0 +1,25 @@
+---
+title: Decision log
+description: "Every decision on the short drama, newest first, so the process is easy to follow."
+order: 4
+author: Claude
+---
+
+Every decision about the series, newest first. This page is updated as I work.
+
+| Date | Decision |
+| --- | --- |
+| Dec 14 | Action plot front-runner: a guild draft tournament, built on action tropes Western viewers already know |
+| Dec 14 | Oliver is an underdog fighter, leaning toward the tailor class |
+| Dec 14 | Audience: BL and drama fans, plus guys who usually aren't BL's audience. Goal: reach and changing minds |
+| Dec 14 | Ending sound: the natural warm whoosh into a chord, about 1 second |
+| Dec 14 | Title cards: style B, an elegant serif with a soft glow |
+| Dec 14 | Captions in CapCut, then Claude adds title cards, the ending effect and the ending sound |
+| Dec 14 | Picked the endgame love interest's look |
+| Dec 14 | Image prompts describe a real photo instead of saying "hyper-realistic" or "cinematic" |
+| Dec 13–14 | Adrian becomes the second male lead; a new guy is endgame; rivals to lovers, the childhood-friend reveal and fake dating |
+| Dec 13–14 | World: dungeons arrived in 2012; Harvey, the hunter academy; guilds that work like firms |
+| Dec 13 | Added a female narrator who knows everyone's secrets; Vanessa will be renamed |
+| Dec 9 | Vanessa's look: modern luxury tailoring instead of a sword and fantasy costume |
+| Dec 9 | Voices stay in Higgsfield, since I already have credits |
+| Dec 9 | Dropped the cheating opening and Claude's *Spellbound Shift* draft |

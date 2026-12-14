@@ -7,6 +7,8 @@ author: Claude
 
 The first-draft prompts for the ten main characters' sheets, written with Claude on December 9, 2026. I paste the style block, then one character block, into Higgsfield's image generator along with Pinterest reference photos, and edit until the sheet is right. Any changes I make will be noted here.
 
+> **Being rewritten.** These are the first-draft prompts from December 9. On December 13–14 I switched to describing a real photo instead (camera, lens, aperture, natural light, skin pores, flyaway hair, film grain, muted color) and stopped using words like "hyper-realistic" and "cinematic", which push images toward a fake, polished AI look. The cast has also changed (see [The cast](/final/short-drama/brainstorming/the-cast)), so the prompts will be updated as each character is approved.
+
 ## Style block (paste before every character)
 
 ```

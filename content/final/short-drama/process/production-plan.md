@@ -28,11 +28,20 @@ My plan for making the episodes, worked out with Claude on December 9, 2026.
 
 | Job | Tool | Why |
 | --- | --- | --- |
-| Images and character sheets | Higgsfield | Already better than ChatGPT for realism; reference photos show it the look I want |
-| Character consistency | Higgsfield Soul ID and Elements | Soul ID keeps a face consistent; Elements reuse places and props |
-| Voices | Higgsfield first | I already have credits. ElevenLabs is the backup: its free plan is for non-commercial use only, with attribution, and commercial use starts at $6 a month |
-| Editing | CapCut | Much easier to learn than DaVinci Resolve, with captions, text templates and vertical video built in |
-| Captions | CapCut's auto captions | Free and well timed. Claude can also make a caption file from the audio with Whisper, then fix names against the script |
+| Script | Claude | It works from my saved story notes, but I write or heavily edit the dialogue so it sounds human |
+| Images and character sheets | Higgsfield (Nano Banana Pro) | Good at multi-view sheets from my Pinterest references |
+| Character consistency | Higgsfield Soul ID and Elements | Soul ID locks a face; Elements reuse places and props |
+| Video | Seedance on Higgsfield | What I used for the midterm |
+| Voices | Higgsfield | I already have credits; ElevenLabs is the backup |
+| Captions | CapCut auto captions | Its timing is more accurate. On the free plan I get one auto-caption generation a month, so I'll caption all the episodes in one go |
+| Title cards, ending effect, ending sound | Claude, after CapCut | Same look on every episode (see [Episode packaging](episode-packaging.md)) |
+
+Other creators use ChatGPT for the script, Nano Banana for casting, Seedance for filming and Higgsfield as the studio. That's essentially my workflow, since Nano Banana and Seedance both run inside Higgsfield.
+
+## What didn't work
+
+- **Connecting Claude to Higgsfield.** Higgsfield has an official connector, but my Claude account is through Harvard, which doesn't let me add custom connectors. Having Claude drive Higgsfield in a browser didn't work either: my Higgsfield login lives in a different Chrome profile from the one linked to Claude, and sorting that out wasn't worth the time.
+- **Claude's captions on the midterm.** The timing was off, so captions now come from CapCut.
 
 ## Keeping voices consistent
 

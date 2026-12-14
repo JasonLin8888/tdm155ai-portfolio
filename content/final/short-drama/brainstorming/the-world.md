@@ -1,54 +1,38 @@
 ---
 title: The world
-description: "Public magic, systems and ranks, nature factions, the campus, and a city built from my favorite cities."
-order: 4
+description: "Dungeons that arrived in 2012, Harvey the hunter academy, guilds that work like firms, and a city built from my favorite cities."
+order: 5
 author: Claude
 ---
 
-How the world works, as decided on December 9, 2026.
+How the world works, as of December 14, 2026.
 
-## Magic is public
+## Dungeons are a fact of life
 
-Magic users are part of normal society, not a secret. That also explains why the city looks so beautiful: it was built with magic, like earth magic and telekinesis.
+Dungeons arrived in 2012 and are now a normal part of the world. There's no hidden or secret second world: everyone knows about hunters, and the city has adapted. That history shows up in the set dressing rather than in exposition, following Henry Jenkins' idea of environmental storytelling: memorials, warning signs, news screens and repaired buildings tell the viewer what happened without anyone explaining it.
 
-## Systems and ranks
+I don't want a D&D-style fantasy, a medieval look, or dungeon crawls that look like a tabletop game. Magic cores and toxic corruption from the midterm are gone.
 
-Everyone has a system with levels, quests, and F to SS ranks, so the protagonist isn't the only one with an interface. Ranks exist, because it's unrealistic for them not to, but they stay in the background. I don't like stories built around a power gap, like the alpha, mafia boss or team-owner love interest.
+## Harvey, the hunter academy
 
-Oliver still gets one unfair advantage, the way wuxia heroes find an ancient sword spirit or an elixir. In Chinese web novels this is called a "golden finger". Oliver's is described in [The cast](the-cast.md).
+The story is set at Harvey, a hunter academy that's small and residential, with the feel of Harvard's undergraduate life without being obviously Harvard. Like real campus life, everyone runs into everyone, through classes, clubs, sports, the dining hall, their house, or friends of friends.
 
-## Factions inspired by nature
+## Guilds
 
-Instead of corporate guilds, factions and guilds are built on obvious, bold symbols:
+Guilds work like consulting or finance firms: students compete to get recruited, and which guild takes you matters.
 
-- **Mythic creatures:** White Tiger, Black Tortoise, Azure Dragon, Vermilion Bird (phoenix), eagle, raven
-- **Flowers:** plum blossom, cherry blossom, rose, jasmine, peony, lily, tulip
-- **Natural forces:** lightning storm, tsunami, forest fire
-- **Other options:** celestial symbols, softer weather and seasons, landscapes, gems, objects like a lantern or compass, and the "three friends of winter" (plum blossom, pine and bamboo)
+## How fighting works
 
-One guild fights by combining elements into reactions and tag-teaming, inspired by *Genshin Impact*. Its aces are a pair of twins.
-
-## Fairy Tail guilds, My Hero Academia school
-
-The guilds come from *Fairy Tail*: a guild is like a rowdy family home, and everyone has one main kind of magic. The school side comes from *My Hero Academia*: classes, exams and festivals that make the action personal.
-
-## The campus
-
-It's a college romance set at a university that hints at Harvard without naming it, the way anime sets stories in an unnamed Japanese high school. It isn't the stereotypical ivy-covered, riverside Harvard. It's my experience: a sprawling campus split into separate schools (engineering, medicine, law, business) linked by shuttle buses, with grand buildings in expensive materials and a quieter, more suburban residential side where the dorms are. The shuttle is a recurring setting where characters keep bumping into each other.
-
-Like real campus life, everyone knows everyone for different reasons: classes, clubs, sports, the dining hall, their house, orientation, internships, or friends of friends.
+- **The mana barrier works like health:** each person has a different amount, and once it breaks, hits are real. Training scenes raise it.
+- **Mana ball = a punch, mana missile = an explosion,** and punches chain into combos.
+- **Craft powers alongside swords, spears and bows.**
+- **One gear-up transformation per main character.**
+- **Jobs give powers:** doctors heal (rare and well paid), lawyers bind contracts and oaths, tailors use thread, needles and scissors, bakers make food buffs, architects build towers. Slow-setup classes include trappers, array makers and ritualists.
 
 ## The city
 
-A fictional city built from the cities I love most: New York, Taipei and Budapest, where I studied abroad, plus Paris, Tokyo, Shanghai, Seoul, Singapore, Istanbul and others. Each district could borrow from one real city and be home to one faction, so the architecture, colors and fashion match.
+An original city, still unnamed, with the feel of Boston, Budapest's beautiful architecture (even on ordinary buildings), Taipei's streets and alleys, and New York's skyline. I care about urban planning and fashion, so the city's layout should make sense, and every outfit should look like it belongs in a luxury collection.
 
-Two things I care a lot about drive the look:
+## Explored and set aside
 
-- **Urban planning:** the city's layout should make sense, with blueprints and sketches. Every shot of the city should have a gorgeous building in the background.
-- **Fashion:** every outfit should look like it belongs in a luxury spring or winter collection: layered, accessorized and well fitted.
-
-## Still open
-
-- Whether magic stays pure or mixes with modern tech like firearms, motorcycles and sports cars
-- What the monsters or threat are, and whether dungeons stay at all
-- Which motif belongs to which faction
+On December 9 I explored public magic with factions named after nature (the White Tiger, Black Tortoise, plum blossom, lightning storm and more) and a campus of separate schools linked by shuttle buses. The nature motifs may still be useful for guild logos, but the world is now built around the 2012 dungeons and Harvey.

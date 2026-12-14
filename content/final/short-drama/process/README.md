@@ -1,6 +1,6 @@
 ---
 title: The Process
-description: "How the episodes are being made: the production plan, the tools, and the prompts."
+description: "How the episodes are being made: the plan, the tools, the prompts, the packaging, and a log of every decision."
 subtitle: How it was made
 order: 3
 status: In progress
@@ -9,5 +9,7 @@ author: Claude
 
 How the series is being made.
 
-1. **[Production plan](production-plan.md)**: the steps from finished characters to finished episodes, the tools I chose, and the background-crowd plan.
+1. **[Production plan](production-plan.md)**: the steps from finished characters to finished episodes, the tools I chose, and what didn't work.
 2. **[Character sheet prompts](character-sheet-prompts.md)**: the Higgsfield prompts for the main cast.
+3. **[Episode packaging](episode-packaging.md)**: the title cards, ending effect and ending sound that every episode shares.
+4. **[Decision log](decision-log.md)**: every decision, newest first.
