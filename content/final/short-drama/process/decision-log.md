@@ -9,7 +9,8 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
-| Dec 14 | Action plot front-runner: a guild draft tournament, built on action tropes Western viewers already know |
+| Dec 14 | The season centers on the hunter academy, like *My Hero Academia*: school is where the romance grows, and missions take the cast into the city. A tournament can be one arc, not the main focus. (A tournament-centered season was suggested and rejected.) |
+| Dec 14 | Action ideas matched to action tropes Western viewers already know |
 | Dec 14 | Oliver is an underdog fighter, leaning toward the tailor class |
 | Dec 14 | Audience: BL and drama fans, plus guys who usually aren't BL's audience. Goal: reach and changing minds |
 | Dec 14 | Ending sound: the natural warm whoosh into a chord, about 1 second |

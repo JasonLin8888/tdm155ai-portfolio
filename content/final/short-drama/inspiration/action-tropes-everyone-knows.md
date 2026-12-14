@@ -24,4 +24,4 @@ Guys who don't watch BL, and a middle-aged classmate who may not know romance tr
 | A narrator who knows everyone's secrets | *Gossip Girl* meets Deadpool's sarcastic commentary |
 | Dance as spellcasting (still deciding) | Dance battles: *Step Up* |
 
-The front-runner for Season 1's action plot is a **guild draft tournament**: Oliver fights his way up to get recruited, Adrian is his *Top Gun*-style rival in the bracket, dungeon breaches interrupt the competition, and the romance builds between rounds.
+Claude suggested building the season around a guild draft tournament. I turned that down: I want the story centered on the hunter academy, like *My Hero Academia*, a shounen action series where a tournament is one arc but not the main focus. School is where the romance develops, and missions take the characters into the city together.
