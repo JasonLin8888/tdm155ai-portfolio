@@ -5,8 +5,13 @@ subtitle: "Recursion camera and gimbal"
 description: "Trying out the recursion camera and the gimbal during office hours."
 order: 3
 doc: "https://docs.google.com/document/d/1Gi4Jza23qe-p0lfeYqL3EUGd_PbGW-ncwpOk7kXZIdY/edit?usp=sharing"
-video: "https://drive.google.com/file/d/1SN_nNKeMSKuLJkWGDjagfS8E3fRjnPEr/view?usp=sharing"
+video: ""
 repo: ""
+reflection:
+  - title: "Part 1"
+    href: "https://drive.google.com/file/d/1SN_nNKeMSKuLJkWGDjagfS8E3fRjnPEr/view?usp=sharing"
+  - title: "Part 2"
+    href: "https://drive.google.com/file/d/1JOuIjJpmpwHLLePAh2VBMhXkXSQCKhk0/view?usp=sharing"
 ---
 
 ## Recursion camera
@@ -20,7 +25,3 @@ repo: ""
 ![Running around the room](https://drive.google.com/file/d/1BisPxHSkb_Ia8upYcFAi0yF87DlpMh4M/view?usp=sharing)
 
 ![Filming the rolling tape](https://drive.google.com/file/d/1DiEOgUqKqOvvgur48jAZpZPwrTJ4BKY4/view?usp=sharing)
-
-## 5-minute reflection, part 2
-
-![Reflection, part 2](https://drive.google.com/file/d/1JOuIjJpmpwHLLePAh2VBMhXkXSQCKhk0/view?usp=sharing)

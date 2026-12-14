@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getEntries, getEntry } from "../../lib/content.mjs";
-import { CardGrid, Resources, VideoFrame } from "../components/Blocks.jsx";
+import { CardGrid, Reflection, Resources, VideoFrame } from "../components/Blocks.jsx";
 import { SiteFooter, SiteHeader } from "../components/Chrome.jsx";
 import Markdown from "../components/Markdown.jsx";
 
@@ -126,6 +126,7 @@ export default async function EntryPage({ params }) {
         </header>
         <Resources entry={entry} />
         {entry.content.trim() && <article className={`prose colors-${entry.colors}`}><Markdown doc={entry} /></article>}
+        <Reflection entry={entry} />
         {entry.kind === "folder" && (cards ? (
           <>
             <CardGrid items={entry.folders} numbering={entry.slug === "weekly" ? "week" : "roman"} label={`In ${entry.title}`} />

@@ -512,12 +512,16 @@ body { background: var(--paper); color: var(--ink); }
 .project-docs { margin-top: 40px; }
 .film-frame-link { position: absolute; inset: 0; display: grid; place-content: center; color: #fff; font-size: 15px; }
 
-/* Weekly pages: buttons for the Google Doc, video, and repos, then the embeds. */
+/* Weekly pages: buttons for the Google Doc, reflection video, and repos, then the doc preview; the reflection last. */
 .resources { margin: 8px 0 48px; }
 .resource-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
 .resource-button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 14px; font-weight: 550; transition: border-color .2s, color .2s; }
 .resource-button:hover { border-color: var(--accent); color: var(--accent); }
-.resource-video { margin-top: 28px; }
+.reflection { margin: 56px 0 8px; padding-top: 32px; border-top: 1px solid var(--line); }
+.reflection h2 { margin: 0 0 6px; font-size: 28px; line-height: 1.2; letter-spacing: -.035em; }
+.reflection-note { margin: 0 0 20px; color: var(--muted); font-size: 15px; }
+.reflection-part + .reflection-part { margin-top: 32px; }
+.reflection-part h3 { margin: 0 0 12px; font-size: 20px; letter-spacing: -.02em; }
 /* A Markdown link titled "button" on its own line: a large call-to-action. */
 .button-paragraph { margin: 28px 0 36px; }
 .markdown-button { display: inline-flex; align-items: center; gap: 10px; padding: 18px 34px; border-radius: 999px; background: var(--accent); color: var(--accent-ink) !important; font-size: clamp(18px, 2vw, 22px); font-weight: 800; letter-spacing: -.01em; text-decoration: none !important; transition: transform .15s, box-shadow .15s; }
