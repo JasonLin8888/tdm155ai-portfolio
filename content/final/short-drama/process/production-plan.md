@@ -49,7 +49,7 @@ Other creators use ChatGPT for the script, Nano Banana for casting, Seedance for
 
   ![My 5-second Cinema Studio 4.0 test](https://youtu.be/CxyRv2z7-qY)
 
-- **Supercomputer.** I'm also experimenting with Higgsfield's Supercomputer feature to make an action romance drama, with a plot and characters made entirely by the Supercomputer. I'm testing what can come out of such a vague prompt.
+- **Supercomputer.** I'm also experimenting with Higgsfield's Supercomputer feature to make an action romance drama, with a plot and characters made entirely by the Supercomputer. I'm testing what can come out of such a vague prompt. My thoughts so far are on [What writing the story taught me](/final/short-drama/final-product/reflection).
 - **The short drama feature.** I explored Higgsfield's short drama feature, which builds a short drama from just a script. Because the Higgsfield MCP is blocked on my account, I couldn't use it. I watched YouTube videos of other creators using it, though, and it would be a cool thing to try in the future.
 
 ## What didn't work

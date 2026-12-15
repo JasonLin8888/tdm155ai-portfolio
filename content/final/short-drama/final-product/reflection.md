@@ -20,3 +20,11 @@ Some of my favorite ideas didn't fit (see [Ideas I let go](/final/short-drama/br
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
+
+## Trying the Supercomputer
+
+I experimented with Higgsfield's Supercomputer on an action romance drama, letting it make the plot and characters from a vague prompt. It's surprisingly cheap: the text generation is free, and it asks before it spends credits on images. Image generation isn't expensive either, about 1 credit or less per image. It made around 9 character images for me to choose from for about 8 credits.
+
+Because my prompt was so vague, it asked me questions about the plot: which of three options I wanted, how I wanted the story to progress, what the vibe should be. The characters were multiple choice too. It hasn't given me options for the outfits it's generating now, but a big part of its story is a bronze locket, and it let me pick which of three I liked.
+
+I like that it gives you options and lets you figure out the story without spending much. It's really good if you're starting from nothing. Since I already have my story in mind, for me it's more of an experiment.
