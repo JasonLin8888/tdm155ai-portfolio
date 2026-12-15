@@ -12,7 +12,7 @@ The cast as of December 14, 2026.
 | Character | Who they are |
 | --- | --- |
 | **Oliver Ashford** | The protagonist, an American of British descent: an artist with an underestimated crafter class. What he draws comes to life, starting with objects; creatures come later. He begins the story by forming a contract with the mascot, then grows his collection as the story goes on. A role guys can accept, and one that makes it natural for him not to be the strongest and to sometimes need saving. Not overpowered, not a returnee; his progression should feel earned. Personality: a normal guy, neither loud nor too quiet, and not messy. As an artist he has a strong personal aesthetic |
-| **Ryder** | The endgame love interest: the biker Oliver ends up with |
+| **Ryder** | The endgame love interest: the biker Oliver ends up with. A bit of a bad boy; overpowered lightning, shadow-walking and chains |
 | **Female love interest: the go-getter** | Decisive and extroverted: she knows what she wants and isn't afraid to say it, and she's warm, never bossy or heartless. It shows in her bold, confident style and her hair worn down. A new character, not Vanessa. Not designed yet |
 | **Female love interest: the bookworm** | Introverted, nerdy and conservative; glasses and ankle-length skirts. Not designed yet |
 | **Adrian Ouyang** | The second male lead: Oliver's rival, then revealed as his childhood friend |
@@ -29,7 +29,7 @@ The cast as of December 14, 2026.
 
 ![The endgame love interest's look](_images/endgame-love-interest.jpg)
 
-I picked his look on December 14: tousled dark brown hair, grey eyes, a black bomber jacket with red embroidery, cargo pants and a motorcycle helmet. He should be someone guys want to *be*, not just someone to date. His name, picked on December 14, is Ryder. He still needs a personality, a class and a voice.
+I picked his look on December 14: tousled dark brown hair, grey eyes, a black bomber jacket with red embroidery, cargo pants and a motorcycle helmet. He should be someone guys want to *be*, not just someone to date. His name, picked on December 14, is Ryder. On December 15 I decided the rest. He's a bit of a bad boy: macho, deep voice, smirks more than he talks, like the guy the main character ends up with in romance novels. His class is an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit, so he can grab Oliver while fighting off the monsters. He still needs a voice.
 
 ## Side characters from my own types
 
