@@ -48,4 +48,6 @@ I really like the progress bar along the top. It shows eight stages:
 
 ![The location plates: a pier at dawn, a rooftop water tower, a warehouse and rainy cobblestone streets](_images/supercomputer-locations.jpg)
 
+In the end I stopped the Supercomputer before it generated any actual film. The 6 clips would have cost 1,084 credits, and I only have about 1,400. If I had finished this experiment, I wouldn't have had enough left to make my actual final project. So planning, characters and images are cheap, but the video itself is where the cost is. That's true whether the Supercomputer makes it or I do.
+
 What I don't love yet are its options. For the director's vision it gave me three choices that were basically just two words each, like "stormy personality" or "locket heartbeat". I didn't really understand them, and they don't make much sense on their own. It feels very obviously AI, so I wish that part were better.
