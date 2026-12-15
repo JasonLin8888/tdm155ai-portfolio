@@ -1,6 +1,6 @@
 # TDM 155AI Portfolio
 
-My portfolio for TDM 155AI (*Making Stuff in the Age of AI*, Fall 2026), in three sections:
+My portfolio for TDM 155AI (*Media Production in the Age of AI*, Fall 2026), in three sections:
 
 | Section | What's in it |
 | --- | --- |
