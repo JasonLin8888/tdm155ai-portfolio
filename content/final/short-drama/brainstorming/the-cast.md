@@ -29,7 +29,7 @@ The cast as of December 14, 2026.
 
 ![The endgame love interest's look](_images/endgame-love-interest.jpg)
 
-I picked his look on December 14: tousled dark brown hair, grey eyes, a black bomber jacket with red embroidery, cargo pants and a motorcycle helmet. He should be someone guys want to *be*, not just someone to date. His name, picked on December 14, is Ryder. On December 15 I decided the rest. He's a bit of a bad boy: macho, deep voice, smirks more than he talks, like the guy the main character ends up with in romance novels. His class is an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit, so he can grab Oliver while fighting off the monsters. He still needs a voice.
+I picked his look on December 14: tousled dark brown hair, grey eyes, a black bomber jacket with red embroidery, cargo pants and a motorcycle helmet. He should be someone guys want to *be*, not just someone to date. His name, picked on December 14, is Ryder. On December 15 I decided the rest. He's a bit of a bad boy: macho, deep voice, talks plenty, often with a smirk, like the guy the main character ends up with in romance novels. His class is an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit, so he can grab Oliver while fighting off the monsters. He still needs a voice.
 
 ## Side characters from my own types
 
