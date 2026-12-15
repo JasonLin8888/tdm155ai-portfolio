@@ -59,6 +59,10 @@ My influences, as I described them to Claude on December 9, 2026.
 
 The BL dramas on DramaBox and Instagram Reels. See [BL micro-dramas](bl-micro-dramas.md).
 
+I also liked [this reel](https://www.instagram.com/reel/DfW7c3_AYvh/), a comedic romance. The art style was good, even though I already knew I wanted the hyperrealistic DramaBox style. I liked the pop-up in the corner of the screen that shows other characters piping in.
+
+I thought [this reel](https://www.instagram.com/reel/Dcd2VB7tq-N/) could be a good BL scene.
+
 ## Making gay feel normal
 
 [This Instagram reel](https://www.instagram.com/reel/DehRsifBSAF/) about *The Man with the Answers* (2021) talks about how being gay is normal, and what it probably feels like for straight people. I'm not sure whether I already had this idea in mind or it came after I watched the reel, but one of the intentions of my short drama is to normalize being gay. It shouldn't be a major part of the forbiddenness.
@@ -66,8 +70,6 @@ The BL dramas on DramaBox and Instagram Reels. See [BL micro-dramas](bl-micro-dr
 The goal is to give the audience the idea that it's normal and it's okay, while the action draws in the right audience. At the same time, I'm cautious about being too blatant, because if people feel like they're watching propaganda, they won't like it. So I'm keeping the message subtle but still there: it's okay, it's normal, and it's not a big deal.
 
 [Another reel](https://www.instagram.com/reel/DaMIzyVTrzk/) is about *Blue Film* (2025). The creator explains that *Blue Film* makes room for a lot of discussion about being gay and addresses the arguments of homophobic loudmouths. I did want something like that at some point, but I realized it's a bit too much and hard to fit into my drama.
-
-I also liked [this reel](https://www.instagram.com/reel/DfW7c3_AYvh/), a comedic romance. The art style was good, even though I already knew I wanted the hyperrealistic DramaBox style. I liked the pop-up in the corner of the screen that shows other characters piping in.
 
 ## From my own life
 
