@@ -14,3 +14,4 @@ What I'm drawing on for the continuation, and the research I did with Claude on 
 3. **[Protagonist powers](protagonist-powers.md)**: research into main-character powers across anime, manhwa, manhua and games.
 4. **[Action tropes everyone knows](action-tropes-everyone-knows.md)**: my action ideas matched to the Western movies and games most viewers already know.
 5. **[Six elements of a viral drama](six-elements-of-a-viral-drama.md)**: a creator's checklist for successful AI short dramas, checked against my plot.
+6. **[Videos I learned from](videos-i-learned-from.md)**: the YouTube tutorials that taught me how to make AI short dramas.
