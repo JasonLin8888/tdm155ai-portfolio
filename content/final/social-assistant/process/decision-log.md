@@ -9,6 +9,7 @@ Every decision about the app, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 15 | Use the API keys my class provides, so the AI costs nothing: Claude Sonnet through Harvard's HUIT API to pick clips, OpenAI's Whisper to transcribe, ElevenLabs for voices and fal for images and video in later modes. My Claude Pro and ChatGPT plans don't include API access |
 | Dec 15 | Track the process, brainstorming and inspiration on this site, in a branch |
 | Dec 15 | Not uploading recordings to YouTube as storage: its API has no way to download them back, and it re-compresses video. Storage is still open (see the v1 plan) |
 | Dec 15 | Spend no money on the app, which rules out paid storage such as Supabase Pro |
