@@ -57,4 +57,6 @@ While I was working on this project, I kept a running note on my phone of every 
 - [Reel](https://www.instagram.com/reel/De1hHEDJjUr/): "Cracked glass effect, could ask Claude to replicate"
 - [Reel](https://www.instagram.com/reel/DZe8bQDpOLW/): "Shutter effect for video editing"
 - [Reel](https://www.instagram.com/reel/De8SPjEAuV0/): "How to edit videos using Claude"
+- [Reel](https://www.instagram.com/reel/De9rQeqt-R9/): "Advanced video editing tutorial. Would be interesting to see how ai could make this simpler"
+- [Reel](https://www.instagram.com/reel/Df01B2NNigZ/): "Lowkey wanna do this so I have an excuse to go down the rabbit hole of whatever my mind is curious on with the excuse that I'm gonna make an ai video"
 - [Reel](https://www.instagram.com/reel/DdjVhIluofD/): "If I make enough ai skills, could I make my own video generation software?"
