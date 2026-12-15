@@ -21,4 +21,5 @@ Not every good idea fits the story. These are the ones I liked most but cut.
 
 - **Claude's *Spellbound Shift* draft.** See [The draft I threw out](the-draft-i-threw-out.md).
 - **A season built around a tournament or guild draft.** A tournament can still be one episode, but the season centers on the academy.
+- **Taking on homophobic arguments directly,** inspired by a reel about *Blue Film* (2025). It's a bit too much and hard to fit into the drama. See [Making gay feel normal](/final/short-drama/inspiration/what-i-read-and-watch#making-gay-feel-normal).
 - **Nature-themed factions** and a world with several named continents. I kept the place names but dropped the rest.

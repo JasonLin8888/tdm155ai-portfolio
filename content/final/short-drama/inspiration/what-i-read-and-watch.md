@@ -40,6 +40,8 @@ The BL dramas on DramaBox and Instagram Reels. See [BL micro-dramas](bl-micro-dr
 
 The goal is to give the audience the idea that it's normal and it's okay, while the action draws in the right audience. At the same time, I'm cautious about being too blatant, because if people feel like they're watching propaganda, they won't like it. So I'm keeping the message subtle but still there: it's okay, it's normal, and it's not a big deal.
 
+[Another reel](https://www.instagram.com/reel/DaMIzyVTrzk/) is about *Blue Film* (2025). The creator explains that *Blue Film* makes room for a lot of discussion about being gay and addresses the arguments of homophobic loudmouths. I did want something like that at some point, but I realized it's a bit too much and hard to fit into my drama.
+
 ## From my own life
 
 - **My TF's story,** which inspired the midterm's cheating subplot. I'm dropping that subplot, but the idea of real heartbreak stays.
