@@ -44,6 +44,17 @@ To test whether a 2D Des works beside a photorealistic Oliver, I made one short 
 
 The best take works better than I expected, but the model still struggles to keep Oliver and the world real while Des stays 2D. In another take, Oliver's hand tried to cup Des's head and looked like it was petting a sheet of paper. Des needs volume and mass so characters can touch him, without becoming a glossy 3D render. The answer is a painted-3D style, like *Arcane*: a solid 3D form with hand-painted, brushstroke textures.
 
+## Creating the monsters
+
+I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions.
+
+![My Higgsfield library while creating the monsters: training construct versions, breach hounds, the brute, the festival dragon in different breath colors, a Des sheet and the kitchen test shot](_images/monster-sheets.jpg)
+
+- **Breach hound:** several rounds of the wolf-like pack hunter with violet light in its cracks.
+- **Brute:** the hulking ape-like monster, tried in different colors before settling on dark obsidian with violet cracks.
+- **Festival dragon:** the S-rank boss, including versions with purple, blue, green and orange breath.
+- **Training construct:** several versions, including the labeled mech turnaround, which came out as a sci-fi robot rather than the stone-and-brass golem in the plot.
+
 ## What this round taught me
 
 - **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.
