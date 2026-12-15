@@ -110,6 +110,18 @@ For Adrian I'm using the same Pinterest references as in the midterm, and making
 
 Pinterest references: [1](https://pin.it/rUn4ZOrrT), [2](https://pin.it/2jYm8303I), [3](https://pin.it/5uiKJhB4Z), [4](https://pin.it/5mjjewVar), [5](https://pin.it/1erftyVPv)
 
+The new references just weren't doing it, so I went back to his reference sheet from the midterm. My only issue with it was that he doesn't look real enough. I don't mind him looking and sounding a bit older, since I want him to be a more macho guy. This is a fictional story, so he's not the usual college guy: audience members want to see a man of their dreams.
+
+![Adrian's midterm reference sheet](_images/adrian-midterm-sheet.jpg)
+
+First I edited it in Nano Banana 3 to look like a real photo:
+
+![Adrian, edited to look real](_images/adrian-sheet-real.jpg)
+
+Then I made him a bit tougher and manlier, with darker, rougher skin. This is the final sheet I'm using for his Element:
+
+![Adrian's final reference sheet](_images/adrian-sheet-final.jpg)
+
 ## Creating the monsters
 
 I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions. The color variants are on purpose: monsters come from different dungeons, and each dungeon has its own theme (fire, ice, moss and stone, lightning, shadow), so they don't all look plain and the same.
