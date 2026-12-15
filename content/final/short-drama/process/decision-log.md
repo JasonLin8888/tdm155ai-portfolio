@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 15 | Realism look changed to a bright, clean, high-budget vertical-drama style (deep focus, no film grain) instead of the film-photo look; all prompts now live in one prompt library |
 | Dec 14 | Two female love interests added: a bossy, dominant extrovert and an introverted, nerdy, conservative bookworm |
 | Dec 14 | The endgame love interest is named Ryder |
 | Dec 14 | The fake-dating friend is Dani, reusing her existing Higgsfield sheet |
