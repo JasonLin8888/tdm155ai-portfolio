@@ -28,15 +28,15 @@ function Breadcrumbs({ trail, title }) {
   );
 }
 
-function FolderList({ folder, items }) {
+function FolderList({ folder, items, plain = false }) {
   if (!items.length) return null;
   return (
-    <nav className="document-list" aria-label={`In ${folder.title}`}>
+    <nav className={`document-list${plain ? " document-list-plain" : ""}`} aria-label={`In ${folder.title}`}>
       {items.map((item, index) => (
         <Link className="document-link" href={item.href} key={item.slug}>
-          <span className="document-number">{item.kind === "folder" ? "▸" : String(index + 1).padStart(2, "0")}</span>
+          {!plain && <span className="document-number">{item.kind === "folder" ? "▸" : String(index + 1).padStart(2, "0")}</span>}
           <span className="document-copy">
-            <span className="eyebrow">{item.kind === "folder" ? `Folder · ${item.count} page${item.count === 1 ? "" : "s"}` : item.eyebrow}</span>
+            {!plain && <span className="eyebrow">{item.kind === "folder" ? `Folder · ${item.count} page${item.count === 1 ? "" : "s"}` : item.eyebrow}</span>}
             <strong>{item.title}</strong>
             {item.description && <span>{item.description}</span>}
           </span>
@@ -78,6 +78,15 @@ function ProjectPage({ entry, trail }) {
           {entry.content.trim()
             ? <div className="film-description"><Markdown doc={entry} /></div>
             : entry.description && <div className="film-description"><p>{entry.description}</p></div>}
+          {entry.repos.length > 0 && (
+            <div className="resource-buttons film-repos">
+              {entry.repos.map((repo) => (
+                <a key={repo.href} className="resource-button" href={repo.href} target="_blank" rel="noreferrer">
+                  {repo.title === "Repository" ? "GitHub repo" : repo.title} <span aria-hidden="true">↗</span>
+                </a>
+              ))}
+            </div>
+          )}
         </div>
         <VideoFrame src={entry.video} title={entry.title} vertical={vertical} />
       </section>
@@ -142,7 +151,7 @@ export default async function EntryPage({ params }) {
         {entry.kind === "folder" && (cards ? (
           <>
             <CardGrid items={entry.folders} numbering={entry.slug === "weekly" ? "week" : "roman"} label={`In ${entry.title}`} />
-            {entry.docs.length > 0 && <FolderList folder={entry} items={entry.docs} />}
+            {entry.docs.length > 0 && <FolderList folder={entry} items={entry.docs} plain />}
           </>
         ) : (
           <FolderList folder={entry} items={[...entry.folders, ...entry.docs]} />

@@ -9,4 +9,6 @@ order: 1
 status: In progress
 # The finished piece: a YouTube, Vimeo, or Google Drive link. Empty shows a placeholder.
 video: ""
+# The code on GitHub, shown as a "GitHub repo" button under the description.
+repo: https://github.com/JasonLin8888/choreographer
 ---

@@ -537,4 +537,6 @@ body { background: var(--paper); color: var(--ink); }
 @media (max-width: 560px) {
   .behind-grid-2, .behind-grid-3 { grid-template-columns: 1fr; }
 }
-.project .film-copy h1 { font-size: clamp(48px, 7.2vw, 108px); overflow-wrap: break-word; hyphens: auto; }
+.project .film-copy h1 { font-size: clamp(44px, 6vw, 92px); overflow-wrap: normal; hyphens: manual; }
+.film-repos { margin-top: 22px; }
+.document-list-plain .document-link { grid-template-columns: minmax(0, 1fr) 24px; }
