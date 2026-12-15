@@ -18,6 +18,8 @@ My influences, as I described them to Claude on December 9, 2026.
 - **Chinese wuxia and cultivation stories:** heroes who stumble on an ancient sword with a spirit inside, a tree spirit, an elixir, a book or an ancestor's spirit, and gain an unfair advantage by chance or bloodline.
 - **Isekai and time travel** stories.
 
+**Where Adrian came from.** [This Instagram reel](https://www.instagram.com/reel/De-Ba0vhNY0/) introduced me to a webtoon where the main character's childhood best friend comes back when they're adults, and they were kind of in love when they were younger. In that story, the protagonist thought the childhood friend was a girl, but it's actually a guy. I didn't use that part. I just had the childhood friend come back later, with the protagonist not remembering him, which comes from my own experience: I definitely don't remember all of my elementary school classmates. That was the inspiration for the childhood-best-friend trope.
+
 ## Anime
 
 - **_Fairy Tail_:** guilds that feel like families, one main kind of magic per person, and side characters who fall in love naturally.
