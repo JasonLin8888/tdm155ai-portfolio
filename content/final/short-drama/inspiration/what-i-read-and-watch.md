@@ -73,6 +73,11 @@ I also liked [this reel](https://www.instagram.com/reel/DfW7c3_AYvh/), a comedic
 
 I thought [this reel](https://www.instagram.com/reel/Dcd2VB7tq-N/) could be a good BL scene.
 
+[This reel](https://www.instagram.com/reel/Da5KaxCuS5K/) is probably an ad, but I wrote notes on it:
+
+> I liked the scene after the white guy runs to the square to find the other guy. I like how it's hazy in the background and then the white guy walks into view.
+> I also generally like the vibe. Very cinematic and has that emotional pull of sadness and the added BL vibes helped
+
 The more AI content I watched, the more I got recommended, like [this AI cartoon](https://www.instagram.com/reel/Dem66MlR3bi/).
 
 ## Making gay feel normal
