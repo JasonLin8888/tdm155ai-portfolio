@@ -87,6 +87,15 @@ For round 2 I used Oliver's character sheet as a reference so the two look relat
 
 ![Grandad, round 2, made with Oliver's sheet as a reference](_images/grandad-round-2.jpg)
 
+## Ryder
+
+I never made a character sheet for Ryder at first. All I had was this image from Higgsfield's influencer creator, which I made from two Pinterest references:
+
+- Face reference: [Pinterest](https://pin.it/4RtWK6Odc)
+- Outfit reference, the "Biker Boy Fit" board: [Pinterest](https://pin.it/7iD0hAPlD)
+
+![Ryder from Higgsfield's influencer creator: close-up and full body](_images/ryder-influencer.jpg)
+
 ## Creating the monsters
 
 I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions. The color variants are on purpose: monsters come from different dungeons, and each dungeon has its own theme (fire, ice, moss and stone, lightning, shadow), so they don't all look plain and the same.
