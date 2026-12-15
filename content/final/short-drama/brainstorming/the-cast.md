@@ -13,7 +13,7 @@ The cast as of December 14, 2026.
 | --- | --- |
 | **Oliver Ashford** | The protagonist, an American of British descent: an artist with an underestimated crafter class. What he draws comes to life, starting with objects; creatures come later. He begins the story by forming a contract with the mascot, then grows his collection as the story goes on. A role guys can accept, and one that makes it natural for him not to be the strongest and to sometimes need saving. Not overpowered, not a returnee; his progression should feel earned. Personality: a normal guy, neither loud nor too quiet, and not messy. As an artist he has a strong personal aesthetic |
 | **Ryder** | The endgame love interest: the biker Oliver ends up with |
-| **Female love interest: the boss** | Bossy, dominant, decisive and extroverted; it shows in her commanding style and her hair worn down. Not designed yet |
+| **Female love interest: the go-getter** | Decisive and extroverted: she knows what she wants and isn't afraid to say it, and she's warm, never bossy or heartless. It shows in her bold, confident style and her hair worn down. A new character, not Vanessa. Not designed yet |
 | **Female love interest: the bookworm** | Introverted, nerdy and conservative; glasses and ankle-length skirts. Not designed yet |
 | **Adrian Ouyang** | The second male lead: Oliver's rival, then revealed as his childhood friend |
 | **Dani** | Oliver's friend who fake-dates him to help him out, reusing her existing Higgsfield sheet |
