@@ -51,7 +51,7 @@ I generated sheets for every monster in the plot, using the monster prompts in t
 ![My Higgsfield library while creating the monsters: training construct versions, breach hounds, the brute, the festival dragon in different breath colors, a Des sheet and the kitchen test shot](_images/monster-sheets.jpg)
 
 - **Breach hound:** several rounds of the wolf-like pack hunter with violet light in its cracks.
-- **Brute:** the hulking ape-like monster, tried in different colors before settling on dark obsidian with violet cracks.
+- **Brute:** the hulking ape-like monster, tried in several colors, including dark obsidian with violet cracks.
 - **Festival dragon:** the S-rank boss, including versions with purple, blue, green and orange breath.
 - **Training construct:** several versions, including the labeled mech turnaround, which came out as a sci-fi robot rather than the stone-and-brass golem in the plot.
 
