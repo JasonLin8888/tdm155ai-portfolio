@@ -34,3 +34,7 @@ Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon br
 **Grandad's sketchbook.** A worn, string-bound sketchbook with a leather cover, its pages full of ink drawings of fantasy creatures. The contract falls out of it.
 
 ![Grandad's sketchbook](_images/prop-sketchbook.jpg)
+
+**The contract.** A folded, cracked sheet of old paper covered in faded handwriting, with a stamp and a wax seal at the bottom. It falls out of the sketchbook, and Oliver's blood lands on it.
+
+![The contract](_images/prop-contract.jpg)
