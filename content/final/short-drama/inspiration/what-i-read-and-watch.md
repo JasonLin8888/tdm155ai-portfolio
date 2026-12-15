@@ -20,7 +20,11 @@ My influences, as I described them to Claude on December 9, 2026.
 
 **Where Adrian came from.** [This Instagram reel](https://www.instagram.com/reel/De-Ba0vhNY0/) introduced me to a webtoon where the main character's childhood best friend comes back when they're adults, and they were kind of in love when they were younger. In that story, the protagonist thought the childhood friend was a girl, but it's actually a guy. Bonus points that it was BL. I didn't use that part. I just had the childhood friend come back later, with the protagonist not remembering him, which comes from my own experience: I definitely don't remember all of my elementary school classmates. That was the inspiration for the childhood-best-friend trope.
 
-**Where midterm Oliver's healer class came from.** [This Instagram post](https://www.instagram.com/p/DeWaRgqgrUx/) was the inspiration for making Oliver a healer in my midterm. In the continuation he's a crafter instead.
+**Where midterm Oliver's healer class came from.** [This Instagram post](https://www.instagram.com/p/DeWaRgqgrUx/) was the inspiration for making Oliver a healer in my midterm. My note on it was, quite literally:
+
+> FINALLY FIGURED OUT THE ROMANCE PART!!! If I have one of them be a healer than there could be a love interest there
+
+In the continuation he's a crafter instead.
 
 **Heaven and gods who aren't truly good.** I liked [this reel](https://www.instagram.com/reel/De4B48kjvsT/), and it made me wonder about creating scenes in the skies, or having a Heaven, and how Heaven and gods are not always truly good.
 
