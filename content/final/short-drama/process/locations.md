@@ -35,6 +35,8 @@ Then I used the front view as the only reference to make more angles, so the hou
 
 ![Looking back at the attic door and the stairs](_images/manor-attic-reverse.jpg)
 
+The view back toward the door took several tries. The model kept flipping left and right but forgetting that the easel, stool and armchair were against the window wall, so they should be nearest the camera, and that from this side you see the back of everything. I ended up drawing out where everything sits in the room like a blueprint and spelling out the order in the prompt.
+
 ### The first version: the cottage
 
 Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon break reaches the cottage.
