@@ -13,6 +13,14 @@ The places the story happens, generated with Nano Banana Pro in Higgsfield. Each
 
 ![Grandad's manor house](_images/manor-exterior.jpg)
 
+Then I used the front view as the only reference to make more angles, so the house stays the same: the front door, the side with the conservatory (where the kitchen is), and the house at dusk.
+
+![The front door](_images/manor-door.jpg)
+
+![The kitchen side, with the conservatory](_images/manor-kitchen-side.jpg)
+
+![The house at dusk](_images/manor-dusk.jpg)
+
 ### The first version: the cottage
 
 Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon break reaches the cottage.
