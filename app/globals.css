@@ -540,3 +540,11 @@ body { background: var(--paper); color: var(--ink); }
 .project .film-copy h1 { font-size: clamp(44px, 6vw, 92px); overflow-wrap: normal; hyphens: manual; }
 .film-repos { margin-top: 22px; }
 .document-list-plain .document-link { grid-template-columns: minmax(0, 1fr) 24px; }
+.behind-cover { display: block; width: 100%; aspect-ratio: 16 / 10; margin: 0; border: 1px solid var(--line); border-radius: 8px; object-fit: cover; object-position: top; background: var(--wash); }
+.behind-cover-empty { display: grid; place-items: center; color: var(--muted, #6b7280); font-size: 13px; }
+/* Cards are flat (head, foot just hold their children) unless they have pictures: then each card is three rows of
+   the grid (title and subtitle, picture, status) so the pictures line up across the row. */
+.behind-head, .behind-foot { display: contents; }
+.behind-grid-covers .behind-card { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 18px; }
+.behind-grid-covers .behind-head, .behind-grid-covers .behind-foot { display: flex; flex-direction: column; gap: 10px; }
+.behind-grid-covers .behind-foot .behind-arrow { margin-top: 0; padding-top: 4px; }
