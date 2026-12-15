@@ -30,3 +30,16 @@ Because my prompt was so vague, it asked me questions about the plot: which of t
 I like that it gives you options and lets you figure out the story without spending much. It's really good if you're starting from nothing. Since I already have my story in mind, for me it's more of an experiment.
 
 Next it asked me to approve 8 location images, and all of them together cost only 1 credit. That's a lot cheaper than my usual workflow: talking through the character designs with Claude, then copying each prompt into Higgsfield's image generator, where Nano Banana Pro costs me about 2 credits per image. The Supercomputer also condenses my Claude chat and the Higgsfield image generation into one chat, which is nice.
+
+I really like the progress bar along the top. It shows eight stages:
+
+1. Story pass: characters, arc, tension, dramaturg, 12 scenes, about 120 seconds. This is everything it got from prompting me and giving me options.
+2. Director vision and treatment. For mine, "A: locket heartbeat" was chosen.
+3. Build character sheets and location plates, and lock their descriptions. It already seemed to be doing this before it got there.
+4. Visual style lock: a film lock plus scene locks.
+5. Shot plan, with beats and junctions.
+6. Show the style and shot plan for approval.
+7. Write prompts for each clip and generate all the clips.
+8. Verify all the clips, stitch them into the final film, and deliver.
+
+What I don't love yet are its options. For the director's vision it gave me three choices that were basically just two words each, like "stormy personality" or "locket heartbeat". I didn't really understand them, and they don't make much sense on their own. It feels very obviously AI, so I wish that part were better.
