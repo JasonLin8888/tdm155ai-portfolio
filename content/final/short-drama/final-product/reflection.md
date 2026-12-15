@@ -28,3 +28,5 @@ I experimented with Higgsfield's Supercomputer on an action romance drama, letti
 Because my prompt was so vague, it asked me questions about the plot: which of three options I wanted, how I wanted the story to progress, what the vibe should be. The characters were multiple choice too. It hasn't given me options for the outfits it's generating now, but a big part of its story is a bronze locket, and it let me pick which of three I liked.
 
 I like that it gives you options and lets you figure out the story without spending much. It's really good if you're starting from nothing. Since I already have my story in mind, for me it's more of an experiment.
+
+Next it asked me to approve 8 location images, and all of them together cost only 1 credit. That's a lot cheaper than my usual workflow: talking through the character designs with Claude, then copying each prompt into Higgsfield's image generator, where Nano Banana Pro costs me about 2 credits per image. The Supercomputer also condenses my Claude chat and the Higgsfield image generation into one chat, which is nice.
