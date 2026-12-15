@@ -1,6 +1,6 @@
 ---
 title: Locations
-description: "The settings for the short drama, generated in Higgsfield with Nano Banana Pro."
+description: "The settings and props for the short drama, generated in Higgsfield with Nano Banana Pro."
 order: 6
 author: Claude
 ---
@@ -24,3 +24,13 @@ Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon br
 **Attic.** Where Oliver finds the sketchbook and the contract: stacks of old sketchbooks and canvases, an easel, and the iron-strapped wooden chest he cuts his palm on.
 
 ![The cottage attic](_images/cottage-attic.jpg)
+
+## Props
+
+**The chest.** The old wooden chest in the attic, with rusted iron straps, splintered boards and a padlock. Oliver cuts his palm on it in Episode 1.
+
+![The attic chest](_images/prop-chest.jpg)
+
+**Grandad's sketchbook.** A worn, string-bound sketchbook with a leather cover, its pages full of ink drawings of fantasy creatures. The contract falls out of it.
+
+![Grandad's sketchbook](_images/prop-sketchbook.jpg)
