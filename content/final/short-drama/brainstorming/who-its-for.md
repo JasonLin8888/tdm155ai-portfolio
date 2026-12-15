@@ -14,6 +14,10 @@ Decided on December 14, 2026.
 
 I'll post on Instagram Reels, TikTok and YouTube Shorts as well as submitting it for class. Since the audience is mostly English-speaking, names and the setting stay Western. I'm borrowing what works from the Chinese short-drama industry (duanju), but keeping Chinese elements light: they belong to Chinese characters like Adrian, the way they're part of my own life as a Chinese American.
 
+## Normal, not forbidden
+
+Being gay isn't the obstacle in this story. The message is that it's normal and not a big deal, kept subtle so it never feels like propaganda. See [Making gay feel normal](/final/short-drama/inspiration/what-i-read-and-watch#making-gay-feel-normal).
+
 ## Why the action stays
 
 For BL fans alone, the action isn't strictly necessary. I'm keeping it because it's what makes the story *mine*: League of Legends, Genshin Impact and action webtoons are what I grew up on, and I'll enjoy making it. It's also the bridge to the second audience. Guys who don't know romance tropes all know action tropes, so I'm using the ones a Western audience recognizes instantly (see [Action tropes everyone knows](/final/short-drama/inspiration/action-tropes-everyone-knows)).

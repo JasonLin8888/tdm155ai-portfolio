@@ -34,6 +34,12 @@ My influences, as I described them to Claude on December 9, 2026.
 
 The BL dramas on DramaBox and Instagram Reels. See [BL micro-dramas](bl-micro-dramas.md).
 
+## Making gay feel normal
+
+[This Instagram reel](https://www.instagram.com/reel/DehRsifBSAF/) about *The Man with the Answers* (2021) talks about how being gay is normal, and what it probably feels like for straight people. I'm not sure whether I already had this idea in mind or it came after I watched the reel, but one of the intentions of my short drama is to normalize being gay. It shouldn't be a major part of the forbiddenness.
+
+The goal is to give the audience the idea that it's normal and it's okay, while the action draws in the right audience. At the same time, I'm cautious about being too blatant, because if people feel like they're watching propaganda, they won't like it. So I'm keeping the message subtle but still there: it's okay, it's normal, and it's not a big deal.
+
 ## From my own life
 
 - **My TF's story,** which inspired the midterm's cheating subplot. I'm dropping that subplot, but the idea of real heartbreak stays.
