@@ -52,6 +52,12 @@ Two sheets from my first round of Grandad: a cream cable-knit cardigan with elbo
 
 ![Grandad, round 1: the same look laid out as a reference sheet pinned to a corkboard](_images/grandad-round-1-b.jpg)
 
+## Grandad, round 2
+
+For round 2 I used Oliver's character sheet as a reference so the two look related. Same outfit, but now on a plain background with no text: four full-body views and four close-up expressions.
+
+![Grandad, round 2, made with Oliver's sheet as a reference](_images/grandad-round-2.jpg)
+
 ## Creating the monsters
 
 I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions. The color variants are on purpose: monsters come from different dungeons, and each dungeon has its own theme (fire, ice, moss and stone, lightning, shadow), so they don't all look plain and the same.
