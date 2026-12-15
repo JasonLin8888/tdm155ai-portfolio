@@ -51,6 +51,10 @@ What it took, in order:
 5. **Manhwa-style fur.** Smooth, flowing locks of fur instead of realistic strands, to make him look more fantastical. It was a bit better.
 6. **Fixing the color.** His head and body kept washing out to a dusty periwinkle, duller than my 2D design, so I worked on matching them to its exact colors.
 
+**Approved (December 15).** The final Des: my 2D design as a 3D fantasy creature, with manhwa-style fur and the deep indigo of the original.
+
+![The approved Des: front, three-quarter, side and back views](_images/des-approved.jpg)
+
 ## First test shot: Oliver and Des together
 
 To test whether a 2D Des works beside a photorealistic Oliver, I made one short shot in Grandad's kitchen: Oliver at the table scratching Des's head.
