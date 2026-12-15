@@ -5,7 +5,7 @@ order: 8
 author: Claude
 ---
 
-These are story ideas I wrote in my phone's notes app before the series took shape. They're brain dumps, so they're messy, and they're copied as I wrote them. Neither became the series, but both play with a modern person who knows all the tropes landing inside a story, which is where [the narrator idea](ideas-i-let-go.md) came from.
+These are story ideas I wrote in my phone's notes app before the series took shape. They're brain dumps, so they're messy, and they're copied as I wrote them. Neither became the series, but both play with a modern person who knows all the tropes landing inside a story, the same idea behind [the narrator I cut](ideas-i-let-go.md).
 
 ## "Story idea" (November 9, 2026, 8:43 a.m.)
 
