@@ -21,6 +21,12 @@ Then I used the front view as the only reference to make more angles, so the hou
 
 ![The house at dusk](_images/manor-dusk.jpg)
 
+**The kitchen.** One image of a room isn't enough, because the model makes up whatever the camera hasn't seen, differently in every clip. So I made the main view first, then used it as the reference for the other side of the room.
+
+![The kitchen: the leaded windows on the right, the cream range cooker on the left](_images/manor-kitchen.jpg)
+
+![The other way: the doorway to the hall and the range on the right](_images/manor-kitchen-reverse.jpg)
+
 ### The first version: the cottage
 
 Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon break reaches the cottage.
