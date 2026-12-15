@@ -83,6 +83,10 @@ I generated sheets for every monster in the plot, using the monster prompts in t
 
 ![The final breach hound: front, three-quarter and side views](_images/breach-hound-final.jpg)
 
+**Final design: the festival dragon.** I liked the first variant best, but I wanted it more realistic, like the dragons in DramaBox action dramas. This version keeps that design (dark scales, curved horns, bat-like wings and glowing violet cracks) with a more realistic, solid look.
+
+![The final festival dragon: front, three-quarter and side views](_images/festival-dragon-final.jpg)
+
 **Final design: the training construct.** Harvey's practice golem for Episode 2: cracked stone plates held together with brass fittings and cables, with glowing blue lines running through it.
 
 ![The final training construct: front, side and three-quarter views](_images/training-construct-final.jpg)
