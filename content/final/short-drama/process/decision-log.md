@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 15 | Cut what gets made to 5 episodes, about 7 minutes, because my credits cover only about 8 minutes of 480p video. The 16-episode season stays as the long-term plan |
 | Dec 15 | Ryder: a bit of a bad boy with a deep voice; an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit |
 | Dec 15 | The first female love interest is decisive, not bossy: she knows what she wants and isn't afraid to say it. She's a new character, not Vanessa |
 | Dec 15 | The narrator returns as Oliver telling the story from a little later; every episode now opens on its most intense 10 seconds. From [Six elements of a viral drama](/final/short-drama/inspiration/six-elements-of-a-viral-drama) |
