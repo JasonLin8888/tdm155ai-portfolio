@@ -75,6 +75,8 @@ The goal is to give the audience the idea that it's normal and it's okay, while 
 
 [Another reel](https://www.instagram.com/reel/DaMIzyVTrzk/) is about *Blue Film* (2025). The creator explains that *Blue Film* makes room for a lot of discussion about being gay and addresses the arguments of homophobic loudmouths. I did want something like that at some point, but I realized it's a bit too much and hard to fit into my drama.
 
+I stumbled across [a reel](https://www.instagram.com/reel/DXu2G9yhTU5/) about the queer film *How the Moon Fell from the Sky and No One Even Noticed*, and I loved this film so much. It's a good tragic BL, and it's also part of my inspiration.
+
 ## From my own life
 
 - **My TF's story,** which inspired the midterm's cheating subplot. I'm dropping that subplot, but the idea of real heartbreak stays.
