@@ -48,8 +48,8 @@ What it took, in order:
 2. **Painted-3D, like *Arcane*.** The plan after the first test shot, so he'd have volume. I decided against it: I wanted him to look like he existed in real life.
 3. **"Real life" went too far.** The prompt turned him into a real animal, like a kitten with rabbit ears, and he lost the big eyes, the huge tail, the saturated color and the sparkles.
 4. **A fantasy creature in a live-action film.** Keeping his cute proportions and magical details from the 2D design brought the appeal back.
-5. **Manhwa-style fur.** Smooth, flowing locks of fur instead of realistic strands made him feel more fantastical.
-6. **Fixing the color.** His head and body kept washing out to a dusty periwinkle, so I matched them to the exact colors of my 2D design.
+5. **Manhwa-style fur.** Smooth, flowing locks of fur instead of realistic strands, to make him look more fantastical. It was a bit better.
+6. **Fixing the color.** His head and body kept washing out to a dusty periwinkle, duller than my 2D design, so I worked on matching them to its exact colors.
 
 ## First test shot: Oliver and Des together
 
