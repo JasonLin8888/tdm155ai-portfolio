@@ -96,6 +96,10 @@ I never made a character sheet for Ryder at first. All I had was this image from
 
 ![Ryder from Higgsfield's influencer creator: close-up and full body](_images/ryder-influencer.jpg)
 
+Then I made his character sheet in Nano Banana 3 from that image:
+
+![Ryder's character sheet: front, three-quarter, side and back views, plus three expressions](_images/ryder-sheet.jpg)
+
 ## Adrian
 
 For Adrian I'm using the same Pinterest references as in the midterm, and making him again in Nano Banana 3. I don't mind if he looks different from the midterm.
