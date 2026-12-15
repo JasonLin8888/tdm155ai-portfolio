@@ -69,6 +69,10 @@ I generated sheets for every monster in the plot, using the monster prompts in t
 - **Festival dragon:** the S-rank boss, in purple, blue, green and orange dungeon themes.
 - **Training construct:** several versions, including the labeled mech turnaround, which came out as a sci-fi robot rather than the stone-and-brass golem in the plot.
 
+**Final design: the training construct.** Harvey's practice golem for Episode 2: cracked stone plates held together with brass fittings and cables, with glowing blue lines running through it.
+
+![The final training construct: front, side and three-quarter views](_images/training-construct-final.jpg)
+
 ## What this round taught me
 
 - **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.
