@@ -28,7 +28,7 @@ Romance tropes I like: slow burn, childhood friends, rivals to lovers, forced pr
 
 ## The narrator (cut)
 
-I planned a narrator with a system that told her everyone's secrets, but I cut her on December 14. See [Ideas I let go](ideas-i-let-go.md).
+I planned a narrator with a system that told her everyone's secrets, but I cut her on December 14. See [Ideas I let go](ideas-i-let-go.md). On December 15 a narrator came back in a new form: Oliver himself, telling the story from a little later (see [Six elements of a viral drama](/final/short-drama/inspiration/six-elements-of-a-viral-drama)).
 
 ## What the series is saying
 

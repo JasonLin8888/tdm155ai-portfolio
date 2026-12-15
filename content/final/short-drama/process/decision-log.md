@@ -9,6 +9,8 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 15 | The narrator returns as Oliver telling the story from a little later; every episode now opens on its most intense 10 seconds. From [Six elements of a viral drama](/final/short-drama/inspiration/six-elements-of-a-viral-drama) |
+| Dec 15 | Episode 1 opens on the monster crashing through the kitchen window, then jumps back to "3 hours earlier" |
 | Dec 15 | Realism look changed to a bright, clean, high-budget vertical-drama style (deep focus, no film grain) instead of the film-photo look; all prompts now live in one prompt library |
 | Dec 14 | Two female love interests added: a bossy, dominant extrovert and an introverted, nerdy, conservative bookworm |
 | Dec 14 | The endgame love interest is named Ryder |

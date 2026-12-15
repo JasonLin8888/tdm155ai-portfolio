@@ -15,7 +15,7 @@ Not every good idea fits the story. These are the ones I liked most but cut.
 
 **Why I loved her:** she made the tropes fun instead of cringey. She could laugh at the clichés along with the audience, which was going to help skeptical viewers keep watching.
 
-**Cut on December 14,** after the first full season plot was drafted. In the draft, her commentary moved to Des, the smug mascot, who is already in every scene. I couldn't find a way for her to fit once I realized my audience is mostly guys who don't usually watch romance short dramas. BL and romance fans will watch regardless of the action, so I have to draw the rest in with action and make the story as relatable as possible. That's also why I wanted the voice the audience follows to be a guy.
+**Cut on December 14,** after the first full season plot was drafted. In the draft, her commentary moved to Des, the smug mascot, who is already in every scene. I couldn't find a way for her to fit once I realized my audience is mostly guys who don't usually watch romance short dramas. BL and romance fans will watch regardless of the action, so I have to draw the rest in with action and make the story as relatable as possible. That's also why I wanted the voice the audience follows to be a guy. On December 15 the narrator came back in that form: Oliver himself, looking back on the story.
 
 ## Also set aside
 
