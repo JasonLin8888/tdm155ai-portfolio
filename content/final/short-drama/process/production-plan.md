@@ -45,6 +45,7 @@ Other creators use ChatGPT for the script, Nano Banana for casting, Seedance for
 ## Learning Higgsfield
 
 - **Higgsfield Academy.** I'm working through Higgsfield Academy to learn how to make videos.
+- **Cinema Studio 4.0.** I also experimented with Higgsfield's Cinema Studio 4.0 and made a 5-second video from the prompt "create a romantic drama scene with action elements."
 - **The short drama feature.** I explored Higgsfield's short drama feature, which builds a short drama from just a script. Because the Higgsfield MCP is blocked on my account, I couldn't use it. I watched YouTube videos of other creators using it, though, and it would be a cool thing to try in the future.
 
 ## What didn't work
