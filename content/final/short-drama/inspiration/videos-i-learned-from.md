@@ -11,4 +11,4 @@ These are the videos that helped me learn how to make AI videos for this project
 
 ![A tutorial I learned from](https://www.youtube.com/watch?v=EH8PS_sbK-8)
 
-![A tutorial I learned from (the part I used starts at 5:36)](https://www.youtube.com/watch?v=xa8D4lwOfOc)
+![A tutorial I learned from](https://www.youtube.com/watch?v=xa8D4lwOfOc)
