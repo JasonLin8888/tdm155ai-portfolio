@@ -1,0 +1,107 @@
+---
+title: Decisions so far
+description: "The running list of what Jason has decided about the software while it's built, and the calls Claude made that are still to be confirmed."
+order: 2
+updated: 2026-12-15
+author: Claude
+---
+
+*Kept by Claude while designing and building, and updated at each step. "Claude's calls" are choices Claude made during the build that Jason hasn't confirmed yet.*
+
+Running list of what Jason has decided. Newest at the bottom of each section.
+
+## Scope and users
+- Keep the full 10-stage scope for now; cut later as needed.
+- First user: Jason, choreographing for the Harvard Asian American Dance Troupe (AADT).
+- Typical piece: ~3 minutes, ~3 songs spliced together, 8-count based. Styles: Chinese traditional and hip hop.
+- The three stages that must work best: **music cut**, **notes for building the choreography**, **blocking formations**.
+- Final deliverable includes a real dance choreographed with the software.
+
+## Platform
+- Web app for dancers (viewing), a limited web version for choreographers, and a downloadable desktop version for choreographers that adds the paste-a-link (yt-dlp) feature.
+- No hosting on our side. Users save to their computer, Google Drive, or YouTube.
+
+## Music and counts
+- Lyrics: LRCLIB (free time-synced lyrics).
+- The user sets count 1; the app detects beats/BPM for the rest.
+- Count grid: 4, 6, or 8 counts, with a long line on count 1 and short lines on the rest.
+- Lyrics follow the music cut.
+- Notes attach to positions in the original songs. To test: watch what a choreographer actually does when editing a cut after notes exist.
+
+## Interface
+- A row of stage tabs across the top (in addition to Next buttons).
+- Playback speeds 0.5, 0.6, 0.7, 0.8, 0.9 (and 1.0), plus mirror view.
+
+## AI
+- Beat/BPM detection, lyric syncing, pose tracking (MediaPipe or OpenPose) for drawn effects and for cleaning (comparing dancers to a reference).
+
+## Academic research (TF's suggestion)
+- Research how French and Russian ballet choreographers recorded and communicated dances with diagrams and music scores, and connect it to the software's design.
+
+## Build (started 2026-12-02)
+- Stack: Vite + React + TypeScript web app in `app/` (its own git repo). Vite instead of Next.js because the app runs entirely in the browser, and Tauri (for the desktop version) works with it directly.
+- Saved in the browser (IndexedDB); no accounts or server.
+- Built first: home, music upload, music cut editor. Notes and blocking are next.
+- Count 1 detection: the app walks the detected first beat back to the start of the song, so count 1 starts on a beat but not necessarily the real downbeat. The user sets the real count 1 with "Count 1 is here".
+
+## Notes stage (built 2026-12-09, step 2)
+- Built from Jason's user-flow draft (step 5): lyrics and counts scroll with the music, notes pinned to a lyric or a count, author's name on each note.
+- Claude's calls, still to be confirmed by Jason: notes on counts go in the left margin and notes on lyrics in the right; an 8-count that doesn't start on count 1 is labeled "Pickup"; playback speed resets to 1× when leaving the stage.
+- Not yet tested by Jason with real music and real LRCLIB lyrics (Claude could only test with stand-in lyrics).
+
+## Blocking (decided 2026-12-15)
+- Order: Blocking before Record, since it's one of the three stages that must work best.
+- Dancers: usually 8–35 per piece. Each has a name, shown on stage as initials like arrangeus (an extra letter when two share initials), with the full name in a grey subtitle.
+- Colors: every dancer has one, and colors can change within a formation to show different choreography in the same formation (left vs right, canon or ripple entrances, which count someone comes in on).
+- Formations and counts: choreographers usually place formations by artistic vision and the music (the chorus gets a formation, small groups get theirs), so formations aren't forced onto a grid. Jason thinks also aligning them to counts would make transitions cleaner and fix messy formation changes, but worried transitions are hard to predict. Agreed middle ground: place a formation where it makes sense, snapped to a count 1 (or any count); each transition has a length in counts (default 8), or "untimed" until it's worked out in rehearsal.
+- Stage: grid with numbered marks along the front, audience at the bottom.
+- Paths: Jason asked whether AI could generate them. Plan: no extra download needed; it runs in the app. Assign who goes to which spot with the least total travel (Hungarian algorithm), route paths around each other, and warn about collisions or moves too far for their counts.
+- Dancer view ("show only me"): a later feature.
+- Built in two parts: part 1 (step 3, 2026-12-15): dancers, stage, formations on counts, straight-line moves. Part 2: AI paths and transition warnings.
+- Claude's calls in part 1, still to be confirmed: a formation is set on the count dancers arrive, with the transition counts just before it; dancers added while a formation is showing join it in free spots; a formation sits at the first place its music plays (a repeated chorus doesn't repeat its formations).
+
+## Documentation workflow (2026-12-15)
+- Each step: a step page in the portfolio whose "Code:" line links to the step's commit. No git tags (decided 2026-12-15: tags only fed those links and slowed Jason down; steps 1–3 have tags, later steps don't).
+- Portfolio changes from the choreographer session go to the `choreographer-progress` branch of the portfolio repo, never `main`. A separate Claude session manages the website and merges them. (Steps 2 and 3 were pushed straight to `main` before this was set up.)
+
+## Blocking paths (built 2026-12-15, step 4)
+- Paths are planned in the app (no extra download): straight lines first; dancers who'd come too close curve aside or start a little later. "Straight" turns planning off.
+- Transition check flags pairs who bump into each other and dancers who'd have to run (more than 1.5 grid squares a count; Claude's threshold, to be tuned with Jason).
+- "Least walking" reassigns who stands in which spot (Hungarian algorithm), for everyone or just the selected dancers.
+
+## Record (built 2026-12-15, step 5)
+- Built from Jason's user-flow draft (steps 6–7): record yourself or upload videos with the notes on screen; countdown defaults to 3 s; takes are saved and can be downloaded, watched again, and noted.
+- Claude's calls, still to be confirmed: the music is recorded straight from the app into the video (clean sound, exact sync) rather than through the camera mic; the mic can be mixed in. Countdown choices none/3/5/10 s with beeps. Notes made while watching a take are ordinary notes pinned to the song (so they show in Notes, tagged with the take), not notes on the video itself; drawing on video is left for Rehearsal.
+- Uploaded videos are lined up with the cut automatically by matching onsets in their sound; if the match isn't clear, the app says so and the user nudges by a count or 0.1 s.
+- Google Drive / YouTube upload from the app: later (needs sign-in with those services).
+- Not yet tried by Jason with his real camera and music.
+
+## Rehearsal and Final edit (decided 2026-12-15)
+Talked through in chat before moving the build to Claude Code on Jason's Mac.
+
+### Rehearsal (stage 6)
+- Upload rehearsal videos; reuse Record's upload and line-up-by-sound, so every comment also lands on a count ("8-count 12, count 3"), not just a timestamp.
+- Comments pinned to an exact frame (frame.io-style), each optionally with a drawing on that frame: arrow, circle, freehand line. Replies, and a "fixed" checkmark so cleaning notes become a checklist.
+- Jason chose: **tag dancers in comments** (from the Blocking cast, e.g. "@Amy arms higher"); sets up the later dancer view.
+- Jason chose: **AI pose tracking for cleaning**: MediaPipe pose on rehearsal videos, compared with a reference video (e.g. a take from Record) to flag where arms or timing differ.
+
+### Final edit (stage 7)
+- Jason chose: **clean music swap + trim**: replace the phone's audio with the music cut, lined up automatically (Record's sound matching); trim start/end and cut out stops.
+- Jason chose: **color looks + drawn effects**: a few color presets plus brightness/contrast; animations that follow dancers, using the same pose tracking as Rehearsal.
+- Not chosen for now: titles/credits, multiple camera angles.
+- Export: **MP4 made in the browser with ffmpeg.wasm** (Jason's choice; a one-time download inside the app).
+
+### Build order (deadline not given; assume about a week, so the core of each stage first)
+1. Rehearsal core: upload + line up, frame-exact comments with drawings, replies, "fixed", dancer tags.
+2. Final edit core: clean music swap, trim/cut, color looks, MP4 export with ffmpeg.wasm.
+3. Pose tracking (MediaPipe), shared by the next two.
+4. Cleaning comparison against a reference video (Rehearsal).
+5. Drawn effects that follow dancers (Final edit). Hardest; last.
+After each: a step page on the portfolio's `choreographer-progress` branch (see app/AGENTS.md).
+
+## Rehearsal core (built 2026-12-15, step 6)
+- Built from the Rehearsal plan above: upload + line up by sound (shared with Record), frame-exact comments with drawings, replies, "fixed", dancer tags.
+- Claude's calls, still to be confirmed: rehearsal videos are kept apart from Record's takes (they don't show up in Record). A comment is pinned to a frame of its video, not to a song moment like notes; its count is worked out from where the video is lined up, so re-lining a video moves its comments' counts with it. Rehearsal comments don't show in Notes.
+- Drawing: arrow, circle, pen, five colors; a drawing shows only when paused on its frame (frame.io-style). Tags are "@" + the dancer's full name, picked from a menu; replies can tag too.
+- Marking a comment fixed records who checked it. The list starts on "To fix", so fixed comments drop out of it (switch to "Fixed" or "All" to see them). Mirror is off by default here (on in Record).
+- Not yet tried by Jason with a real rehearsal video (Claude tested with a generated test video).
