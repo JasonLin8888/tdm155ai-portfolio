@@ -34,9 +34,9 @@ In the continuation he's a crafter instead.
 
 **Heaven and gods who aren't truly good.** I liked [this reel](https://www.instagram.com/reel/De4B48kjvsT/), and it made me wonder about creating scenes in the skies, or having a Heaven, and how Heaven and gods are not always truly good.
 
-## Magic fights and my "AI video generation ideas" note
+## Magic fights and my "Ai video generation idea" note
 
-[This reel](https://www.instagram.com/reel/DfXO0XJPE7C/) inspired me to have magical fights. It and other videos like it led me to start a note on my phone called "AI video generation ideas". This is what the note says:
+[This reel](https://www.instagram.com/reel/DfXO0XJPE7C/) inspired me to have magical fights. It and other videos like it led me to start a note on my phone called "Ai video generation idea". I wrote it on November 27, 2026, at 2:17 a.m., after walking home to Currier in the rain. This is what the note says:
 
 > Modern urban fantasy, mythology type story. Action
 >
