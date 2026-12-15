@@ -22,6 +22,7 @@ Every decision about the series, newest first. This page is updated as I work.
 | Dec 15 | Realism look changed to a bright, clean, high-budget vertical-drama style (deep focus, no film grain) instead of the film-photo look; all prompts now live in one prompt library |
 | Dec 14 | Two female love interests added: a bossy, dominant extrovert and an introverted, nerdy, conservative bookworm |
 | Dec 15 | Ryder is renamed Rhyder |
+| Dec 15 | Adrian can look and sound older and more macho. It's a fictional story, so he's not the usual college guy: audience members want to see a man of their dreams and fantasies. Keeping the midterm look, but making him look more real |
 | Dec 14 | The endgame love interest is named Ryder |
 | Dec 14 | The fake-dating friend is Dani, reusing her existing Higgsfield sheet |
 | Dec 14 | Vanessa is no longer a love interest, so she keeps her name |
