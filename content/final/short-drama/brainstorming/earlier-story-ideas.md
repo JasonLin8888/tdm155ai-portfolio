@@ -33,3 +33,11 @@ This one made it in: it's the jacket scene at the end of Episode 10 in the full 
 > Give context that he struggles sleeping earlier in the show
 >
 > I just think it's sooo hot. Could take a pic of myself for inspiration and make it in Huggies [Higgsfield] img first
+
+## "Ai story idea" (December 13, 2026, 12:43 a.m.)
+
+This became the narrator with a system of secrets, who I cut the next day. See [Ideas I let go](ideas-i-let-go.md).
+
+> The narrator is a character in the story with a system that allows them to know all the secrets of characters in the story. But to a comedic effect, voices the thoughts that everyone has but can't say
+>
+> Brutally honest to a comedic effect
