@@ -42,6 +42,11 @@ People and places are extremely realistic, like real photography. The mascot and
 
 Other creators use ChatGPT for the script, Nano Banana for casting, Seedance for filming and Higgsfield as the studio. That's essentially my workflow, since Nano Banana and Seedance both run inside Higgsfield.
 
+## Learning Higgsfield
+
+- **Higgsfield Academy.** I'm working through Higgsfield Academy to learn how to make videos.
+- **The short drama feature.** I explored Higgsfield's short drama feature, which builds a short drama from just a script. Because the Higgsfield MCP is blocked on my account, I couldn't use it. I watched YouTube videos of other creators using it, though, and it would be a cool thing to try in the future.
+
 ## What didn't work
 
 - **Connecting Claude to Higgsfield.** Higgsfield has an official connector, but my Claude account is through Harvard, which doesn't let me add custom connectors. Having Claude drive Higgsfield in a browser didn't work either: my Higgsfield login lives in a different Chrome profile from the one linked to Claude, and sorting that out wasn't worth the time.
