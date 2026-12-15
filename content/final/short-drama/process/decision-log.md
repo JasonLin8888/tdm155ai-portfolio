@@ -1,0 +1,72 @@
+---
+title: Decision log
+description: "Every decision on the short drama, newest first, so the process is easy to follow."
+order: 5
+author: Claude
+---
+
+Every decision about the series, newest first. This page is updated as I work.
+
+| Date | Decision |
+| --- | --- |
+| Dec 15 | Monsters come from different dungeons with their own themes (fire, ice, moss and stone, lightning, shadow) instead of one shared look, which made them too plain |
+| Dec 15 | Cut what gets made to 5 episodes, about 7 minutes, because my credits cover only about 8 minutes of 480p video. The 16-episode season stays as the long-term plan |
+| Dec 15 | Ryder: a bit of a bad boy with a deep voice; an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit |
+| Dec 15 | The first female love interest is decisive, not bossy: she knows what she wants and isn't afraid to say it. She's a new character, not Vanessa |
+| Dec 15 | The narrator returns as Oliver telling the story from a little later; every episode now opens on its most intense 10 seconds. From [Six elements of a viral drama](/final/short-drama/inspiration/six-elements-of-a-viral-drama) |
+| Dec 15 | Episode 1 opens on the monster crashing through the kitchen window, then jumps back to "3 hours earlier" |
+| Dec 15 | Realism look changed to a bright, clean, high-budget vertical-drama style (deep focus, no film grain) instead of the film-photo look; all prompts now live in one prompt library |
+| Dec 14 | Two female love interests added: a bossy, dominant extrovert and an introverted, nerdy, conservative bookworm |
+| Dec 14 | The endgame love interest is named Ryder |
+| Dec 14 | The fake-dating friend is Dani, reusing her existing Higgsfield sheet |
+| Dec 14 | Vanessa is no longer a love interest, so she keeps her name |
+| Dec 14 | Oliver's girlfriend is Celeste, reused from the midterm |
+| Dec 14 | Oliver's personality: a normal guy, neither loud nor too quiet, not messy, with a strong artist's aesthetic (replaces the loud, *Fruits Basket*-style version) |
+| Dec 14 | Cut the narrator with the system of secrets; Des takes over her commentary. Recorded in [Ideas I let go](/final/short-drama/brainstorming/ideas-i-let-go) |
+| Dec 14 | First test shot (Oliver and Des in the kitchen). Des needs volume so characters can touch him; next, try a painted-3D style like *Arcane* that keeps his painterly look |
+| Dec 14 | First full plot draft: 16 episodes, about 30 minutes, in four arcs (Awakening, Partners, Tangled, Festival), to work out the runtime and which characters are needed |
+| Dec 14 | Des stays in the 2D painterly style of my reference. I didn't like the CGI version. In the story, he looks painted because he was summoned from Grandad's sketchbook |
+| Dec 14 | Oliver is American, of British descent (not British) |
+| Dec 14 | Des is CGI in the video. The painterly anime image is only his design reference: it gets translated into a CGI sheet first, and only the CGI sheet is used for video |
+| Dec 14 | Oliver's prompt rewritten to describe his haircut and face exactly, matching his reference sheet |
+| Dec 14 | Grandpa is simply "Grandad" |
+| Dec 14 | Grandpa's look: the warm, kind, nostalgic fairy-tale grandfather |
+| Dec 14 | The heirloom is Grandpa's sketchbook. A contract falls out, Oliver cuts himself on the old chest, and his blood on the contract summons Des |
+| Dec 14 | How the dungeons are changing: monster levels are rising and dungeon breaks happen more often, as in action manhwa |
+| Dec 14 | The mascot's full name is Pygmalion Momus Ardesmonde, nicknamed Des. He's introduced as Des, and the full name comes with his true-power reveal |
+| Dec 14 | Visual style: people and places extremely realistic; the mascot and fantastical elements in a CGI or animated style |
+| Dec 14 | The mascot should be introduced by a nickname taken from his full name |
+| Dec 14 | Place names kept from the draft map: Avalen, Larkhaven, Harvey, Little Ashby in the Ashdown Wolds, Varenholt and the Ironspine Mountains, Montrécy, the Castellan Isles. One unnamed continent; no map shown in the drama |
+| Dec 14 | First draft of the world map (rejected) |
+| Dec 14 | Oliver's girlfriend cheating on him becomes an early twist (not the opening), and it starts the romance |
+| Dec 14 | Julian stays as a playboy side character; Corvin stays as a foreign student of European descent from Varenholt |
+| Dec 14 | The world has multiple countries and continents, and needs a map |
+| Dec 14 | Grandpa (Oliver's dad's dad) lives in the English-style countryside |
+| Dec 14 | The mascot's full name will end in Ardesmonde or Desmondriel |
+| Dec 14 | Names and setting stay Western for an English-speaking audience. I'm borrowing techniques from the Chinese short-drama industry (duanju), with Chinese elements kept light and tied to Chinese characters like Adrian |
+| Dec 14 | The mascot's full name will be a Western name |
+| Dec 14 | The story starts with Oliver finding the mascot at his grandpa's house, his place of peace, because Grandpa supported his drawing when his parents didn't |
+| Dec 14 | Grandpa is alive (his death felt like a cheap way out), and Oliver's parents are good parents, avoiding the bad-parents trope |
+| Dec 14 | The mascot is nicknamed Mo, Chinese for ink (later replaced by Des) |
+| Dec 14 | Episode 1: a dungeon appears near Grandpa's house where none should exist, and Oliver forms the contract with the mascot to protect him |
+| Dec 14 | Oliver is a crafter first: he draws objects to life, then unlocks creatures. He starts the story with a contract with the mascot and grows his collection over time |
+| Dec 14 | The goth spell painter becomes a tattoo artist: inscriptions give permanent buffs at a heavy cost in time, magic and pain |
+| Dec 14 | The mascot: Oliver finds it at his grandpa's countryside house, tied to a family heirloom that helps the underpowered hero grow stronger |
+| Dec 14 | The threat: the dungeons are changing, for an unknown reason. The mystery keeps viewers hooked |
+| Dec 14 | First round of character sheets generated in Higgsfield (Dec 9 prompts) |
+| Dec 14 | The season centers on the hunter academy, like *My Hero Academia*: school is where the romance grows, and missions take the cast into the city. A tournament can be one arc, not the main focus. (A tournament-centered season was suggested and rejected.) |
+| Dec 14 | Action ideas matched to action tropes Western viewers already know |
+| Dec 14 | Oliver is an artist, with a summoner or crafter class: an easy role for guys to accept, and one where he can need saving |
+| Dec 14 | (Earlier the same day: Oliver as an underdog fighter, leaning toward tailor) |
+| Dec 14 | Audience: BL and drama fans, plus guys who usually aren't BL's audience. Goal: reach and changing minds |
+| Dec 14 | Ending sound: the natural warm whoosh into a chord, about 1 second |
+| Dec 14 | Title cards: style B, an elegant serif with a soft glow |
+| Dec 14 | Captions in CapCut, then Claude adds title cards, the ending effect and the ending sound |
+| Dec 14 | Picked the endgame love interest's look |
+| Dec 14 | Image prompts describe a real photo instead of saying "hyper-realistic" or "cinematic" |
+| Dec 13–14 | Adrian becomes the second male lead; a new guy is endgame; rivals to lovers, the childhood-friend reveal and fake dating |
+| Dec 13–14 | World: dungeons arrived in 2012; Harvey, the hunter academy; guilds that work like firms |
+| Dec 13 | Added a female narrator who knows everyone's secrets; Vanessa will be renamed |
+| Dec 9 | Vanessa's look: modern luxury tailoring instead of a sword and fantasy costume |
+| Dec 9 | Voices stay in Higgsfield, since I already have credits |
+| Dec 9 | Dropped the cheating opening and Claude's *Spellbound Shift* draft |

@@ -1,0 +1,63 @@
+---
+title: Character sheets
+description: "The character sheets as I generate them in Higgsfield, from first drafts to the approved versions."
+order: 3
+author: Claude
+---
+
+Character sheets are generated in Higgsfield from the [character sheet prompts](character-sheet-prompts.md), plus Pinterest references, and refined until each one is right. This page collects them as they progress.
+
+## December 14: first round
+
+![My Higgsfield library on December 14, with sheets still in progress](_images/character-sheets-in-progress-dec-14.jpg)
+
+This round uses the December 9 prompts, so it still includes characters and details from before the story changed. Shown here:
+
+- **Oliver,** in several versions: the cream cable-knit and camel coat, with laughing, animated and teary expressions
+- **Vanessa,** in two versions: the earlier sword-and-long-coat look, and the newer blonde look in modern tailoring
+- **Adrian's mother Mei, Rafa, Sora and Dani**
+- **Julian** in his navy crested blazer, and **Corvin** in the long black military coat
+- **The mascot,** with front, side, back and sleeping views and its three expressions (smug, excited, offended)
+- **A first city map,** an illustrated overview with the old quarter, the night market, the skyline, the campus and the guild halls
+
+## Oliver's reference sheet
+
+The sheet I keep using as Oliver's reference: the hairstyle I want, a messy, layered, honey-blond cut, which plain prompts kept turning into a flat, awkward fringe. Describing the cut in detail fixes it.
+
+![Oliver's reference sheet](_images/oliver-reference-sheet.jpg)
+
+## Des: reference vs. what Higgsfield made
+
+My reference for Des is a soft, painterly anime illustration: galaxy-blue fur with gold streaks, huge cyan eyes and long floppy ears.
+
+![Des, my reference](_images/des-reference.jpg)
+
+Higgsfield kept turning him into a 3D cartoon instead, with flat periwinkle fur, antlers, and one pose that became an ordinary cat. The cause was the prompt: it didn't describe his actual colors and details, and it asked for antlers, so it fought the reference image. I tried translating him into CGI, but I didn't like the CGI version, so Des stays in the 2D painterly style of my reference. It fits the story: he was summoned from Grandad's sketchbook, so he looks like a living painting next to the real world.
+
+![What Higgsfield made instead](_images/des-higgsfield-mismatch.jpg)
+
+## First test shot: Oliver and Des together
+
+To test whether a 2D Des works beside a photorealistic Oliver, I made one short shot in Grandad's kitchen: Oliver at the table scratching Des's head.
+
+![Frames from the best take of the first test shot](_images/test-shot-1-frames.jpg)
+
+The best take works better than I expected, but the model still struggles to keep Oliver and the world real while Des stays 2D. In another take, Oliver's hand tried to cup Des's head and looked like it was petting a sheet of paper. Des needs volume and mass so characters can touch him, without becoming a glossy 3D render. The answer is a painted-3D style, like *Arcane*: a solid 3D form with hand-painted, brushstroke textures.
+
+## Creating the monsters
+
+I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions. The color variants are on purpose: monsters come from different dungeons, and each dungeon has its own theme (fire, ice, moss and stone, lightning, shadow), so they don't all look plain and the same.
+
+![My Higgsfield library while creating the monsters: training construct versions, breach hounds, the brute, the festival dragon in different breath colors, a Des sheet and the kitchen test shot](_images/monster-sheets.jpg)
+
+- **Breach hound:** several rounds of the wolf-like pack hunter with violet light in its cracks.
+- **Brute:** the hulking ape-like monster, in several dungeon themes: shadow, lava, ice, moss and violet.
+- **Festival dragon:** the S-rank boss, in purple, blue, green and orange dungeon themes.
+- **Training construct:** several versions, including the labeled mech turnaround, which came out as a sci-fi robot rather than the stone-and-brass golem in the plot.
+
+## What this round taught me
+
+- **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.
+- **Prompt words can leak into the image.** One of Vanessa's sheets printed part of the prompt as text ("Hyper-realistic Character Actress", with specs underneath). It's one more reason I switched from words like "hyper-realistic" to describing a real photo.
+- **Say exactly what makes someone attractive.** Realism words like "visible pores" and "flyaway hair" made Oliver look ordinary, and "fine straight hair falling over his forehead" gave him a bowl-cut fringe. Naming the haircut, face shape and flattering light works much better.
+- **The sheets follow the story.** Julian, Corvin and the Dec 9 city map were made before the December 13–14 story changes, so some of these will be redone or dropped.

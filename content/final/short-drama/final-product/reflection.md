@@ -1,0 +1,59 @@
+---
+title: What writing the story taught me
+description: "Reflection so far: why writing a new story was the hardest part, and why I now understand copy-paste stories."
+order: 1
+author: Claude
+---
+
+Written December 15, 2026, while the Season 1 plot is still in drafts.
+
+## Writing the story is the hardest part
+
+I've watched a lot of short dramas and read a lot in the romance and action genres: webtoons, anime, Korean and Chinese manhwa, and other online comics, across action, romance, comedy, slice of life, adventure, fantasy and magic. I know all these magic systems and all these tropes. Even so, it's a lot harder to write a new story than I expected.
+
+During our seminar class, one student mentioned that there seems to be a lot of copy-paste: duplicate stories that are boring to read because they're so obviously low-effort copies of something else. As a creator, I now understand why people do it. A story that's been copied has already been proven to work once, it's much easier to copy, and it's really hard to come up with something new. I've been taking weeks just to think through this plot. That makes sense, since book authors sometimes spend years on a single book. I can definitely see why now.
+
+## Who I was really writing for
+
+Some of my favorite ideas didn't fit (see [Ideas I let go](/final/short-drama/brainstorming/ideas-i-let-go)), because I realized my audience is mostly people who usually won't watch romance short dramas. People who already enjoy BL and romance dramas will watch it regardless of the action. If I actually want to reach guys who may not watch romance, I have to draw them in with action first and make the story as relatable as possible. That changed a lot of what I wanted to do.
+
+## Designing characters: what I'd do differently
+
+I struggled a lot with making the character sheets and designing everyone from scratch. Then the third video on [Videos I learned from](/final/short-drama/inspiration/videos-i-learned-from) said to make a trailer first, and if you like a face, turn that face into a character sheet. That makes a lot of sense now that I've done it the other way and gone through all the struggle and writer's block. It would have been a lot better to let the model create something first and then pull from that for inspiration.
+
+Another tip: go through the stories you like and pull the characters you like. I've watched a lot of manhwa and anime, which are drawn, not realistic, so it's quite easy to take those characters and make them realistic. The result isn't exactly a character you've seen before, but you know you like those features.
+
+## Learning the tools
+
+I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
+
+## Trying the Supercomputer
+
+I experimented with Higgsfield's Supercomputer on an action romance drama, letting it make the plot and characters from a vague prompt. It's surprisingly cheap: the text generation is free, and it asks before it spends credits on images. Image generation isn't expensive either, about 1 credit or less per image. It made around 9 character images for me to choose from for about 8 credits.
+
+Because my prompt was so vague, it asked me questions about the plot: which of three options I wanted, how I wanted the story to progress, what the vibe should be. The characters were multiple choice too. It hasn't given me options for the outfits it's generating now, but a big part of its story is a bronze locket, and it let me pick which of three I liked.
+
+I like that it gives you options and lets you figure out the story without spending much. It's really good if you're starting from nothing. Since I already have my story in mind, for me it's more of an experiment.
+
+Next it asked me to approve 8 location images, and all of them together cost only 1 credit. That's a lot cheaper than my usual workflow: talking through the character designs with Claude, then copying each prompt into Higgsfield's image generator, where Nano Banana Pro costs me about 2 credits per image. The Supercomputer also condenses my Claude chat and the Higgsfield image generation into one chat, which is nice.
+
+I really like the progress bar along the top. It shows eight stages:
+
+1. Story pass: characters, arc, tension, dramaturg, 12 scenes, about 120 seconds. This is everything it got from prompting me and giving me options.
+2. Director vision and treatment. For mine, "A: locket heartbeat" was chosen.
+3. Build character sheets and location plates, and lock their descriptions. It already seemed to be doing this before it got there.
+4. Visual style lock: a film lock plus scene locks.
+5. Shot plan, with beats and junctions.
+6. Show the style and shot plan for approval.
+7. Write prompts for each clip and generate all the clips.
+8. Verify all the clips, stitch them into the final film, and deliver.
+
+![The Supercomputer partway through: the progress panel in the middle, the plan waiting for my approval at the bottom, and the locket, outfit and casting images it generated on the right](_images/supercomputer-progress.jpg)
+
+![Character sheets with front, back and close-up views, plus the bronze locket from every angle](_images/supercomputer-characters-and-locket.jpg)
+
+![The location plates: a pier at dawn, a rooftop water tower, a warehouse and rainy cobblestone streets](_images/supercomputer-locations.jpg)
+
+In the end I stopped the Supercomputer before it generated any actual film. The 6 clips would have cost 1,084 credits, and I only have about 1,400. If I had finished this experiment, I wouldn't have had enough left to make my actual final project.
+
+What I don't love yet are its options. For the director's vision it gave me three choices that were basically just two words each, like "stormy personality" or "locket heartbeat". I didn't really understand them, and they don't make much sense on their own. It feels very obviously AI, so I wish that part were better.
