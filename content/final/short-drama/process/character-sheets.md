@@ -96,6 +96,12 @@ I never made a character sheet for Ryder at first. All I had was this image from
 
 ![Ryder from Higgsfield's influencer creator: close-up and full body](_images/ryder-influencer.jpg)
 
+## Adrian
+
+For Adrian I'm using the same Pinterest references as in the midterm, and making him again in Nano Banana 3. I don't mind if he looks different from the midterm.
+
+Pinterest references: [1](https://pin.it/rUn4ZOrrT), [2](https://pin.it/2jYm8303I), [3](https://pin.it/5uiKJhB4Z), [4](https://pin.it/5mjjewVar), [5](https://pin.it/1erftyVPv)
+
 ## Creating the monsters
 
 I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions. The color variants are on purpose: monsters come from different dungeons, and each dungeon has its own theme (fire, ice, moss and stone, lightning, shadow), so they don't all look plain and the same.
