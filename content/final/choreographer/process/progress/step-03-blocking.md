@@ -8,7 +8,7 @@ author: Claude (what was built) and Jason (reflection)
 
 The third step: blocking, the last of the three stages that have to work best. This is the first part: dancers, the stage, and formations on the counts. Planned paths come next.
 
-*Code: tag [`step-03-blocking`](https://github.com/JasonLin8888/choreographer/tree/step-03-blocking) in the choreographer repo.*
+*Code: commit [`77a72e9`](https://github.com/JasonLin8888/choreographer/tree/77a72e9) in the choreographer repo.*
 
 ## What was built
 
@@ -38,4 +38,4 @@ Coming soon.
 
 ## Next
 
-The second part of blocking: paths planned so dancers don't run into each other, and warnings for messy transitions.
+The second part of blocking: paths planned so dancers don't run into each other, and warnings for messy transitions (step 4).
