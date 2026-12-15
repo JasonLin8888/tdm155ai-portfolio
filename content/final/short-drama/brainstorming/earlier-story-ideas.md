@@ -41,3 +41,41 @@ This became the narrator with a system of secrets, who I cut the next day. See [
 > The narrator is a character in the story with a system that allows them to know all the secrets of characters in the story. But to a comedic effect, voices the thoughts that everyone has but can't say
 >
 > Brutally honest to a comedic effect
+
+## "Ai drama action elements" (December 13, 2026, 9:51 p.m.; last edited December 14, 1:49 p.m.)
+
+Several of these made it into the series: dungeons arriving in 2012 into a world that's stable now, the umbrella scene, a time-costly kind of magic (the tattoo inscriptions), and the split visual style, with realistic people and painted-3D magic and monsters.
+
+> Could have strawberry seafoam (a webtoon) inspired magical girl transformations because I like the art
+>
+> Could also include mechas. Try to think of what other easy to understand action elements to add (magic, guns, swords, spears)
+>
+> I want music to be a part of the story. Like except moments where it’s meant to be quiet, I want the rest of the story to have a good soundtrack. I am worried about licensing and copyright issues so I might plug my songs into suno to make dupes that pass licensing
+>
+> Still considering the dance as spell casting
+>
+> Am a bit worried about being overloaded and lacking clear vision but wanna have musicians and artists and dancers translated to action characters
+>
+> Different genres have different effects
+>
+> Also have shaman and the types of characters that need time like trappers, array makers, rituals, shamans
+>
+> Should the story be in a world that is in chaos from the dungeons arriving or is it stable after the dungeons arrived or have dungeons been a fact of life? I am leaning towards that the world is stable after the dungeons arrived and the dungeons arrived in 2012
+>
+> I want a night life scene. I know there’s an umbrella scene from earlier but also ask Claude to pull other common romance anime tropes/scenes
+>
+> I don’t like magic blast based action bc I don’t understand how that does enough dmg to hurt ppl. Like bombs have shrapnel to do more dmg. Nvm I get it now. Like the blast force of a bomb is strong enough to cause dmg and a mana ball could do that. Or a mana ball is like a punch and a mana missile can explode. And I also was gonna say I don’t understand punches as it doesn’t harm as easily but that could be part of it. Allows for chained hits. Letting action drag on for longer. On the other hand, guns and swords are much simpler in how they cause harm. But I was gonna say idk how I wanna implement their dmg on the scale of one bullet is one death to someone can take multiple hits and still move. And for swords, does a slice on the arm cause enough pain to slow down movement or not? Ig this also depends on character .
+>
+> Some characters should be op like being able to build whole towers. Kinda like the chick from mha but in steroids. They would obviously be in higher positions of power. I’m also thinking of roles like in omniscient reader where there’s a commander role or someone who is capable of summoning cannons
+>
+> Do some research on storywriting like the comparative media studies professor at mit who wrote about environmental narrative/storytelling
+>
+> I want the story to be sad at times. I want it to have good moral of the stories. Asking questions like what is love? What is friendship? What is family? What is the point of life?
+>
+> Random snippets: a cute twink that’s secretly scary and willing to do what it takes and is ambitious leader asks the big hunk he’s hiring to take care of his underworld if he finds him attractive “do u love me” and asks him why not when he says no. There’s a dynamic of dominant/pushy lil guy that you would suspect to be the bottom and the more submissive/obedient guy that you would normally suspect to be the top
+>
+> Action idea: there’s a VR game and so the characters are able to abstract themselves. The romance occurs in game and so its gender bender. Or maybe take out the romance part but it would be a smoother way of incorporating action in the modern world
+>
+> Have a baker character. A sewer who fights with threads and needles and sewing scissors.
+>
+> I am debating if I should have the action be hyper realistic too or have it be animated style just for the magic parts (like just the needles/magical attack, or the monsters) or should I have the entire style of the drama shift during action scenes to make it rlly clear the action is fantastical and rlly separate out the action parts. If so, then should I make the romance parts more manhwa style with plastic skin?
