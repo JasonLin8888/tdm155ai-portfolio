@@ -65,7 +65,19 @@ The midterm's biggest problem. Each speaking character gets one voice brief, one
 
 I didn't do this in the midterm, and the midterm had inconsistent voices, so now I'm generating each voice on purpose before making any video. In Higgsfield's Text to Speech with Seed Audio 1.0, I write one voice description per character and generate 4 takes of the same test line at a time to compare. Once I pick a take, I download it and upload it as the reference for every line that character says.
 
-My first try for Oliver had two problems. The test line was a shout, but the expression intensity was only at 5, so it didn't sound right. And his voice wasn't hot enough: it was giving more Harry Potter side character than BL protagonist with multiple love interests. So I switched to a calm test line and rewrote his voice description to be lower, smoother and more confident. That made him sound a bit too old and manly, so I made him younger, and that's the take I kept for Oliver.
+My first try for Oliver had two problems. The test line was a shout, but the expression intensity was only at 5, so it didn't sound right. And his voice wasn't hot enough: it was giving more Harry Potter side character than BL protagonist with multiple love interests. So I switched to a calm test line and rewrote his voice description to be lower, smoother and more confident. That made him sound a bit too old and manly, so I made him younger.
+
+Here are Oliver's voices in the order I made them, from what I first thought sounded good to what I landed on:
+
+![1. My first pick: the short take I first thought sounded good](_images/oliver-voice-1-first-pick.mp3)
+
+![2. A longer, calm reference read made from the first pick](_images/oliver-voice-2-calm-reference.mp3)
+
+When I tried to make the longer reference more expressive, the voice drifted and got too husky, further from the romance drama voice I was looking for. Changing the description to "clear and bright" helped, but I thought it was only good enough for the narrator. So I landed on two voices for Oliver: the narrator, and a more drama-y voice for him in the story.
+
+![3. Final: Oliver as the narrator](_images/oliver-voice-3-narrator-final.mp3)
+
+![4. Final: Oliver in the story](_images/oliver-voice-4-in-scene-final.mp3)
 
 ![Generating Oliver's voice: 4 takes of the shouted line at the bottom, then 4 takes of the calm line with the new voice description](_images/voice-generation.jpg)
 
