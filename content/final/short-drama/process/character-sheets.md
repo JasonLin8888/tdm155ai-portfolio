@@ -42,7 +42,7 @@ To test whether a 2D Des works beside a photorealistic Oliver, I made one short 
 
 ![Frames from the best take of the first test shot](_images/test-shot-1-frames.jpg)
 
-The best take works better than I expected, but the model still struggles to keep Oliver and the world real while Des stays 2D. In another take, Oliver's hand tried to cup Des's head and looked like it was petting a sheet of paper. Des needs volume and mass so characters can touch him, without becoming a glossy 3D render. My first answer was a painted-3D style, like *Arcane*: a solid 3D form with hand-painted, brushstroke textures. On December 15 I changed my mind: Des should look like a magical creature that exists in real life, photorealistic, with real fur and real weight.
+The best take works better than I expected, but the model still struggles to keep Oliver and the world real while Des stays 2D. In another take, Oliver's hand tried to cup Des's head and looked like it was petting a sheet of paper. Des needs volume and mass so characters can touch him, without becoming a glossy 3D render. My first answer was a painted-3D style, like *Arcane*: a solid 3D form with hand-painted, brushstroke textures. On December 15 I changed my mind: Des should look like a magical creature if it existed in real life.
 
 ## Grandad, round 1
 
