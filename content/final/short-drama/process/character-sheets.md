@@ -44,6 +44,14 @@ To test whether a 2D Des works beside a photorealistic Oliver, I made one short 
 
 The best take works better than I expected, but the model still struggles to keep Oliver and the world real while Des stays 2D. In another take, Oliver's hand tried to cup Des's head and looked like it was petting a sheet of paper. Des needs volume and mass so characters can touch him, without becoming a glossy 3D render. The answer is a painted-3D style, like *Arcane*: a solid 3D form with hand-painted, brushstroke textures.
 
+## Grandad, round 1
+
+Two sheets from my first round of Grandad: a cream cable-knit cardigan with elbow patches, a checked shirt, brown corduroys, a flat cap, round glasses and a wooden cane.
+
+![Grandad, round 1: full-body views and six close-up expressions](_images/grandad-round-1-a.jpg)
+
+![Grandad, round 1: the same look laid out as a reference sheet pinned to a corkboard](_images/grandad-round-1-b.jpg)
+
 ## Creating the monsters
 
 I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions. The color variants are on purpose: monsters come from different dungeons, and each dungeon has its own theme (fire, ice, moss and stone, lightning, shadow), so they don't all look plain and the same.
