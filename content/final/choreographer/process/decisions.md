@@ -105,3 +105,12 @@ After each: a step page on the portfolio's `choreographer-progress` branch (see 
 - Drawing: arrow, circle, pen, five colors; a drawing shows only when paused on its frame (frame.io-style). Tags are "@" + the dancer's full name, picked from a menu; replies can tag too.
 - Marking a comment fixed records who checked it. The list starts on "To fix", so fixed comments drop out of it (switch to "Fixed" or "All" to see them). Mirror is off by default here (on in Record).
 - Not yet tried by Jason with a real rehearsal video (Claude tested with a generated test video).
+
+## Final edit core (built 2026-12-15, step 7)
+- Built from the Final edit plan above: clean music swap, trim and cut out stops, color looks, MP4 export with ffmpeg.wasm.
+- Claude's calls, still to be confirmed: the final recording can be uploaded in Final edit or picked from any take or rehearsal video. Editing works like the music cut: split (S), remove a part (⌫), drag ends; parts stay in order (no rearranging, no transitions). Cut-out stretches can be put back.
+- Music swap when the dancers restarted the music: lining the whole video up by sound gets confused when it has a stop in it, so each part can be lined up on its own (Claude tested this: right to within 0.1 s on both parts of a test video with a stop). The app doesn't do this automatically yet; you split, cut the stop, and press "Line up this part by sound".
+- Looks: seven presets plus brightness, contrast, color, and warmth sliders. The same math drives the preview and the export, so they match (checked on a test export).
+- Export: 720p by default (faster), 1080p or original size; H.264 + AAC MP4. ffmpeg.wasm's engine (31 MB) is bundled with the app rather than downloaded from a CDN, and loads on the first export. Exporting runs on one thread, so a 3-minute 1080p phone video may take several minutes; a faster multi-threaded version needs special server headers and is left for later. Very large videos (over about 1–2 GB) may not fit in the browser's memory.
+- Not yet tried by Jason with a real phone video (Claude tested with generated test videos).
+
