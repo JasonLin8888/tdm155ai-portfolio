@@ -15,3 +15,4 @@ What I'm drawing on for the continuation, and the research I did with Claude on 
 4. **[Action tropes everyone knows](action-tropes-everyone-knows.md)**: my action ideas matched to the Western movies and games most viewers already know.
 5. **[Six elements of a viral drama](six-elements-of-a-viral-drama.md)**: a creator's checklist for successful AI short dramas, checked against my plot.
 6. **[Videos I learned from](videos-i-learned-from.md)**: the YouTube tutorials that taught me how to make AI short dramas.
+7. **[My inspiration notes](my-inspiration-notes.md)**: the raw notes I kept on my phone while scrolling, as I wrote them.
