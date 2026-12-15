@@ -14,3 +14,4 @@ How the series is being made.
 3. **[Character sheets](character-sheets.md)**: the sheets as I generate them, from first drafts to approved versions.
 4. **[Episode packaging](episode-packaging.md)**: the title cards, ending effect and ending sound that every episode shares.
 5. **[Decision log](decision-log.md)**: every decision, newest first.
+6. **[Locations](locations.md)**: the settings and props, starting with Grandad's cottage, the chest, the sketchbook and the contract.

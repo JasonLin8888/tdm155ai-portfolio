@@ -16,3 +16,4 @@ How the midterm drama is turning into a full series, worked out in conversations
 5. **[The world](the-world.md)**: dungeons that arrived in 2012, Harvey the hunter academy, and a city built from my favorite cities.
 6. **[The cast](the-cast.md)**: Oliver the underdog, the endgame love interest, and a side cast built from my own "types".
 7. **[Ideas I let go](ideas-i-let-go.md)**: ideas I really liked but cut, starting with the narrator.
+8. **[Earlier story ideas](earlier-story-ideas.md)**: trope-defying story ideas from my phone notes, written before the series took shape.

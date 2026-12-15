@@ -1,0 +1,40 @@
+---
+title: Locations
+description: "The settings and props for the short drama, generated in Higgsfield with Nano Banana Pro."
+order: 6
+author: Claude
+---
+
+The places the story happens, generated with Nano Banana Pro in Higgsfield. Each location gets a main image plus extra angles, so later shots stay consistent.
+
+## Grandad's cottage in Little Ashby
+
+Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon break reaches the cottage.
+
+**Exterior.** A honey-colored stone cottage with wisteria over the door, a cottage garden and a dry-stone wall, in the rolling hills of the Wolds.
+
+![The cottage exterior](_images/cottage-exterior.jpg)
+
+![More angles of the cottage: the lane in, the front gate, the garden path, the dormer window, and the cottage at dusk with its windows lit](_images/cottage-exterior-angles.jpg)
+
+**Kitchen.** Where the monster smashes through the window. Low beams, a cream range cooker, a copper kettle, landscape paintings on the walls and a wooden table by the window.
+
+![The cottage kitchen](_images/cottage-kitchen.jpg)
+
+**Attic.** Where Oliver finds the sketchbook and the contract: stacks of old sketchbooks and canvases, an easel, and the iron-strapped wooden chest he cuts his palm on.
+
+![The cottage attic](_images/cottage-attic.jpg)
+
+## Props
+
+**The chest.** The old wooden chest in the attic, with rusted iron straps, splintered boards and a padlock. Oliver cuts his palm on it in Episode 1.
+
+![The attic chest](_images/prop-chest.jpg)
+
+**Grandad's sketchbook.** A worn, string-bound sketchbook with a leather cover, its pages full of ink drawings of fantasy creatures. The contract falls out of it.
+
+![Grandad's sketchbook](_images/prop-sketchbook.jpg)
+
+**The contract.** A folded, cracked sheet of old paper covered in faded handwriting, with a stamp and a wax seal at the bottom. It falls out of the sketchbook, and Oliver's blood lands on it.
+
+![The contract](_images/prop-contract.jpg)
