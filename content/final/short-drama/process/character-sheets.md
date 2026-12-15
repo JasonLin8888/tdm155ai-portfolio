@@ -79,6 +79,10 @@ I generated sheets for every monster in the plot, using the monster prompts in t
 
 ![Breach hound variants: from a plain dark wolf to a snarling hound with spikes, smoke and glowing cracks](_images/variants-hound.jpg)
 
+**Final design: the breach hound.** The hound I decided on is a fire-dungeon version: a spiked, snarling black hound with molten orange cracks, burning paws and smoke rising off its back.
+
+![The final breach hound: front, three-quarter and side views](_images/breach-hound-final.jpg)
+
 **Final design: the training construct.** Harvey's practice golem for Episode 2: cracked stone plates held together with brass fittings and cables, with glowing blue lines running through it.
 
 ![The final training construct: front, side and three-quarter views](_images/training-construct-final.jpg)
