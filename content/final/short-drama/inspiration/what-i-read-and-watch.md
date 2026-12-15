@@ -67,6 +67,8 @@ I also liked [this reel](https://www.instagram.com/reel/DfW7c3_AYvh/), a comedic
 
 I thought [this reel](https://www.instagram.com/reel/Dcd2VB7tq-N/) could be a good BL scene.
 
+The more AI content I watched, the more I got recommended, like [this AI cartoon](https://www.instagram.com/reel/Dem66MlR3bi/).
+
 ## Making gay feel normal
 
 [This Instagram reel](https://www.instagram.com/reel/DehRsifBSAF/) about *The Man with the Answers* (2021) talks about how being gay is normal, and what it probably feels like for straight people. I'm not sure whether I already had this idea in mind or it came after I watched the reel, but one of the intentions of my short drama is to normalize being gay. It shouldn't be a major part of the forbiddenness.
