@@ -69,6 +69,16 @@ I generated sheets for every monster in the plot, using the monster prompts in t
 - **Festival dragon:** the S-rank boss, in purple, blue, green and orange dungeon themes.
 - **Training construct:** several versions, including the labeled mech turnaround, which came out as a sci-fi robot rather than the stone-and-brass golem in the plot.
 
+**Testing variants.** For each monster I generated a set of variants side by side to find the best one.
+
+![Festival dragon variants: the purple design from three angles, then purple, blue, green and orange breath](_images/variants-dragon.jpg)
+
+![Brute variants: dark stone, lava, ice and coral, moss and stone, and violet crystal, each from three angles](_images/variants-brute.jpg)
+
+![Training construct variants: grey stone, white marble, mossy green and white-and-blue versions, each from three angles](_images/variants-construct.jpg)
+
+![Breach hound variants: from a plain dark wolf to a snarling hound with spikes, smoke and glowing cracks](_images/variants-hound.jpg)
+
 **Final design: the training construct.** Harvey's practice golem for Episode 2: cracked stone plates held together with brass fittings and cables, with glowing blue lines running through it.
 
 ![The final training construct: front, side and three-quarter views](_images/training-construct-final.jpg)
