@@ -17,6 +17,12 @@ During our seminar class, one student mentioned that there seems to be a lot of 
 
 Some of my favorite ideas didn't fit (see [Ideas I let go](/final/short-drama/brainstorming/ideas-i-let-go)), because I realized my audience is mostly people who usually won't watch romance short dramas. People who already enjoy BL and romance dramas will watch it regardless of the action. If I actually want to reach guys who may not watch romance, I have to draw them in with action first and make the story as relatable as possible. That changed a lot of what I wanted to do.
 
+## Designing characters: what I'd do differently
+
+I struggled a lot with making the character sheets and designing everyone from scratch. Then the third video on [Videos I learned from](/final/short-drama/inspiration/videos-i-learned-from) said to make a trailer first, and if you like a face, turn that face into a character sheet. That makes a lot of sense now that I've done it the other way and gone through all the struggle and writer's block. It would have been a lot better to let the model create something first and then pull from that for inspiration.
+
+Another tip: go through the stories you like and pull the characters you like. I've watched a lot of manhwa and anime, which are drawn, not realistic, so it's quite easy to take those characters and make them realistic. The result isn't exactly a character you've seen before, but you know you like those features.
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
