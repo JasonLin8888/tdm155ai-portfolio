@@ -40,4 +40,4 @@ Coming soon.
 
 ## Next
 
-Recording: filming yourself (with a countdown) or uploading a video, with the notes on screen.
+Recording: filming yourself (with a countdown) or uploading a video, with the notes on screen (step 5).
