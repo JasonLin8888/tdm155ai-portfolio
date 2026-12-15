@@ -71,6 +71,8 @@ One of my other test videos. I gave the model this reference image, Oliver and D
 
 ![The test video](https://youtube.com/shorts/qeNcEYBYPiQ?feature=share)
 
+The sci-fi part was cooler than I expected, especially since it was such a vague prompt. However, I still thought Des looked a little weird in it, and that led me to recreating Des a whole bunch of times: I count 7 times in Higgsfield (see [Getting Des right](#getting-des-right)). So I learned two things. One, a vague prompt can still create a cool result. Two, Des had to be re-rendered and reimagined to better fit the style of the short drama I was going for.
+
 ## Grandad, round 1
 
 Two sheets from my first round of Grandad: a cream cable-knit cardigan with elbow patches, a checked shirt, brown corduroys, a flat cap, round glasses and a wooden cane.
