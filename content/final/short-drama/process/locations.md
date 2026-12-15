@@ -25,11 +25,19 @@ Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon br
 
 ![The cottage attic](_images/cottage-attic.jpg)
 
+The first attic had a light wooden chest in it, which didn't match the dark padlocked chest I made as a prop. I regenerated the attic so the dark chest is in the room. This is the attic I'm using:
+
+![The new attic, with the dark padlocked chest](_images/cottage-attic-2.jpg)
+
 ## Props
 
 **The chest.** The old wooden chest in the attic, with rusted iron straps, splintered boards and a padlock. Oliver cuts his palm on it in Episode 1.
 
 ![The attic chest](_images/prop-chest.jpg)
+
+The chest open, with old books, letters and papers inside:
+
+![The chest open](_images/prop-chest-open.jpg)
 
 **Grandad's sketchbook.** A worn, string-bound sketchbook with a leather cover, its pages full of ink drawings of fantasy creatures. The contract falls out of it.
 
