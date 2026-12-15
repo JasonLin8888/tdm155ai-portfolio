@@ -1,0 +1,42 @@
+---
+title: The v1 plan
+description: "What the first version does (cuts one long talking video into captioned clips), how it works, and the order it's built in."
+order: 2
+author: Claude
+---
+
+Version 1 turns one long recording of me talking into several ready-to-post vertical clips, as of December 15, 2026. Claude picks the clips and writes each one's hook and caption. It comes from the spec Claude and I wrote on December 9.
+
+## Screens
+
+1. **Home:** the four modes. Only Talking/UGC works in v1.
+2. **New project:** pick a video and choose how many clips and how long.
+3. **Processing:** upload progress, then each step as it runs. A notification arrives when the clips are ready.
+4. **Results:** the clips ranked by how strong they are, each with its hook and why it was picked.
+5. **Clip detail:** edit the caption, nudge the start or end, then save to Photos or share to TikTok, Instagram or YouTube.
+
+## How a video becomes clips
+
+The phone only uploads and exports. A worker program does the editing:
+
+1. Transcribe the recording, with a timestamp for every word.
+2. Claude reads the transcript and picks clips that stand on their own, open with a hook and end on a payoff.
+3. Cut out "um", "uh" and long pauses.
+4. Crop to vertical, following my face.
+5. Burn in captions word by word, then encode and send the clips back.
+
+## Build order
+
+1. Accounts and repo.
+2. The pipeline as a command on my laptop, to test clip quality first.
+3. The database and the job loop.
+4. The app's screens on fake data.
+5. Real uploads and live progress.
+6. Results, saving and sharing.
+7. Re-trimming clips.
+
+## Still open
+
+- **Storage, without spending money.** The plan is to send videos straight from my phone to the worker on my laptop, over a free private network (Tailscale), and use the free Supabase tier only for the database and progress updates.
+- **Transcription:** free `faster-whisper` on my laptop instead of a paid service.
+- **The Claude API isn't free.** It costs a few cents per video. The free options are a weaker local model, or pasting the transcript into Claude myself while testing.
