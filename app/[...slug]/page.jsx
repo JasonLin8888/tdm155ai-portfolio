@@ -110,10 +110,17 @@ export default async function EntryPage({ params }) {
   const position = neighbours.indexOf(neighbours.find((item) => item.slug === entry.slug));
   const previous = position > 0 ? neighbours[position - 1] : null;
   let next = position >= 0 && position < neighbours.length - 1 ? neighbours[position + 1] : null;
-  // The last part of a section (Week 11, the midterm's Reflection) leads on to the next section (Midterm, Final).
-  if (!next && entry.kind === "folder" && trail.length === 1) {
-    const sections = (await getRoot()).folders;
-    next = sections[sections.indexOf(sections.find((item) => item.slug === section)) + 1] || null;
+  // The last part of something leads on to whatever comes after it: Week 11 to the Midterm, the midterm's Reflection to
+  // the Final Projects, each final project's last part to the next project, and the last project's back to the home page.
+  if (!next && entry.kind === "folder" && trail.length > 0) {
+    const chain = [await getRoot(), ...trail];
+    let child = entry;
+    for (let i = chain.length - 1; i >= 0 && !next; i--) {
+      const folders = chain[i].folders;
+      next = folders[folders.findIndex((item) => item.slug === child.slug) + 1] || null;
+      child = chain[i];
+    }
+    next ||= { href: "/", title: "Home" };
   }
   const cards = entry.kind === "folder" && entry.layout === "cards";
 

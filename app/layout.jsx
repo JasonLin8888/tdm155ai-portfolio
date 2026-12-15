@@ -1,6 +1,6 @@
 import "@fontsource-variable/inter";
-import "@fontsource-variable/fraunces/opsz.css";
-import "@fontsource-variable/fraunces/opsz-italic.css";
+import "@fontsource/dm-serif-display/400.css";
+import "@fontsource/dm-serif-display/400-italic.css";
 import "./globals.css";
 
 export const metadata = {

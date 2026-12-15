@@ -13,7 +13,7 @@
   --code: #efe9dc;
   --ok: #2f7d32;
   --error: #a3261c;
-  --serif: "Fraunces Variable", Georgia, "Times New Roman", serif;
+  --serif: "DM Serif Display", Georgia, "Times New Roman", serif;
   --gutter: clamp(18px, 4vw, 64px);
   color-scheme: light;
 }
