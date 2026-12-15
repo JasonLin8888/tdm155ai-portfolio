@@ -27,6 +27,14 @@ Then I used the front view as the only reference to make more angles, so the hou
 
 ![The other way: the doorway to the hall and the range on the right](_images/manor-kitchen-reverse.jpg)
 
+**The attic.** I kept the attic with the dark chest and changed only the window to a dormer with diamond-pattern glass, so it matches the dormers on the roof outside. Then I made a close view of the chest and the view back toward the door and the stairs.
+
+![The attic with the dormer window](_images/manor-attic.jpg)
+
+![Close on the chest](_images/manor-attic-chest.jpg)
+
+![Looking back at the attic door and the stairs](_images/manor-attic-reverse.jpg)
+
 ### The first version: the cottage
 
 Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon break reaches the cottage.
