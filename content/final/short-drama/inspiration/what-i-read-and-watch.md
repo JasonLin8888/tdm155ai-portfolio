@@ -24,6 +24,25 @@ My influences, as I described them to Claude on December 9, 2026.
 
 **Heaven and gods who aren't truly good.** I liked [this reel](https://www.instagram.com/reel/De4B48kjvsT/), and it made me wonder about creating scenes in the skies, or having a Heaven, and how Heaven and gods are not always truly good.
 
+## Magic fights and my "AI video generation ideas" note
+
+[This reel](https://www.instagram.com/reel/DfXO0XJPE7C/) inspired me to have magical fights. It and other videos like it led me to start a note on my phone called "AI video generation ideas". This is what the note says:
+
+> Modern urban fantasy, mythology type story. Action
+>
+> Explains rain as hunters fighting in the skies and that explains the gusts as powerful blows
+>
+> Start it as basic and the mc is a regular person and doesn't know
+>
+> The weather is actually the government knowing these beasts exist and taking care of it silently
+>
+> The power system starts easy with just martial arts and magic, one rlly cool spell that hooks ppl and the rest is fists kicks swords and bows. Some guns as well
+>
+> Then slowly reveal that it splits. There's qi and internal power. There's magic and mana. There's spirits and demons which are two sides of the same contract. There's elementalists who control the elements directly compared to those who use spirits. Then there's those who commune with other realms so hell realm for fire but also fire. There's levels. Include historical heroes and use magic as explanation as to why they can keep up with modern warfare. They have better reflexes and insane strength and stamina. There are also those who evoke historical heroes and gods and borrow their power
+>
+> Idea 2:
+> Exorcists and demons are metaphors for timeless and classic social problems
+
 ## Anime
 
 - **_Fairy Tail_:** guilds that feel like families, one main kind of magic per person, and side characters who fall in love naturally.
