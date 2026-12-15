@@ -7,7 +7,13 @@ author: Claude
 
 The places the story happens, generated with Nano Banana Pro in Higgsfield. Each location gets a main image plus extra angles, so later shots stay consistent.
 
-## Grandad's cottage in Little Ashby
+## Grandad's house in Little Ashby
+
+**December 15: from cottage to manor house.** I felt like the cottage was too quaint. In a lot of dramas, the characters tend to be rich, so I wanted a fancier house. I picked one design, then gave the model all 9 cottage images (the 8 angles below plus the single exterior) as references for the stone, roof, wisteria, garden and hills, and had it combine them into one bigger house: a Cotswold manor with a gravel drive and iron gates.
+
+![Grandad's manor house](_images/manor-exterior.jpg)
+
+### The first version: the cottage
 
 Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon break reaches the cottage.
 
