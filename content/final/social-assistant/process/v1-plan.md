@@ -35,9 +35,9 @@ The phone only uploads and exports. A worker program does the editing:
 6. Results, saving and sharing.
 7. Re-trimming clips.
 
-## Still open
+## Tools, and what's still open
 
-- **Storage, without spending money.** The plan is to send videos straight from my phone to the worker on my laptop, over a free private network (Tailscale), and use the free Supabase tier only for the database and progress updates.
+- **Still open: storage, without spending money.** The plan is to send videos straight from my phone to the worker on my laptop, over a free private network (Tailscale), and use the free Supabase tier only for the database and progress updates.
 - **Transcription:** the class OpenAI key (Whisper, which gives a timestamp for every word), with free `faster-whisper` on my laptop as the backup.
 - **Picking clips:** Claude Sonnet through Harvard's HUIT API, which my class provides, so it costs me nothing.
 - **Later modes:** the class ElevenLabs key for narration and voices, and the fal key for generating images and video scenes.
