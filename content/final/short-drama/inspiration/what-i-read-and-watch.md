@@ -22,6 +22,8 @@ My influences, as I described them to Claude on December 9, 2026.
 
 **Where midterm Oliver's healer class came from.** [This Instagram post](https://www.instagram.com/p/DeWaRgqgrUx/) was the inspiration for making Oliver a healer in my midterm. In the continuation he's a crafter instead.
 
+**Heaven and gods who aren't truly good.** I liked [this reel](https://www.instagram.com/reel/De4B48kjvsT/), and it made me wonder about creating scenes in the skies, or having a Heaven, and how Heaven and gods are not always truly good.
+
 ## Anime
 
 - **_Fairy Tail_:** guilds that feel like families, one main kind of magic per person, and side characters who fall in love naturally.
