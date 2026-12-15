@@ -43,6 +43,10 @@ The chest open, with old books, letters and papers inside:
 
 ![Grandad's sketchbook](_images/prop-sketchbook.jpg)
 
+The sketchbook closed, showing the front cover, the back cover and the spine:
+
+![The sketchbook closed: front, spine and back](_images/prop-sketchbook-closed.jpg)
+
 **The contract.** A folded, cracked sheet of old paper covered in faded handwriting, with a stamp and a wax seal at the bottom. It falls out of the sketchbook, and Oliver's blood lands on it.
 
 ![The contract](_images/prop-contract.jpg)
