@@ -33,7 +33,7 @@ People and places are extremely realistic, like real photography. The mascot and
 | Job | Tool | Why |
 | --- | --- | --- |
 | Script | Claude | It works from my saved story notes, but I write or heavily edit the dialogue so it sounds human |
-| Images and character sheets | Higgsfield (Nano Banana Pro) | Good at multi-view sheets from my Pinterest references |
+| Images and character sheets | Higgsfield (Nano Banana Pro, then Nano Banana 3) | Good at multi-view sheets from my Pinterest references. My first images were Nano Banana Pro; after I made a test video, I switched to Nano Banana 3, starting with the monsters |
 | Character consistency | Higgsfield Soul ID and Elements | Soul ID locks a face; Elements reuse places and props |
 | Video | Seedance on Higgsfield | What I used for the midterm |
 | Voices | Higgsfield | I already have credits; ElevenLabs is the backup |

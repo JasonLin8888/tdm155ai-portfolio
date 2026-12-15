@@ -1,11 +1,11 @@
 ---
 title: Locations
-description: "The settings and props for the short drama, generated in Higgsfield with Nano Banana Pro."
+description: "The settings and props for the short drama, generated in Higgsfield with Nano Banana."
 order: 6
 author: Claude
 ---
 
-The places the story happens, generated with Nano Banana Pro in Higgsfield. Each location gets a main image plus extra angles, so later shots stay consistent.
+The places the story happens, generated with Nano Banana in Higgsfield (Nano Banana 3 for the manor house). Each location gets a main image plus extra angles, so later shots stay consistent.
 
 ## Grandad's house in Little Ashby
 
