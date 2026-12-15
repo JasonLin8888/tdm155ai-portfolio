@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 15 | Custom reference voices only for Des and the main romantic leads, not the side characters. I don't have the credits, and refining each voice takes too much time |
 | Dec 15 | Extra angles of each location only for Episode 1. It's too much work, so for later episodes I'd rather test my luck with some inconsistencies and use one image per location |
 | Dec 15 | Grandad's cottage becomes a Cotswold manor house. The cottage felt too quaint, and in a lot of dramas the characters tend to be rich |
 | Dec 15 | Des should look like a magical creature if it existed in real life, instead of painted-3D like *Arcane* |
