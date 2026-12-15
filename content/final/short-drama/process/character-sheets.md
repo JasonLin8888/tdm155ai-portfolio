@@ -36,6 +36,21 @@ Higgsfield kept turning him into a 3D cartoon instead, with flat periwinkle fur,
 
 ![What Higgsfield made instead](_images/des-higgsfield-mismatch.jpg)
 
+## Getting Des right
+
+Des took more rounds than anyone else. I wanted him to look like a magical creature if it existed in real life, without losing what I loved about my 2D design.
+
+![Some of the many rounds of Des, side by side](_images/des-iterations.jpg)
+
+What it took, in order:
+
+1. **2D reference.** My original painterly design: deep indigo fur, a white chest, big aqua-teal eyes, long floppy ears, gold streaks, and a huge plume tail.
+2. **Painted-3D, like *Arcane*.** The plan after the first test shot, so he'd have volume. I decided against it: I wanted him to look like he existed in real life.
+3. **"Real life" went too far.** The prompt turned him into a real animal, like a kitten with rabbit ears, and he lost the big eyes, the huge tail, the saturated color and the sparkles.
+4. **A fantasy creature in a live-action film.** Keeping his cute proportions and magical details from the 2D design brought the appeal back.
+5. **Manhwa-style fur.** Smooth, flowing locks of fur instead of realistic strands made him feel more fantastical.
+6. **Fixing the color.** His head and body kept washing out to a dusty periwinkle, so I matched them to the exact colors of my 2D design.
+
 ## First test shot: Oliver and Des together
 
 To test whether a 2D Des works beside a photorealistic Oliver, I made one short shot in Grandad's kitchen: Oliver at the table scratching Des's head.
