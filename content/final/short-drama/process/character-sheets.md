@@ -87,18 +87,22 @@ For round 2 I used Oliver's character sheet as a reference so the two look relat
 
 ![Grandad, round 2, made with Oliver's sheet as a reference](_images/grandad-round-2.jpg)
 
-## Ryder
+## Rhyder
 
-I never made a character sheet for Ryder at first. All I had was this image from Higgsfield's influencer creator, which I made from two Pinterest references:
+I never made a character sheet for Rhyder at first. All I had was this image from Higgsfield's influencer creator, which I made from two Pinterest references:
 
 - Face reference: [Pinterest](https://pin.it/4RtWK6Odc)
 - Outfit reference, the "Biker Boy Fit" board: [Pinterest](https://pin.it/7iD0hAPlD)
 
-![Ryder from Higgsfield's influencer creator: close-up and full body](_images/ryder-influencer.jpg)
+![Rhyder from Higgsfield's influencer creator: close-up and full body](_images/rhyder-influencer.jpg)
 
 Then I made his character sheet in Nano Banana 3 from that image:
 
-![Ryder's character sheet: front, three-quarter, side and back views, plus three expressions](_images/ryder-sheet.jpg)
+![Rhyder's character sheet: front, three-quarter, side and back views, plus three expressions](_images/rhyder-sheet.jpg)
+
+The final reference images for his Element: the sheet cut into single views. The full-body views are cropped from the neck down so his face only comes from the three headshots.
+
+![Rhyder's final Element images: front, three-quarter, side and back from the neck down, then three headshots](_images/rhyder-element-views.jpg)
 
 ## Adrian
 

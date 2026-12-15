@@ -24,7 +24,7 @@ This didn't become the series, but it plays with a modern person who knows all t
 
 ## "Idea for the romance series" (December 5, 2026, around 5 a.m.)
 
-This one made it in: it's the jacket scene at the end of Episode 10 in the full season, with Ryder saying the line.
+This one made it in: it's the jacket scene at the end of Episode 10 in the full season, with Rhyder saying the line.
 
 > The guy is sleeping on the desk so arms folded over with a jacket under his face
 >
