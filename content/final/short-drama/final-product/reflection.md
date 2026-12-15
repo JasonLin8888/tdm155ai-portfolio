@@ -42,4 +42,6 @@ I really like the progress bar along the top. It shows eight stages:
 7. Write prompts for each clip and generate all the clips.
 8. Verify all the clips, stitch them into the final film, and deliver.
 
+![The Supercomputer partway through: the progress panel in the middle, the plan waiting for my approval at the bottom, and the locket, outfit and casting images it generated on the right](_images/supercomputer-progress.jpg)
+
 What I don't love yet are its options. For the director's vision it gave me three choices that were basically just two words each, like "stormy personality" or "locket heartbeat". I didn't really understand them, and they don't make much sense on their own. It feels very obviously AI, so I wish that part were better.
