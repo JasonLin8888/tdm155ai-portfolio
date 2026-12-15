@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 15 | Monsters come from different dungeons with their own themes (fire, ice, moss and stone, lightning, shadow) instead of one shared look, which made them too plain |
 | Dec 15 | Cut what gets made to 5 episodes, about 7 minutes, because my credits cover only about 8 minutes of 480p video. The 16-episode season stays as the long-term plan |
 | Dec 15 | Ryder: a bit of a bad boy with a deep voice; an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit |
 | Dec 15 | The first female love interest is decisive, not bossy: she knows what she wants and isn't afraid to say it. She's a new character, not Vanessa |

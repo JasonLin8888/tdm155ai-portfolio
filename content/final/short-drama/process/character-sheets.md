@@ -46,13 +46,13 @@ The best take works better than I expected, but the model still struggles to kee
 
 ## Creating the monsters
 
-I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions.
+I generated sheets for every monster in the plot, using the monster prompts in the Season 1 plot. Each sheet shows the creature from the front, the side and three-quarter view. Most went through several versions. The color variants are on purpose: monsters come from different dungeons, and each dungeon has its own theme (fire, ice, moss and stone, lightning, shadow), so they don't all look plain and the same.
 
 ![My Higgsfield library while creating the monsters: training construct versions, breach hounds, the brute, the festival dragon in different breath colors, a Des sheet and the kitchen test shot](_images/monster-sheets.jpg)
 
 - **Breach hound:** several rounds of the wolf-like pack hunter with violet light in its cracks.
-- **Brute:** the hulking ape-like monster, tried in several colors, including dark obsidian with violet cracks.
-- **Festival dragon:** the S-rank boss, including versions with purple, blue, green and orange breath.
+- **Brute:** the hulking ape-like monster, in several dungeon themes: shadow, lava, ice, moss and violet.
+- **Festival dragon:** the S-rank boss, in purple, blue, green and orange dungeon themes.
 - **Training construct:** several versions, including the labeled mech turnaround, which came out as a sci-fi robot rather than the stone-and-brass golem in the plot.
 
 ## What this round taught me
