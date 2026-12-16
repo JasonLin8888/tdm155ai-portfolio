@@ -80,3 +80,9 @@ The sketchbook closed, showing the front cover, the back cover and the spine:
 **The contract.** A folded, cracked sheet of old paper covered in faded handwriting, with a stamp and a wax seal at the bottom. It falls out of the sketchbook, and Oliver's blood lands on it.
 
 ![The contract](_images/prop-contract.jpg)
+
+## Larkhaven
+
+The city mixes what I like about Boston, Louisville and Budapest, the buildings with really cool outside architecture instead of a plain wall, with Taipei's side streets and alleys and their green line for bikes and pedestrians, and the New York City skyline so it really feels like an urban city.
+
+![Larkhaven from a rooftop](_images/larkhaven-skyline.jpg)
