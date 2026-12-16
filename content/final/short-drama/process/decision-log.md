@@ -9,15 +9,20 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 15 | Custom reference voices only for Des and the main romantic leads, not the side characters. I don't have the credits, and refining each voice takes too much time |
+| Dec 15 | Extra angles of each location only for Episode 1. It's too much work, so for later episodes I'd rather test my luck with some inconsistencies and use one image per location |
+| Dec 15 | Grandad's cottage becomes a Cotswold manor house. The cottage felt too quaint, and in a lot of dramas the characters tend to be rich |
 | Dec 15 | Des should look like a magical creature if it existed in real life, instead of painted-3D like *Arcane* |
 | Dec 15 | Monsters come from different dungeons with their own themes (fire, ice, moss and stone, lightning, shadow) instead of one shared look, which made them too plain |
 | Dec 15 | Cut what gets made to 5 episodes, about 7 minutes, because my credits cover only about 8 minutes of 480p video. The 16-episode season stays as the long-term plan |
-| Dec 15 | Ryder: a bit of a bad boy with a deep voice; an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit |
+| Dec 15 | Rhyder: a bit of a bad boy with a deep voice; an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit |
 | Dec 15 | The first female love interest is decisive, not bossy: she knows what she wants and isn't afraid to say it. She's a new character, not Vanessa |
 | Dec 15 | The narrator returns as Oliver telling the story from a little later; every episode now opens on its most intense 10 seconds. From [Six elements of a viral drama](/final/short-drama/inspiration/six-elements-of-a-viral-drama) |
 | Dec 15 | Episode 1 opens on the monster crashing through the kitchen window, then jumps back to "3 hours earlier" |
 | Dec 15 | Realism look changed to a bright, clean, high-budget vertical-drama style (deep focus, no film grain) instead of the film-photo look; all prompts now live in one prompt library |
 | Dec 14 | Two female love interests added: a bossy, dominant extrovert and an introverted, nerdy, conservative bookworm |
+| Dec 15 | Ryder is renamed Rhyder |
+| Dec 15 | Adrian can look and sound older and more macho. It's a fictional story, so he's not the usual college guy: audience members want to see a man of their dreams and fantasies. Keeping the midterm look, but making him look more real |
 | Dec 14 | The endgame love interest is named Ryder |
 | Dec 14 | The fake-dating friend is Dani, reusing her existing Higgsfield sheet |
 | Dec 14 | Vanessa is no longer a love interest, so she keeps her name |

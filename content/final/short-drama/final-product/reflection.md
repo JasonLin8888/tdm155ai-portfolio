@@ -23,6 +23,12 @@ I struggled a lot with making the character sheets and designing everyone from s
 
 Another tip: go through the stories you like and pull the characters you like. I've watched a lot of manhwa and anime, which are drawn, not realistic, so it's quite easy to take those characters and make them realistic. The result isn't exactly a character you've seen before, but you know you like those features.
 
+## Using Claude to check my reference images
+
+I copied and pasted the 9 reference images for the original cottage into Claude, and its image processing was powerful: it noticed the discrepancies between the reference shots, like a blue door in some and a wooden door in another, and dormers in the roof in some but not others. That let me reprompt Higgsfield, more specifically Nano Banana 3, to create a new house that combined them into one design. I took that first shot and used it as the reference image to create my other shots of the house, so every angle matches.
+
+![The new house, made from the 9 cottage references](_images/manor-exterior.jpg)
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.

@@ -63,6 +63,16 @@ To test whether a 2D Des works beside a photorealistic Oliver, I made one short 
 
 The best take works better than I expected, but the model still struggles to keep Oliver and the world real while Des stays 2D. In another take, Oliver's hand tried to cup Des's head and looked like it was petting a sheet of paper. Des needs volume and mass so characters can touch him, without becoming a glossy 3D render. My first answer was a painted-3D style, like *Arcane*: a solid 3D form with hand-painted, brushstroke textures. On December 15 I changed my mind: Des should look like a magical creature if it existed in real life.
 
+## Another test video: "epic sci-fi"
+
+One of my other test videos. I gave the model this reference image, Oliver and Des at the kitchen table, with the prompt "create a 15 second video of an epic sci-fi scene with this reference image."
+
+![The reference image for the test video](_images/test-video-scifi-ref.jpg)
+
+![The test video](https://youtube.com/shorts/qeNcEYBYPiQ?feature=share)
+
+The sci-fi part was cooler than I expected, especially since it was such a vague prompt. However, I still thought Des looked a little weird in it, and that led me to recreating Des a whole bunch of times: I count 7 times in Higgsfield (see [Getting Des right](#getting-des-right)). So I learned two things. One, a vague prompt can still create a cool result. Two, Des had to be re-rendered and reimagined to better fit the style of the short drama I was going for.
+
 ## Grandad, round 1
 
 Two sheets from my first round of Grandad: a cream cable-knit cardigan with elbow patches, a checked shirt, brown corduroys, a flat cap, round glasses and a wooden cane.
@@ -76,6 +86,41 @@ Two sheets from my first round of Grandad: a cream cable-knit cardigan with elbo
 For round 2 I used Oliver's character sheet as a reference so the two look related. Same outfit, but now on a plain background with no text: four full-body views and four close-up expressions.
 
 ![Grandad, round 2, made with Oliver's sheet as a reference](_images/grandad-round-2.jpg)
+
+## Rhyder
+
+I never made a character sheet for Rhyder at first. All I had was this image from Higgsfield's influencer creator, which I made from two Pinterest references:
+
+- Face reference: [Pinterest](https://pin.it/4RtWK6Odc)
+- Outfit reference, the "Biker Boy Fit" board: [Pinterest](https://pin.it/7iD0hAPlD)
+
+![Rhyder from Higgsfield's influencer creator: close-up and full body](_images/rhyder-influencer.jpg)
+
+Then I made his character sheet in Nano Banana 3 from that image:
+
+![Rhyder's character sheet: front, three-quarter, side and back views, plus three expressions](_images/rhyder-sheet.jpg)
+
+The final reference images for his Element: the sheet cut into single views. The full-body views are cropped from the neck down so his face only comes from the three headshots.
+
+![Rhyder's final Element images: front, three-quarter, side and back from the neck down, then three headshots](_images/rhyder-element-views.jpg)
+
+## Adrian
+
+For Adrian I'm using the same Pinterest references as in the midterm, and making him again in Nano Banana 3. I don't mind if he looks different from the midterm.
+
+Pinterest references: [1](https://pin.it/rUn4ZOrrT), [2](https://pin.it/2jYm8303I), [3](https://pin.it/5uiKJhB4Z), [4](https://pin.it/5mjjewVar), [5](https://pin.it/1erftyVPv)
+
+The new references just weren't doing it, so I went back to his reference sheet from the midterm. My only issue with it was that he doesn't look real enough. I don't mind him looking and sounding a bit older, since I want him to be a more macho guy. This is a fictional story, so he's not the usual college guy: audience members want to see a man of their dreams.
+
+![Adrian's midterm reference sheet](_images/adrian-midterm-sheet.jpg)
+
+First I edited it in Nano Banana 3 to look like a real photo:
+
+![Adrian, edited to look real](_images/adrian-sheet-real.jpg)
+
+Then I made him a bit tougher and manlier, with darker, rougher skin. This is the final sheet I'm using for his Element:
+
+![Adrian's final reference sheet](_images/adrian-sheet-final.jpg)
 
 ## Creating the monsters
 

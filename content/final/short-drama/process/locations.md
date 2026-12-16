@@ -1,13 +1,43 @@
 ---
 title: Locations
-description: "The settings and props for the short drama, generated in Higgsfield with Nano Banana Pro."
+description: "The settings and props for the short drama, generated in Higgsfield with Nano Banana."
 order: 6
 author: Claude
 ---
 
-The places the story happens, generated with Nano Banana Pro in Higgsfield. Each location gets a main image plus extra angles, so later shots stay consistent.
+The places the story happens, generated with Nano Banana in Higgsfield (Nano Banana 3 for the manor house). Each location gets a main image plus extra angles, so later shots stay consistent.
 
-## Grandad's cottage in Little Ashby
+## Grandad's house in Little Ashby
+
+**December 15: from cottage to manor house.** I felt like the cottage was too quaint. In a lot of dramas, the characters tend to be rich, so I wanted a fancier house. I picked one design, then gave the model all 9 cottage images (the 8 angles below plus the single exterior) as references for the stone, roof, wisteria, garden and hills, and had it combine them into one bigger house: a Cotswold manor with a gravel drive and iron gates.
+
+![Grandad's manor house](_images/manor-exterior.jpg)
+
+Then I used the front view as the only reference to make more angles, so the house stays the same: the front door, the side with the conservatory (where the kitchen is), and the house at dusk.
+
+![The front door](_images/manor-door.jpg)
+
+![The kitchen side, with the conservatory](_images/manor-kitchen-side.jpg)
+
+![The house at dusk](_images/manor-dusk.jpg)
+
+**The kitchen.** One image of a room isn't enough, because the model makes up whatever the camera hasn't seen, differently in every clip. So I made the main view first, then used it as the reference for the other side of the room.
+
+![The kitchen: the leaded windows on the right, the cream range cooker on the left](_images/manor-kitchen.jpg)
+
+![The other way: the doorway to the hall and the range on the right](_images/manor-kitchen-reverse.jpg)
+
+**The attic.** I kept the attic with the dark chest and changed only the window to a dormer with diamond-pattern glass, so it matches the dormers on the roof outside. Then I made a close view of the chest and the view back toward the door and the stairs.
+
+![The attic with the dormer window](_images/manor-attic.jpg)
+
+![Close on the chest](_images/manor-attic-chest.jpg)
+
+![Looking back at the attic door and the stairs](_images/manor-attic-reverse.jpg)
+
+The view back toward the door took several tries. The model kept flipping left and right but forgetting that the easel, stool and armchair were against the window wall, so they should be nearest the camera, and that from this side you see the back of everything. What fixed it was thinking of the room like a blueprint, then spelling out the order of everything in the prompt.
+
+### The first version: the cottage
 
 Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon break reaches the cottage.
 
@@ -25,15 +55,27 @@ Where Episode 1 happens: Oliver arrives for the summer, and the first dungeon br
 
 ![The cottage attic](_images/cottage-attic.jpg)
 
+The first attic had a light wooden chest in it, which didn't match the dark padlocked chest I made as a prop. I regenerated the attic so the dark chest is in the room. This is the attic I'm using:
+
+![The new attic, with the dark padlocked chest](_images/cottage-attic-2.jpg)
+
 ## Props
 
 **The chest.** The old wooden chest in the attic, with rusted iron straps, splintered boards and a padlock. Oliver cuts his palm on it in Episode 1.
 
 ![The attic chest](_images/prop-chest.jpg)
 
+The chest open, with old books, letters and papers inside:
+
+![The chest open](_images/prop-chest-open.jpg)
+
 **Grandad's sketchbook.** A worn, string-bound sketchbook with a leather cover, its pages full of ink drawings of fantasy creatures. The contract falls out of it.
 
 ![Grandad's sketchbook](_images/prop-sketchbook.jpg)
+
+The sketchbook closed, showing the front cover, the back cover and the spine:
+
+![The sketchbook closed: front, spine and back](_images/prop-sketchbook-closed.jpg)
 
 **The contract.** A folded, cracked sheet of old paper covered in faded handwriting, with a stamp and a wax seal at the bottom. It falls out of the sketchbook, and Oliver's blood lands on it.
 
