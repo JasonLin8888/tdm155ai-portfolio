@@ -104,3 +104,9 @@ The assessment hall. My first version felt like it could be bigger, so I made it
 ![The first assessment hall](_images/harvey-assessment-hall-first.jpg)
 
 ![The final assessment hall](_images/harvey-assessment-hall.jpg)
+
+The lecture room. In the first version the chalkboard stood in front of the windows instead of on the wall. Editing it didn't work, so I regenerated it:
+
+![The first lecture room, with the freestanding chalkboard](_images/harvey-classroom-first.jpg)
+
+![The final lecture room](_images/harvey-classroom.jpg)
