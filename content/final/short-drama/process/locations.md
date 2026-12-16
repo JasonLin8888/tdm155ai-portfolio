@@ -92,3 +92,5 @@ The city mixes what I like about Boston, Louisville and Budapest, the buildings 
 The hunter academy: small and residential, with Harvard's undergrad feel, set in the middle of Larkhaven.
 
 ![Harvey from above](_images/harvey-aerial.jpg)
+
+![A hallway inside Harvey](_images/harvey-hallway.jpg)
