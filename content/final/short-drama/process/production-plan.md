@@ -79,6 +79,10 @@ When I tried to make the longer reference more expressive, the voice drifted and
 
 ![4. Final: Oliver in the story](_images/oliver-voice-4-in-scene-final.mp3)
 
+Rhyder's final voice. His voice details: "cocky young man aged 18, youthful voice in a low-mid register, American accent, lazy careless drawl, a short laugh under his breath, arrogant and teasing, dangerous charm, casual and a little reckless, slight rough edge, bad-boy romance drama lead."
+
+![Rhyder's final voice](_images/rhyder-voice-final.mp3)
+
 ![Generating Oliver's voice: 4 takes of the shouted line at the bottom, then 4 takes of the calm line with the new voice description](_images/voice-generation.jpg)
 
 ## Background crowds
