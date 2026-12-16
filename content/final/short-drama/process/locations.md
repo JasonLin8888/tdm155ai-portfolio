@@ -98,3 +98,9 @@ The hunter academy: small and residential, with Harvard's undergrad feel, set in
 ![Harvey from above](_images/harvey-aerial.jpg)
 
 ![A hallway inside Harvey](_images/harvey-hallway.jpg)
+
+The assessment hall. My first version felt like it could be bigger, so I made it again much larger, with seats on all sides:
+
+![The first assessment hall](_images/harvey-assessment-hall-first.jpg)
+
+![The final assessment hall](_images/harvey-assessment-hall.jpg)
