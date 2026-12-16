@@ -29,6 +29,12 @@ I copied and pasted the 9 reference images for the original cottage into Claude,
 
 ![The new house, made from the 9 cottage references](_images/manor-exterior.jpg)
 
+## Choosing an audio model
+
+I messed around with different audio models on Higgsfield: ElevenLabs, Qwen, MiniMax and Seed Speech. I ended up using Seed Audio 1.0 because it's the best one I found for audio on Higgsfield. The others didn't let me do much. Qwen's voice didn't work out really well, its voice details were limited to only 128 characters, and I couldn't upload an image: I could only upload a voice or choose a preset voice. MiniMax didn't let me have any voice details at all, and neither did ElevenLabs, which just didn't have as many features as Seed Audio 1.0.
+
+Seed Audio 1.5 is for scenes with up to 6 voices, which I didn't need since I was only trying to get references for one voice at a time. I don't think I'm going to use it, since I'm using the video generation and hopefully the video generation will take care of the other audio bits. Mirelo SFX is for sound effects, so I didn't want to use it just yet.
+
 ## Getting Adrian's voice right
 
 I tried creating Adrian's voice multiple times. I had to change his script up a bit and mess around with his voice details. Then I experimented with whether the image was actually getting in the way, because one time when I had his image uploaded, the generation was super off. So I tried it once with the new script and the new voice details, with the image and without the image, and I noticed that having the image actually improved the output a good amount.
