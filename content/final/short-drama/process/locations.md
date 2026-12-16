@@ -87,6 +87,10 @@ The city mixes what I like about Boston, Louisville and Budapest, the buildings 
 
 ![Larkhaven from a rooftop](_images/larkhaven-skyline.jpg)
 
+![A main street in Larkhaven](_images/larkhaven-main-street.jpg)
+
+![A side street in Larkhaven, with the green lane and an alley branching off](_images/larkhaven-side-street.jpg)
+
 ## Harvey
 
 The hunter academy: small and residential, with Harvard's undergrad feel, set in the middle of Larkhaven.
