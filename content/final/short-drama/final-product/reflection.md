@@ -29,6 +29,12 @@ I copied and pasted the 9 reference images for the original cottage into Claude,
 
 ![The new house, made from the 9 cottage references](_images/manor-exterior.jpg)
 
+## Getting Adrian's voice right
+
+I tried creating Adrian's voice multiple times. I had to change his script up a bit and mess around with his voice details. Then I experimented with whether the image was actually getting in the way, because one time when I had his image uploaded, the generation was super off. So I tried it once with the new script and the new voice details, with the image and without the image, and I noticed that having the image actually improved the output a good amount.
+
+![Adrian's final voice](_images/adrian-voice-final.mp3)
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
