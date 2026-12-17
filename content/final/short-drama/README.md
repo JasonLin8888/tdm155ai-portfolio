@@ -10,5 +10,5 @@ status: In progress
 # The finished piece: a YouTube, Vimeo, or Google Drive link. Empty shows a placeholder.
 video: ""
 # The picture on its card on the Final Projects page, under the title and subtitle.
-cover: process/_images/title-card-styles.jpg
+cover: _images/card-cover.jpg
 ---
