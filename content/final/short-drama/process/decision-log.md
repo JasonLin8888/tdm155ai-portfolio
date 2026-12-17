@@ -9,6 +9,11 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 16 | The story opens in the middle of the assessment fight instead of in Grandad's kitchen, which wasn't a good hook. The summer at Grandad's becomes a flashback in Ep 2, triggered when the alley monster turns out to be the same kind of fire hound |
+| Dec 16 | Oliver's power is ink and watercolor. His signature creation is a dragon, mainly bright blue mixed with violet, with black shading and a rainbow of colors inside its body. At the assessment it destroys the construct and the ranking crystal cracks |
+| Dec 16 | The big reveal that Adrian is the childhood best friend comes later: his hidden magic sigil is the hero emblem Oliver drew for him as a kid. The tea and a childhood nickname are smaller hints before it |
+| Dec 16 | Cut Adrian's line "You still draw when you're sad." It doesn't suit Oliver |
+| Dec 16 | Des's full name is Daedric Orrin Ardesmonde. Pygmalion made me think of pig, and Momus sounded stupid |
 | Dec 15 | Custom reference voices only for Des and the main romantic leads, not the side characters. I don't have the credits, and refining each voice takes too much time |
 | Dec 15 | Extra angles of each location only for Episode 1. It's too much work, so for later episodes I'd rather test my luck with some inconsistencies and use one image per location |
 | Dec 15 | Grandad's cottage becomes a Cotswold manor house. The cottage felt too quaint, and in a lot of dramas the characters tend to be rich |

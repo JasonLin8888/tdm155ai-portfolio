@@ -41,6 +41,16 @@ I tried creating Adrian's voice multiple times. I had to change his script up a 
 
 ![Adrian's final voice](_images/adrian-voice-final.mp3)
 
+## Claude as the main writer
+
+After the very first generation of the actual story, I realized, oh shoot, I actually don't like this. The opening clip of Grandad's kitchen wasn't a good hook. Claude was really helpful in rewriting my story and suggesting ways to mix the clip I'd already made back in. I didn't take the very first suggestion, but it still felt like Claude was the main writer and I was just the decision maker. I do wish I was a little bit stronger on the decision part.
+
+Claude is just surprisingly good at coming up with story ideas. One was having the same fire hound show up again: the monster in the alley is the same kind that broke into Grandad's kitchen, so Oliver freezes and we flash back to the summer. That's such a smooth transition. Another was the magic sigil: when Adrian finally goes all out in a fight, his hidden magic sigil turns out to be the hero emblem Oliver drew for him when they were kids. That's just such a good idea, and I don't think I could have come up with it myself.
+
+For Oliver's power, I had suggested an idea of ink magically floating up, being thrown against a paper scroll and showing up as a dragon. Claude suggested ink and watercolor, and a watercolor whale that swims through the air and swallows the construct, and it made me think of the dragon again. I was like, oh shoot, I forgot I had thought about that. So Oliver's power is now ink and watercolor, and his signature creation is a dragon, mainly bright blue mixed with violet, with black shading and a rainbow of colors inside its body.
+
+Claude has been super helpful in writing the story, and honestly has been the main writer. I really feel like I'm more so the editor, but I don't mind, because the end story is quite good.
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
