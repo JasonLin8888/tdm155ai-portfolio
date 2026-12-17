@@ -79,6 +79,10 @@ When I tried to make the longer reference more expressive, the voice drifted and
 
 ![4. Final: Oliver in the story](_images/oliver-voice-4-in-scene-final.mp3)
 
+Rhyder's final voice. His voice details: "cocky young man aged 18, youthful voice in a low-mid register, American accent, lazy careless drawl, a short laugh under his breath, arrogant and teasing, dangerous charm, casual and a little reckless, slight rough edge, bad-boy romance drama lead."
+
+![Rhyder's final voice](_images/rhyder-voice-final.mp3)
+
 ![Generating Oliver's voice: 4 takes of the shouted line at the bottom, then 4 takes of the calm line with the new voice description](_images/voice-generation.jpg)
 
 ## Background crowds
@@ -90,3 +94,7 @@ Hyper-realistic full-body lineup of 12 ordinary people, standing in two rows of 
 Mixed ages, ethnicities, body types and heights. Each person has a distinct face, hairstyle and outfit. Realistic everyday clothing, not runway fashion. Subtle magical details only: a faint glowing wrist mark on some people.
 Setting group: [GROUP]. People include: [LIST]
 ```
+
+## Things I want to test
+
+- **Video Elements** (December 16). In Higgsfield I can turn my Elements into Video Elements for 160 credits each, and add a voice reference to them. That's about the cost of all of Episode 1, so I'm not doing it for now. If I have time at the end, I'll go back and test it, most likely on Oliver since he's in almost every clip.

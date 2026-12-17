@@ -80,3 +80,59 @@ The sketchbook closed, showing the front cover, the back cover and the spine:
 **The contract.** A folded, cracked sheet of old paper covered in faded handwriting, with a stamp and a wax seal at the bottom. It falls out of the sketchbook, and Oliver's blood lands on it.
 
 ![The contract](_images/prop-contract.jpg)
+
+## Larkhaven
+
+The city mixes what I like about Boston, Louisville and Budapest, the buildings with really cool outside architecture instead of a plain wall, with Taipei's side streets and alleys and their green line for bikes and pedestrians, and the New York City skyline so it really feels like an urban city.
+
+![Larkhaven from a rooftop](_images/larkhaven-skyline.jpg)
+
+![A main street in Larkhaven](_images/larkhaven-main-street.jpg)
+
+![A side street in Larkhaven, with the green lane and an alley branching off](_images/larkhaven-side-street.jpg)
+
+Celeste's apartment building in the rain. I realized it definitely didn't need to be generated, but oh well, it is.
+
+![Celeste's apartment building at night in the rain](_images/larkhaven-celeste-building.jpg)
+
+The rooftop for the fireworks in Episode 5. This is the best generation of it, though it's a bit too zoomed in, so the video model will have to guess a bit.
+
+![The rooftop at night](_images/larkhaven-rooftop.jpg)
+
+## Harvey
+
+The hunter academy: small and residential, with Harvard's undergrad feel, set in the middle of Larkhaven.
+
+![Harvey from above](_images/harvey-aerial.jpg)
+
+![A hallway inside Harvey](_images/harvey-hallway.jpg)
+
+The assessment hall. My first version felt like it could be bigger, so I made it again much larger, with seats on all sides:
+
+![The first assessment hall](_images/harvey-assessment-hall-first.jpg)
+
+![The final assessment hall](_images/harvey-assessment-hall.jpg)
+
+The lecture room. In the first version the chalkboard stood in front of the windows instead of on the wall. Editing it didn't work, so I regenerated it:
+
+![The first lecture room, with the freestanding chalkboard](_images/harvey-classroom-first.jpg)
+
+![The final lecture room](_images/harvey-classroom.jpg)
+
+Oliver and Adrian's dorm room. Oliver's side is covered in his sketches; Adrian's side is bare.
+
+![Oliver and Adrian's dorm room](_images/harvey-dorm.jpg)
+
+## The party mansion
+
+The Episode 4 party is at a rich student's mansion: a loud American college party. My first version had people in it but still lacked the vibe I was going for, so I put the camera inside the crowd and made the room dark, lit by the party lights:
+
+![The first party image: the layout, but not the vibe](_images/party-mansion-first.jpg)
+
+![The party from inside the crowd](_images/party-mansion-crowd.jpg)
+
+That one felt more like a rave than a college party. I was envisioning a more conversational party with music in the background, and it should have more of a short drama vibe: bright, with casual clothes and drinking at the forefront. This is the final one. I didn't like the still image too much, but Kling 4.5 making it into a video made me like it more:
+
+![The final party image](_images/party-mansion-final.jpg)
+
+![The party, animated with Kling 4.5 Preview](https://youtube.com/shorts/kNuxX7Nseoo?feature=share)

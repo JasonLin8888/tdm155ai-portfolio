@@ -29,6 +29,28 @@ I copied and pasted the 9 reference images for the original cottage into Claude,
 
 ![The new house, made from the 9 cottage references](_images/manor-exterior.jpg)
 
+## Choosing an audio model
+
+I messed around with different audio models on Higgsfield: ElevenLabs, Qwen, MiniMax and Seed Speech. I ended up using Seed Audio 1.0 because it's the best one I found for audio on Higgsfield. The others didn't let me do much. Qwen's voice didn't work out really well, its voice details were limited to only 128 characters, and I couldn't upload an image: I could only upload a voice or choose a preset voice. MiniMax didn't let me have any voice details at all, and neither did ElevenLabs, which just didn't have as many features as Seed Audio 1.0.
+
+Seed Audio 1.5 is for scenes with up to 6 voices, which I didn't need since I was only trying to get references for one voice at a time. I don't think I'm going to use it, since I'm using the video generation and hopefully the video generation will take care of the other audio bits. Mirelo SFX is for sound effects, so I didn't want to use it just yet.
+
+## Getting Adrian's voice right
+
+I tried creating Adrian's voice multiple times. I had to change his script up a bit and mess around with his voice details. Then I experimented with whether the image was actually getting in the way, because one time when I had his image uploaded, the generation was super off. So I tried it once with the new script and the new voice details, with the image and without the image, and I noticed that having the image actually improved the output a good amount.
+
+![Adrian's final voice](_images/adrian-voice-final.mp3)
+
+## Claude as the main writer
+
+After the very first generation of the actual story, I realized, oh shoot, I actually don't like this. The opening clip of Grandad's kitchen wasn't a good hook. Claude was really helpful in rewriting my story and suggesting ways to mix the clip I'd already made back in. I didn't take the very first suggestion, but it still felt like Claude was the main writer and I was just the decision maker. I do wish I was a little bit stronger on the decision part.
+
+Claude is just surprisingly good at coming up with story ideas. One was having the same fire hound show up again: the monster in the alley is the same kind that broke into Grandad's kitchen, so Oliver freezes and we flash back to the summer. That's such a smooth transition. Another was the magic sigil: when Adrian finally goes all out in a fight, his hidden magic sigil turns out to be the hero emblem Oliver drew for him when they were kids. That's just such a good idea, and I don't think I could have come up with it myself.
+
+For Oliver's power, I had suggested an idea of ink magically floating up, being thrown against a paper scroll and showing up as a dragon. Claude suggested ink and watercolor, and a watercolor whale that swims through the air and swallows the construct, and it made me think of the dragon again. I was like, oh shoot, I forgot I had thought about that. So Oliver's power is now ink and watercolor, and his signature creation is a dragon. The main color is a bright, magical blue that also reads as ink and watercolor, with a mix of other colors in it (red, gold, orange), and violet and black as secondary colors for the bottom of the dragon.
+
+Claude has been super helpful in writing the story, and honestly has been the main writer. I really feel like I'm more so the editor, but I don't mind, because the end story is quite good.
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
