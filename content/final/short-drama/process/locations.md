@@ -95,6 +95,10 @@ Celeste's apartment building in the rain. I realized it definitely didn't need t
 
 ![Celeste's apartment building at night in the rain](_images/larkhaven-celeste-building.jpg)
 
+The rooftop for the fireworks in Episode 5. This is the best generation of it, though it's a bit too zoomed in, so the video model will have to guess a bit.
+
+![The rooftop at night](_images/larkhaven-rooftop.jpg)
+
 ## Harvey
 
 The hunter academy: small and residential, with Harvard's undergrad feel, set in the middle of Larkhaven.
