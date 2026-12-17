@@ -2,7 +2,7 @@
 title: Decisions so far
 description: "The running list of what Jason has decided about the software while it's built, and the calls Claude made that are still to be confirmed."
 order: 2
-updated: 2026-12-15
+updated: 2026-12-16
 author: Claude
 ---
 
@@ -114,3 +114,17 @@ After each: a step page on the portfolio's `choreographer-progress` branch (see 
 - Export: 720p by default (faster), 1080p or original size; H.264 + AAC MP4. ffmpeg.wasm's engine (31 MB) is bundled with the app rather than downloaded from a CDN, and loads on the first export. Exporting runs on one thread, so a 3-minute 1080p phone video may take several minutes; a faster multi-threaded version needs special server headers and is left for later. Very large videos (over about 1–2 GB) may not fit in the browser's memory.
 - Not yet tried by Jason with a real phone video (Claude tested with generated test videos).
 
+
+## Drive and sharing (decided 2026-12-15)
+- Jason: videos stay in the troupe's **shared Google Drive folder**; rehearsal videos are 1080p phone videos; Chrome. A dance is **linked to the Drive folder** and the app reads it (choice B: the `drive.readonly` permission, plus `drive.file` so the app can save its own files there). The Google project stays in "testing" mode: up to 100 people, who see Google's "unverified app" warning once.
+- Jason chose **Firebase** (option 2) for the shared dance and live comments; videos and songs stay in Drive. **Vercel** for free hosting. Drive and sharing come **before pose tracking**. The Final edit and these refinements get committed together when they're done.
+- Permissions (option a): the choreographer (and co-choreographers) edit the dance. Dancers see **all** comments, **start new comments anywhere**, and **reply only to comments that tag them** (directly, through a group they're in, or @everyone). **Only Jason marks comments fixed.** Enforced by Firebase's rules, not just hidden buttons.
+- Comments get an "about me" filter that counts direct tags, groups, and @everyone.
+- **Groups** (Jason): named groups of dancers (like "Chorus small group – left") are the **same people all piece long**, made in Blocking and taggable with @. Not everyone is in every formation: some are in the wings or kneeling at the edges, which Blocking already handles (wings = offstage). A group tag still means all its members.
+- **Show only me** (Jason) in Rehearsal: the chosen dancer stands out and everyone else stays visible but grayed out. Claude's call: this shows on a small stage map of the formation at the video's count (the video itself can't gray out other dancers until pose tracking can tell dancers apart), and it also filters the comments to ones about that dancer.
+- Build order for this step: (1) Google sign-in + Drive (link a folder, videos and songs from Drive, save to Drive); (2) Firebase: shared dance, live comments, roles and rules, dancers' emails in the cast; (3) groups, @everyone, "about me", the dancer view; (4) deploy to Vercel.
+- Claude's calls for part 1, still to be confirmed: everyone signs in with one Google consent (Drive read + the app's own files). New videos in the linked folder are added to Rehearsal on their own when it opens (not downloaded until watched); a video removed from the app stays hidden. Videos uploaded in the app, songs, and final exports are saved into the linked folder (or, if Drive won't let the app write there, an app-made folder in your Drive). Local copies are a cache and can be cleared per video.
+- Jason chose (2026-12-15) a **sign-in server** on Vercel's free functions so people stay signed in (Google gives a long-lived refresh token only to a server; without one, Drive access needed a click every hour). The refresh token is kept in an encrypted, HttpOnly cookie; the page only ever holds the hour-long access token. Firebase's Analytics is left out (it tracks visitors; not needed).
+- Jason chose (2026-12-15): sign-in is needed **only for shared dances**. Dances can still be made without an account (saved in the browser); sharing a dance, or opening one shared with you, asks you to sign in.
+- Jason named the app **Groovy**, tagline **"Get groovy"** (2026-12-15). Internal names (the GitHub repo, the browser's saved data) stay "choreographer" so nothing breaks.
+- Fixes after trying Jason's real troupe folder (2026-12-15, Jason said to start them): the app's own files go into a **"Groovy" folder inside the linked folder** (found or made on the first save), not loose in the troupe's folder; linking no longer saves songs on its own ("Save to Drive" does). A line-up by sound is only kept when the sounds really match (a long video of other music was matched by chance). Rehearsal lists videos **grouped by Drive folder**, newest first. Rehearsal fits narrower windows (the video list moves above the video, then everything stacks).
