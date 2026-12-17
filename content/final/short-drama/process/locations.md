@@ -91,6 +91,10 @@ The city mixes what I like about Boston, Louisville and Budapest, the buildings 
 
 ![A side street in Larkhaven, with the green lane and an alley branching off](_images/larkhaven-side-street.jpg)
 
+Celeste's apartment building in the rain. I realized it definitely didn't need to be generated, but oh well, it is.
+
+![Celeste's apartment building at night in the rain](_images/larkhaven-celeste-building.jpg)
+
 ## Harvey
 
 The hunter academy: small and residential, with Harvard's undergrad feel, set in the middle of Larkhaven.
