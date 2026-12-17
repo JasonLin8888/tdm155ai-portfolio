@@ -1,11 +1,11 @@
 ---
-title: Episode 1 script and prompts
+title: "First Episode 1 script: The Contract"
 description: "The shot-by-shot script for Episode 1, The Contract, with every image, video and audio prompt and the credit budget."
 order: 7
 author: Claude
 ---
 
-The plan for Episode 1, written with Claude on December 16, 2026, before generating any of the clips.
+The plan for Episode 1, written with Claude on December 16, 2026, before generating any of the clips. After generating the first clip I realized the kitchen wasn't a good hook, so the story now opens at the assessment, and this summer at Grandad's became a flashback in Episode 2 (see the [decision log](decision-log.md)).
 
 The Contract, about 1:22. Built from the Episode 1 shot list in the plot doc.
 
