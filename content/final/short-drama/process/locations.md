@@ -126,3 +126,9 @@ The Episode 4 party is at a rich student's mansion: a loud American college part
 ![The first party image: the layout, but not the vibe](_images/party-mansion-first.jpg)
 
 ![The party from inside the crowd](_images/party-mansion-crowd.jpg)
+
+That one felt more like a rave than a college party. I was envisioning a more conversational party with music in the background, and it should have more of a short drama vibe: bright, with casual clothes and drinking at the forefront. This is the final one. I didn't like the still image too much, but Kling 4.5 making it into a video made me like it more:
+
+![The final party image](_images/party-mansion-final.jpg)
+
+![The party, animated with Kling 4.5 Preview](https://youtube.com/shorts/kNuxX7Nseoo?feature=share)
