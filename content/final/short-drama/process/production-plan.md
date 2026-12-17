@@ -94,3 +94,7 @@ Hyper-realistic full-body lineup of 12 ordinary people, standing in two rows of 
 Mixed ages, ethnicities, body types and heights. Each person has a distinct face, hairstyle and outfit. Realistic everyday clothing, not runway fashion. Subtle magical details only: a faint glowing wrist mark on some people.
 Setting group: [GROUP]. People include: [LIST]
 ```
+
+## Things I want to test
+
+- **Video Elements** (December 16). In Higgsfield I can turn my Elements into Video Elements for 160 credits each, and add a voice reference to them. That's about the cost of all of Episode 1, so I'm not doing it for now. If I have time at the end, I'll go back and test it, most likely on Oliver since he's in almost every clip.
