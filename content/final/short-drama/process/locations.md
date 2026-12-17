@@ -110,3 +110,7 @@ The lecture room. In the first version the chalkboard stood in front of the wind
 ![The first lecture room, with the freestanding chalkboard](_images/harvey-classroom-first.jpg)
 
 ![The final lecture room](_images/harvey-classroom.jpg)
+
+Oliver and Adrian's dorm room. Oliver's side is covered in his sketches; Adrian's side is bare.
+
+![Oliver and Adrian's dorm room](_images/harvey-dorm.jpg)
