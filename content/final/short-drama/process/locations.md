@@ -118,3 +118,11 @@ The lecture room. In the first version the chalkboard stood in front of the wind
 Oliver and Adrian's dorm room. Oliver's side is covered in his sketches; Adrian's side is bare.
 
 ![Oliver and Adrian's dorm room](_images/harvey-dorm.jpg)
+
+## The party mansion
+
+The Episode 4 party is at a rich student's mansion: a loud American college party. My first version had people in it but still lacked the vibe I was going for, so I put the camera inside the crowd and made the room dark, lit by the party lights:
+
+![The first party image: the layout, but not the vibe](_images/party-mansion-first.jpg)
+
+![The party from inside the crowd](_images/party-mansion-crowd.jpg)
