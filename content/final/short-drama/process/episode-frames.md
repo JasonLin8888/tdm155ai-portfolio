@@ -15,7 +15,9 @@ This was going to be Episode 1's cold open: the hound smashes into the kitchen a
 
 ![The first end frame A: the kitchen's details changed, and the hound looks pasted in](_images/kitchen-end-frame-a-first.jpg)
 
-I went with the start frame and Seedance, without an end frame. After generating that first clip, I realized it's not a good hook, so the story now opens in the middle of the assessment fight, and this kitchen scene became a flashback in Episode 2.
+I went with the start frame and Seedance, without an end frame. Seeing this first clip made me pivot on my idea for the hook: it's not a good hook, so the story now opens in the middle of the assessment fight, and this kitchen scene became a flashback in Episode 2.
+
+![Clip A, made with Seedance 2.5 Flash](https://youtube.com/shorts/szPyJLUey1I?feature=share)
 
 ## Episode 1: Rank F (December 17)
 
