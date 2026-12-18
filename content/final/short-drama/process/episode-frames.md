@@ -25,6 +25,12 @@ I went with the start frame and Seedance, without an end frame. Seeing this firs
 
 ![Start frame 1A](_images/ep1-frame-1a.jpg)
 
+When I got to animating it in Kling, I wanted the video to include the training construct actually hurting Oliver, punching him and knocking him across the room, and then he fights back. So 1A got an end frame too, with Oliver knocked down onto one knee and his pen raised:
+
+![Start frame 1A, as used in Kling](_images/ep1-frame-1a-new.jpg)
+
+![End frame 1A: Oliver knocked down, about to fight back](_images/ep1-end-1a.jpg)
+
 **1B, Rank F.** Also good on the first try:
 
 ![Start frame 1B](_images/ep1-frame-1b.jpg)
