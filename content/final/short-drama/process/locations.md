@@ -123,6 +123,12 @@ Oliver and Adrian's dorm room. Oliver's side is covered in his sketches; Adrian'
 
 ![Oliver and Adrian's dorm room](_images/harvey-dorm.jpg)
 
+For Episode 1 I needed a diagonal view of the dorm: a tip from Higgsfield is to make a room in 2.5D or from a diagonal view so the video model can better predict how things look. Turning the camera around had the same issue as the attic: the image model kept Oliver's bed on the left side, even though turning the room 180 degrees means it should be on the right. Claude mirrored the image to fix it:
+
+![The diagonal view as generated: Oliver's side is still on the left](_images/harvey-dorm-diagonal-flipped.jpg)
+
+![Mirrored, so Oliver's side is on the right, where it belongs when looking back from the window](_images/harvey-dorm-diagonal-mirrored.jpg)
+
 ## The party mansion
 
 The Episode 4 party is at a rich student's mansion: a loud American college party. My first version had people in it but still lacked the vibe I was going for, so I put the camera inside the crowd and made the room dark, lit by the party lights:
@@ -136,3 +142,24 @@ That one felt more like a rave than a college party. I was envisioning a more co
 ![The final party image](_images/party-mansion-final.jpg)
 
 ![The party, animated with Kling 4.5 Preview](https://youtube.com/shorts/kNuxX7Nseoo?feature=share)
+
+## The festival streets
+
+Where the final battle of the 7-minute cut happens: the autumn festival in Larkhaven, the night the sky splits open. I made this one with Soul Cinema, which kept trying to get around the 9:16 constraint: it came out sideways, and once rotated upright it's a 16:9 landscape image.
+
+![The festival streets, rotated upright](_images/festival-streets.jpg)
+
+I realized a benefit of landscape stills is that Claude could start from a zoomed-in part of the photo and pan or zoom, so it looks like a video without taking credits. Claude made a simple pan first:
+
+![A simple pan across the still](_images/festival-pan-test.mp4)
+
+It's too obvious that it's just a simple pan, so I asked for the best Claude could do. It downloaded a depth model and made the camera push toward the archway with the near crowd moving faster than the far skyline, plus twinkling lights and a slight handheld drift:
+
+![The depth-parallax version](_images/festival-parallax-test.mp4)
+
+Nobody in it walks, though, so I used Kling instead. The only issue is that Kling made it in 16:9. Higgsfield's Reframe can generate the missing top and bottom, but it requires at least 4 seconds and this clip is 3, so Claude cropped it to 9:16 to see if that's passable:
+
+![The Kling video as it came out, in 16:9](https://youtu.be/qLuBUprKUt0)
+
+![The Kling video, cropped to 9:16](_images/festival-kling-9x16.mp4)
+

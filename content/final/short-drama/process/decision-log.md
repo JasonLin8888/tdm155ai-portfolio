@@ -9,6 +9,12 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 17 | Des floats in midair in the dorm scene instead of sitting on Oliver's shoulder, since he wouldn't fit there |
+| Dec 17 | No start frame for Clip 1D (the crystal cracking) for now: referencing the generated image would make it so obviously AI. If the video is bad, I'll come back and make one |
+| Dec 17 | Rooms get a diagonal view, a tip from Higgsfield, so the video model can better predict the space |
+| Dec 17 | Skip Video Elements (160 credits each) for now; test them at the end if there's time |
+| Dec 16 | The students wear a Harvey training kit for assessments and combat classes only; Oliver is the only one in his own clothes |
+| Dec 16 | The training construct is a real stone and brass prop, with amber-white glowing lines instead of blue, so it doesn't blur into Oliver's dragon |
 | Dec 16 | The story opens in the middle of the assessment fight instead of in Grandad's kitchen, which wasn't a good hook. The summer at Grandad's becomes a flashback in Ep 2, triggered when the alley monster turns out to be the same kind of fire hound |
 | Dec 16 | Oliver's power is ink and watercolor. His signature creation is a dragon. Its main color is a bright, magical blue that reads as ink and watercolor, with other colors (red, gold, orange) mixed through the wash; violet and black are secondary colors, on the underside of the dragon. At the assessment it destroys the construct and the ranking crystal cracks |
 | Dec 16 | The big reveal that Adrian is the childhood best friend comes later: his hidden magic sigil is the hero emblem Oliver drew for him as a kid. The tea and a childhood nickname are smaller hints before it |

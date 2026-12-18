@@ -155,6 +155,38 @@ I generated sheets for every monster in the plot, using the monster prompts in t
 
 ![The final training construct: front, side and three-quarter views](_images/training-construct-final.jpg)
 
+For the drama I turned it into a photo of a real, full-size prop, and changed its glowing lines from blue to a pale amber-white so it doesn't blur into Oliver's blue dragon:
+
+![The training construct as a real prop, with amber-white lines](_images/training-construct-real.jpg)
+
+## Episode 1 designs (December 16–17)
+
+When I moved the opening to the assessment hall, Episode 1 needed four new designs and the classmates.
+
+**Professor Marsh.** The strict combat professor who thinks crafters are useless. The single black glove hides the arm that later runs with violet light. It's not perfect, but he's a side character so I'm not worried.
+
+![Professor Marsh: portrait, front, side and back](_images/marsh-sheet.jpg)
+
+**The ranking crystal.** Pretty standard. Its granite and brass base matches the construct.
+
+![The ranking crystal: front, three-quarter and close-up](_images/ranking-crystal.jpg)
+
+**Oliver's watercolor dragon.** His power is ink and watercolor, and his signature creation is a dragon: a bright, magical blue that reads as ink and watercolor, with red, gold and orange mixed in, and violet and black on its underside. I liked the first one, but it was very 2D:
+
+![The first dragon, on paper](_images/watercolor-dragon-flat.jpg)
+
+Turned 3D, it was a bit cartoony, because of the thick black outlines and flat color. I wasn't sure if I liked it, but I didn't hate it:
+
+![The first 3D version](_images/watercolor-dragon-3d-first.jpg)
+
+Claude suggested making its body like ink and watercolor dropped into water, with wispy strands instead of outlines. The dragon looks so cool; I love it:
+
+![The final watercolor dragon](_images/watercolor-dragon-final.jpg)
+
+**The classmates.** The students wear a Harvey training kit for assessments and combat classes only. Oliver is the only one in his own clothes at the assessment, which makes him stand out as the outsider. The students look good too:
+
+![The classmates in the Harvey training kit](_images/classmates-training-kit.jpg)
+
 ## What this round taught me
 
 - **The same face holds across views.** Within each sheet, the front, side, back and close-ups look like the same person, which is what Soul ID training needs.
