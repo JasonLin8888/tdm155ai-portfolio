@@ -31,6 +31,10 @@ When I got to animating it in Kling, I wanted the video to include the training 
 
 ![End frame 1A: Oliver knocked down, about to fight back](_images/ep1-end-1a.jpg)
 
+I changed the prompt to make it quicker, at 8 seconds. Here's the clip from Kling 4.5 Preview. As a hook, I think it needs dialogue, so Oliver will narrate over it:
+
+![Clip 1A](_images/ep1-clip-1a.mp4)
+
 **1B, Rank F.** Also good on the first try:
 
 ![Start frame 1B](_images/ep1-frame-1b.jpg)
