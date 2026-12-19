@@ -51,6 +51,16 @@ For Oliver's power, I had suggested an idea of ink magically floating up, being 
 
 Claude has been super helpful in writing the story, and honestly has been the main writer. I really feel like I'm more so the editor, but I don't mind, because the end story is quite good.
 
+## How much to control the video model
+
+For the dragon clip (Episode 1, shot 5), I tried a natural-language prompt instead of a Claude prompt, with a start and end frame. It looks a lot better with less effort, so sometimes it's better not to be too overbearing and controlling of the model, as that makes the output unnatural.
+
+![Shot 5 from a natural-language prompt, with a start and end frame](https://youtube.com/shorts/1rbiVerrHkg)
+
+At the same time, not enough references can add too much ambiguity and room for the model to fill in, and make it not what I want. In this clip, I took out the references to the watercolor dragon and the assessment hall, and I don't like what it generated for those two things, or how it added a magic circle to Oliver's pen.
+
+![The same shot without the dragon and assessment hall references](https://youtube.com/shorts/I91cMepnwCE)
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
