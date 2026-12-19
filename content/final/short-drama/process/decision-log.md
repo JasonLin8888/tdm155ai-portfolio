@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 19 | Oliver keeps narrating in Clip 1B to set up the underdog scene, so Marsh doesn't need to say anything: the audio is just Oliver speaking over a clip of him scoring low. Made with Seedance so it handles the audio too |
 | Dec 18 | The episode ending: the last frame freezes and pushes in, then on the whoosh the screen flashes white, the subjects are masked and zoomed in, the screen shakes, and it settles into an opaque white-out. The sound is the riser and whoosh from Pixabay, shortened to about 1.4 seconds. Only at the end of episodes |
 | Dec 18 | As a hook, the cold open needs dialogue, so Oliver narrates over it: "Twelve years ago, the sky started opening. Now they train us to fight what comes out." / "Some of us... aren't very good at it." / "Yet." |
 | Dec 18 | The cold open shows the construct actually hurting Oliver: it punches him across the room, then he fights back. Clip 1A now has an end frame and runs 8 seconds, quicker so the hit lands right away |
