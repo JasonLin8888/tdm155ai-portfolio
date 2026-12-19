@@ -61,6 +61,14 @@ At the same time, not enough references can add too much ambiguity and room for 
 
 ![The same shot without the dragon and assessment hall references](https://youtube.com/shorts/I91cMepnwCE)
 
+## Extending clips, and guessing how long they should be
+
+The ability to extend a video, by referencing an earlier generation, was nice: it let me have continuity between my shots, since each generation could only be up to 30 seconds.
+
+One thing that was really annoying is that Seedance requires you to choose how many seconds you want the clip to be, and sometimes I'm not sure. With dialogue, I've been saying the lines in the cadence I want and timing myself, and that's how I've been lining up the audio correctly. But in action scenes, like Oliver and Grandad running through the house, I'm just guessing at how long it's supposed to take. I don't want to make it too long, because I don't want to waste credits, but if I make it too short, the video model rushes it and it looks unnatural and weird.
+
+I wish it worked like the audio generation, where you give it the script and it tells you how many credits it'll be, because it estimates how long the generation will be. I wish I could put in a prompt and the model would estimate how long the video should be, suggest that length, and show me how many credits it'll cost before I hit generate. Having to also think about how long each generation will be is a lot, because I'm not always sure.
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
