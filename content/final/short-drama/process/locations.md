@@ -133,6 +133,10 @@ I didn't have a reference image of the outside of the dorm, which Oliver walks u
 
 ![The Harvey dorm building from six angles](_images/harvey-dorm-building-sheet.jpg)
 
+I also made a multi-angle sheet of the dorm room itself, so the video model has more than one view of it. This time the reverse angle toward the door has Oliver's side on the correct side:
+
+![The dorm room from six angles](_images/harvey-dorm-room-sheet.jpg)
+
 ## The party mansion
 
 The Episode 4 party is at a rich student's mansion: a loud American college party. My first version had people in it but still lacked the vibe I was going for, so I put the camera inside the crowd and made the room dark, lit by the party lights:
