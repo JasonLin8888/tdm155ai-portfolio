@@ -44,4 +44,4 @@ Coming soon.
 
 ## Next
 
-Shared dances: dancers sign in, see the dance and its comments live, and reply to the notes that tag them.
+Shared dances: dancers sign in, see the dance and its comments live, and reply to comments.
