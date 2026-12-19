@@ -9,6 +9,8 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 19 | Shot 12 sets up a good ending, so Episode 1 ends there, without the ending transition effect for now. Shots 13 (moving in with Adrian) and 14 (Des) move to the start of Episode 2 |
+| Dec 19 | Claude edited Episode 1 together (1:48): clips in script order, the "Back to the present" card with the narration starting under it, captions burned in, one colour grade, matched loudness and a short fade out |
 | Dec 19 | Shot 13 shows Oliver walking through his dorm to his room. Adrian is already there, moving in; he goes "hmph" and goes back to what he's doing. As Oliver starts to move in, Adrian says, "Stay on your side and we won't have any problems" |
 | Dec 19 | Shot 11 is split into three clips I make as I go. 11a, Des: "Ahhh, finally, I get to stretch my limbs!" 11b, Oliver: "What in the world!? What are you..." then, looking back at the fire hound, "Watch out, there's a monster!" 11c, Des: "Huh, oh yeah, there is. What's there to worry about? It's just a lil pup," then, looking at himself in shock, "Oh my gosh, what happened to me!?" |
 | Dec 19 | The newsreader in shot 8 says "Wales" instead of "Wolds." I kept it, and changed the script and captions to match the output |
