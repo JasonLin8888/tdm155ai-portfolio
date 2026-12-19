@@ -6,7 +6,7 @@ updated: 2026-12-19
 author: Claude
 ---
 
-*Written by Claude on 2026-12-19 from Jason's description, then revised with Jason's changes. Nothing here is built yet.*
+*Written by Claude on 2026-12-19 from Jason's description, then revised with Jason's changes. Built the same day (step 11); the one change in building: the counts are numbered straight through the cut, as Notes already did.*
 
 ## What it's for
 
