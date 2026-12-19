@@ -9,6 +9,16 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 18 | The episode ending: the last frame freezes and pushes in, then on the whoosh the screen flashes white, the subjects are masked and zoomed in, the screen shakes, and it settles into an opaque white-out. The sound is the riser and whoosh from Pixabay, shortened to about 1.4 seconds. Only at the end of episodes |
+| Dec 18 | As a hook, the cold open needs dialogue, so Oliver narrates over it: "Twelve years ago, the sky started opening. Now they train us to fight what comes out." / "Some of us... aren't very good at it." / "Yet." |
+| Dec 18 | The cold open shows the construct actually hurting Oliver: it punches him across the room, then he fights back. Clip 1A now has an end frame and runs 8 seconds, quicker so the hit lands right away |
+| Dec 18 | The series is called **Inkbound**, with the subtitle *I Signed a Contract in Blood, and Now My Drawings Bite*. A short title works as a logo and on merch, and the sentence underneath does the hooking, the way webtoons do |
+| Dec 17 | Des floats in midair in the dorm scene instead of sitting on Oliver's shoulder, since he wouldn't fit there |
+| Dec 17 | No start frame for Clip 1D (the crystal cracking) for now: referencing the generated image would make it so obviously AI. If the video is bad, I'll come back and make one |
+| Dec 17 | Rooms get a diagonal view, a tip from Higgsfield, so the video model can better predict the space |
+| Dec 17 | Skip Video Elements (160 credits each) for now; test them at the end if there's time |
+| Dec 16 | The students wear a Harvey training kit for assessments and combat classes only; Oliver is the only one in his own clothes |
+| Dec 16 | The training construct is a real stone and brass prop, with amber-white glowing lines instead of blue, so it doesn't blur into Oliver's dragon |
 | Dec 16 | The story opens in the middle of the assessment fight instead of in Grandad's kitchen, which wasn't a good hook. The summer at Grandad's becomes a flashback in Ep 2, triggered when the alley monster turns out to be the same kind of fire hound |
 | Dec 16 | Oliver's power is ink and watercolor. His signature creation is a dragon. Its main color is a bright, magical blue that reads as ink and watercolor, with other colors (red, gold, orange) mixed through the wash; violet and black are secondary colors, on the underside of the dragon. At the assessment it destroys the construct and the ranking crystal cracks |
 | Dec 16 | The big reveal that Adrian is the childhood best friend comes later: his hidden magic sigil is the hero emblem Oliver drew for him as a kid. The tea and a childhood nickname are smaller hints before it |

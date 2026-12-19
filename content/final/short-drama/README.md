@@ -1,7 +1,7 @@
 ---
 title: AI Short Drama, Continued
 kicker: "TDM 155AI · Final project · Fall 2026"
-tagline: ""
+tagline: "Inkbound: I Signed a Contract in Blood, and Now My Drawings Bite"
 subtitle: The story from my midterm, continued
 description: "Continuing the AI short drama from my midterm."
 layout: project

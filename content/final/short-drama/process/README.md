@@ -16,3 +16,4 @@ How the series is being made.
 5. **[Decision log](decision-log.md)**: every decision, newest first.
 6. **[Locations](locations.md)**: the settings and props, starting with Grandad's cottage, the chest, the sketchbook and the contract.
 7. **[First Episode 1 script](episode-1-script.md)**: my first shot-by-shot script for Episode 1, The Contract, which became the flashback in Episode 2, with every image, video and audio prompt and the credit budget.
+8. **[Making the frames](episode-frames.md)**: every start and end frame for the episodes, including the attempts that didn't work.
