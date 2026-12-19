@@ -63,7 +63,7 @@ In the first version the sound was too long, and the ending closed into a white 
 
 Claude also cut my narration file into its four lines and placed each one over the video: the first line ends just before the punch so the hit lands with no voice over it, and "Yet." lands on the freeze. This is Clip 1A with the narration and the final ending:
 
-![Clip 1A with Claude's narration edit and the final ending effect and sound](_images/ep1-clip-1a-narration-ending.mp4)
+![Clip 1A with Claude's narration edit and the final ending effect and sound](https://youtube.com/shorts/cRj-J35c00E?feature=share)
 
 The ending is only for the end of episodes. In Episode 1, this clip flows straight into the next shots.
 
