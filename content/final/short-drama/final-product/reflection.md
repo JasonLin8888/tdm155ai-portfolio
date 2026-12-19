@@ -1,7 +1,7 @@
 ---
 title: What writing the story taught me
 description: "Reflection so far: why writing a new story was the hardest part, and why I now understand copy-paste stories."
-order: 1
+order: 2
 author: Claude
 ---
 
