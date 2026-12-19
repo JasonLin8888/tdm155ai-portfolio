@@ -129,6 +129,10 @@ For Episode 1 I needed a diagonal view of the dorm: a tip from Higgsfield is to 
 
 ![Mirrored, so Oliver's side is on the right, where it belongs when looking back from the window](_images/harvey-dorm-diagonal-mirrored.jpg)
 
+I didn't have a reference image of the outside of the dorm, which Oliver walks up to with his luggage in Episode 1. Nano Banana 3 made it as a multi-angle sheet, which Claude cut into six single views for the Element:
+
+![The Harvey dorm building from six angles](_images/harvey-dorm-building-sheet.jpg)
+
 ## The party mansion
 
 The Episode 4 party is at a rich student's mansion: a loud American college party. My first version had people in it but still lacked the vibe I was going for, so I put the camera inside the crowd and made the room dark, lit by the party lights:
