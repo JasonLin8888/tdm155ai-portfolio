@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 19 | The newsreader in shot 8 says "Wales" instead of "Wolds." I kept it, and changed the script and captions to match the output |
 | Dec 19 | Instead of the cliché AI-drama opening that explains how this world is different from ours, Oliver normalizes it: "Three months ago, I was spending the summer at my grandad's. Dungeons were just something on the news." Then it switches to the TV, where the newsreader reports a dungeon break in the area. In the attic he says, "Only a handful of people ever awaken as hunters. I never thought I'd be one" |
 | Dec 19 | Clip 1C includes Oliver's narration, timed by saying the lines myself: "What they didn't know was that three months ago, I signed a contract. Now whatever I draw..." over the first 6 seconds, then the dragon materializes and he says "...comes to life" in the last 2 seconds. It moves from Kling to Seedance so the narration is in Oliver's voice |
 | Dec 19 | Shot 3 is no longer a Harvey still: it's an overhead shot of Harvey with some movement, not a push-in or a pan-over but a bit of both, like a C-arc in the air, that transitions to Oliver walking in Harvey's hallways around "somehow, it took me." Made in Seedance so the video model does the narration |
