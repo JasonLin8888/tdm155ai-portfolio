@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 19 | Shot 3 is no longer a Harvey still: it's an overhead shot of Harvey with some movement, not a push-in or a pan-over but a bit of both, like a C-arc in the air, that transitions to Oliver walking in Harvey's hallways around "somehow, it took me." Made in Seedance so the video model does the narration |
 | Dec 19 | A lot of the scenes were too quiet: every clip now has audio, either Oliver narrating or characters talking. Episode 1 is rearranged to fit in what we originally wanted for it: after the crystal cracks, it flashes back to Oliver saving his grandad, which explains how he could crack it. Back in the present, Oliver says "So that's how I ended up at Harvey. Now I'm moving in" as he walks the hallways with his luggage, then the dorm scenes end the episode. Episode 1 is now about 2 minutes |
 | Dec 19 | Oliver keeps narrating in Clip 1B to set up the underdog scene, so Marsh doesn't need to say anything: the audio is just Oliver speaking over a clip of him scoring low. Made with Seedance so it handles the audio too |
 | Dec 18 | The episode ending: the last frame freezes and pushes in, then on the whoosh the screen flashes white, the subjects are masked and zoomed in, the screen shakes, and it settles into an opaque white-out. The sound is the riser and whoosh from Pixabay, shortened to about 1.4 seconds. Only at the end of episodes |
