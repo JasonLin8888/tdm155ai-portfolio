@@ -55,3 +55,15 @@ Claude suggested using both: the riser builds under the cliffhanger and the whoo
 
 ![audio: The riser with the whoosh at its peak](_images/ending-candidate-riser-plus-whoosh.mp3)
 
+### The final ending (December 18)
+
+I wanted the ending to have an effect like CapCut's "bouncing glow," one of their Pro effects. I didn't want to run into a copyright issue with CapCut, so I described it in words and Claude rebuilt it from scratch: the screen goes white with a stronger white on the brightest parts, the subjects are found with a mask and scaled up, and the screen shakes up and down with a slight diagonal from top left to bottom right. I didn't even think about using it on the punch, but I like it there too. For episode endings, it happens at the same time as the sound effect.
+
+In the first version the sound was too long, and the ending closed into a white oval like an iris, which I didn't like. So Claude shortened the sound to about 1.4 seconds (the last second of the riser with the whoosh on its peak) and changed the ending to a full white-out that isn't 100% white: an opaque white, with the subjects still found through a mask and zoomed in a bit.
+
+Claude also cut my narration file into its four lines and placed each one over the video: the first line ends just before the punch so the hit lands with no voice over it, and "Yet." lands on the freeze. This is Clip 1A with the narration and the final ending:
+
+![Clip 1A with Claude's narration edit and the final ending effect and sound](_images/ep1-clip-1a-narration-ending.mp4)
+
+The ending is only for the end of episodes. In Episode 1, this clip flows straight into the next shots.
+
