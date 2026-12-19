@@ -9,6 +9,7 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 18 | As a hook, the cold open needs dialogue, so Oliver narrates over it: "Twelve years ago, the sky started opening. Now they train us to fight what comes out." / "Some of us... aren't very good at it." / "Yet." |
 | Dec 18 | The cold open shows the construct actually hurting Oliver: it punches him across the room, then he fights back. Clip 1A now has an end frame and runs 8 seconds, quicker so the hit lands right away |
 | Dec 18 | The series is called **Inkbound**, with the subtitle *I Signed a Contract in Blood, and Now My Drawings Bite*. A short title works as a logo and on merch, and the sentence underneath does the hooking, the way webtoons do |
 | Dec 17 | Des floats in midair in the dorm scene instead of sitting on Oliver's shoulder, since he wouldn't fit there |
