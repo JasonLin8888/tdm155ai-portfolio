@@ -65,7 +65,7 @@ function Pager({ previous, next }) {
 
 // layout: project: the finished piece and its description, then its parts (brainstorming, inspiration, …) as cards.
 function ProjectPage({ entry, trail }) {
-  const vertical = !entry.video || Boolean(entry.video.match(/youtube\.com\/shorts\//));
+  const vertical = entry.vertical || !entry.video || Boolean(entry.video.match(/youtube\.com\/shorts\//));
   return (
     <main id="main" className="home project">
       <div className="project-crumbs"><Breadcrumbs trail={trail} title={entry.title} /></div>
@@ -90,6 +90,22 @@ function ProjectPage({ entry, trail }) {
         </div>
         <VideoFrame src={entry.video} title={entry.title} vertical={vertical} />
       </section>
+      {entry.chart && (
+        <section className="chart" aria-labelledby="chart-title">
+          <header className="behind-heading">
+            <h2 id="chart-title">{entry.chart.title || "What I knew, learned, and want to learn"}</h2>
+            {entry.chart.intro && <p>{entry.chart.intro}</p>}
+          </header>
+          <div className={`chart-grid chart-grid-${entry.chart.columns.length}`}>
+            {entry.chart.columns.map((column, index) => (
+              <div className="chart-column" key={index}>
+                <h3>{column.title}</h3>
+                <ul>{column.items.map((item, i) => <li key={i}>{item}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
       <section className="behind" aria-labelledby="parts-title">
         <header className="behind-heading">
           <h2 id="parts-title">Behind the work</h2>

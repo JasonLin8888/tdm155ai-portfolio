@@ -1,7 +1,7 @@
 ---
 title: What writing the story taught me
 description: "Reflection so far: why writing a new story was the hardest part, and why I now understand copy-paste stories."
-order: 1
+order: 2
 author: Claude
 ---
 
@@ -51,6 +51,24 @@ For Oliver's power, I had suggested an idea of ink magically floating up, being 
 
 Claude has been super helpful in writing the story, and honestly has been the main writer. I really feel like I'm more so the editor, but I don't mind, because the end story is quite good.
 
+## How much to control the video model
+
+For the dragon clip (Episode 1, shot 5), I tried a natural-language prompt instead of a Claude prompt, with a start and end frame. It looks a lot better with less effort, so sometimes it's better not to be too overbearing and controlling of the model, as that makes the output unnatural.
+
+![Shot 5 from a natural-language prompt, with a start and end frame](https://youtube.com/shorts/1rbiVerrHkg)
+
+At the same time, not enough references can add too much ambiguity and room for the model to fill in, and make it not what I want. In this clip, I took out the references to the watercolor dragon and the assessment hall, and I don't like what it generated for those two things, or how it added a magic circle to Oliver's pen.
+
+![The same shot without the dragon and assessment hall references](https://youtube.com/shorts/I91cMepnwCE)
+
+## Extending clips, and guessing how long they should be
+
+The ability to extend a video, by referencing an earlier generation, was nice: it let me have continuity between my shots, since each generation could only be up to 30 seconds.
+
+One thing that was really annoying is that Seedance requires you to choose how many seconds you want the clip to be, and sometimes I'm not sure. With dialogue, I've been saying the lines in the cadence I want and timing myself, and that's how I've been lining up the audio correctly. But in action scenes, like Oliver and Grandad running through the house, I'm just guessing at how long it's supposed to take. I don't want to make it too long, because I don't want to waste credits, but if I make it too short, the video model rushes it and it looks unnatural and weird.
+
+I wish it worked like the audio generation, where you give it the script and it tells you how many credits it'll be, because it estimates how long the generation will be. I wish I could put in a prompt and the model would estimate how long the video should be, suggest that length, and show me how many credits it'll cost before I hit generate. Having to also think about how long each generation will be is a lot, because I'm not always sure.
+
 ## Learning the tools
 
 I'm working through Higgsfield Academy to learn how to make videos. I also explored Higgsfield's short drama feature, which makes a short drama from just a script, but I couldn't use it because the Higgsfield MCP is blocked on my account. I watched YouTube videos of other creators using it, and it would be a cool thing to try in the future.
@@ -85,3 +103,25 @@ I really like the progress bar along the top. It shows eight stages:
 In the end I stopped the Supercomputer before it generated any actual film. The 6 clips would have cost 1,084 credits, and I only have about 1,400. If I had finished this experiment, I wouldn't have had enough left to make my actual final project.
 
 What I don't love yet are its options. For the director's vision it gave me three choices that were basically just two words each, like "stormy personality" or "locket heartbeat". I didn't really understand them, and they don't make much sense on their own. It feels very obviously AI, so I wish that part were better.
+
+## AI slop, and what I want my stories to stand for
+
+Watching [*I created the ultimate AI drama*](https://youtu.be/4aHHk8Jfhh4) by Faline San made me reflect on AI slop. I've been having these thoughts during the entire creative process of making this AI drama. There's a conflict between making a story that matters to me and that I'm passionate about, and watching a lot of AI dramas for reference and getting pulled in by all of their trends and tropes. It's the conflict between what it means to be a creator, caring about what you create and having a purpose behind it, and the capitalist desire to make what's trending and what will get the most views.
+
+After seeing this video, I realized it matters that there's a person behind my AI drama, and that it isn't fully just AI. If I were to create another one, I'd want to take one of the AI drama stories, or even more so the web novels I keep seeing ads for. Sometimes they're alpha werewolf stories, sometimes mafia, sometimes sports with a hockey or football player, and especially revenge stories, where all of a sudden the world just works out, or there's a regression. Instead, I'd want a strong female character who is witty, smart, creative and sometimes funny.
+
+I think of some of my favorite romance manhwas, where the main character is a girl who's smart and strong. Sometimes that's strength on a mental battleground, and sometimes she's physically strong too. I really like how that pushes for something constructive and productive, instead of all these revenge stories that are all about flaring up emotions in the viewer. They get really frustrating and emotionally exhausting to watch. When I see these revenge stories, they usually just make me really upset. There's a good payoff at the end, but I leave not feeling fully resolved. I feel bitter, and I don't like that.
+
+The video makes a really good point that some of these stories have hints of the Madonna–whore complex or misogyny, or reflect really concerning views from the original creators, like enjoying abuse and trauma directed at children and women. I feel a little cautious about making statements that might seem political, but I want to encourage what I believe is right: people being strong and able to take care of themselves, and something more productive coming out of all of this, instead of riling up emotions for more views and leaving viewers feeling worse afterward.
+
+So if I were to create a story, what would make it not slop is having a purpose. Even while making this one, I've been thinking a lot about what my purpose is, what my goal is and what the moral of the story is, because I really like when stories have morals. I think that's what separates a story from slop. This story could just be entertaining, something cool to try out, but I really wish I had gone into it with a stronger moral.
+
+## What I liked and what I didn't
+
+| What I liked | What I didn't like |
+| --- | --- |
+| Seed Audio 1.0 and voice references, which kept each character's voice consistent | Having to choose how long each Seedance clip is before generating, and guessing at it |
+| Extending clips by referencing earlier generations, for continuity between shots | Credits: one full Supercomputer run would have used most of what I had |
+| The Supercomputer's options, which let me figure out a story without spending much | The Supercomputer's two-word director options, which felt very obviously AI |
+| Claude checking my reference images and catching what didn't match | The Higgsfield MCP being blocked on my account, so I couldn't try the short drama feature |
+| Spending real time on the story and its purpose | Getting pulled toward trends and tropes, and not going in with a stronger moral |

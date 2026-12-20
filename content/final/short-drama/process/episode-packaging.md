@@ -21,6 +21,12 @@ Each character gets a title card the first time they appear: their name as the h
 
 ![Title card options. I chose B.](_images/title-card-styles.jpg)
 
+## Time cards (December 19)
+
+Episode 1 jumps around in time, so Claude made two time cards in the same Drama style as the title cards: an italic serif with a soft glow and the thin line with a small circle. Each one fades in and out over 2.5 seconds.
+
+![The two time cards: "Earlier that morning" and "Three months earlier"](_images/time-cards.jpg)
+
 ## The ending effect
 
 Like many short dramas, each episode ends with a slow push-in on the character in the final shot that speeds up in the last second, while a white, foggy vignette fades in from the edges.

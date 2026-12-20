@@ -548,3 +548,14 @@ body { background: var(--paper); color: var(--ink); }
 .behind-grid-covers .behind-card { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 18px; }
 .behind-grid-covers .behind-head, .behind-grid-covers .behind-foot { display: flex; flex-direction: column; gap: 10px; }
 .behind-grid-covers .behind-foot .behind-arrow { margin-top: 0; padding-top: 4px; }
+
+
+/* A know / learned / want chart under a project's hero. */
+.chart { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter) clamp(48px, 7vw, 88px); }
+.chart-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.chart-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.chart-column { padding: 26px 24px 22px; border: 1px solid var(--line); border-top: 2px solid var(--gold); border-radius: 14px; background: var(--card); }
+.chart-column h3 { margin: 0 0 14px; font-family: var(--serif); font-size: clamp(21px, 1.9vw, 25px); font-weight: 500; letter-spacing: -.01em; }
+.chart-column ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.chart-column li + li { margin-top: 8px; }
+@media (max-width: 860px) { .chart-grid, .chart-grid-2 { grid-template-columns: 1fr; } }
