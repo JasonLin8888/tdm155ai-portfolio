@@ -115,3 +115,13 @@ I think of some of my favorite romance manhwas, where the main character is a gi
 The video makes a really good point that some of these stories have hints of the Madonna–whore complex or misogyny, or reflect really concerning views from the original creators, like enjoying abuse and trauma directed at children and women. I feel a little cautious about making statements that might seem political, but I want to encourage what I believe is right: people being strong and able to take care of themselves, and something more productive coming out of all of this, instead of riling up emotions for more views and leaving viewers feeling worse afterward.
 
 So if I were to create a story, what would make it not slop is having a purpose. Even while making this one, I've been thinking a lot about what my purpose is, what my goal is and what the moral of the story is, because I really like when stories have morals. I think that's what separates a story from slop. This story could just be entertaining, something cool to try out, but I really wish I had gone into it with a stronger moral.
+
+## What I liked and what I didn't
+
+| What I liked | What I didn't like |
+| --- | --- |
+| Seed Audio 1.0 and voice references, which kept each character's voice consistent | Having to choose how long each Seedance clip is before generating, and guessing at it |
+| Extending clips by referencing earlier generations, for continuity between shots | Credits: one full Supercomputer run would have used most of what I had |
+| The Supercomputer's options, which let me figure out a story without spending much | The Supercomputer's two-word director options, which felt very obviously AI |
+| Claude checking my reference images and catching what didn't match | The Higgsfield MCP being blocked on my account, so I couldn't try the short drama feature |
+| Spending real time on the story and its purpose | Getting pulled toward trends and tropes, and not going in with a stronger moral |
