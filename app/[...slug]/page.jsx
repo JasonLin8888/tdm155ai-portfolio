@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getEntries, getEntry, getRoot } from "../../lib/content.mjs";
+import { getEntries, getEntry, getWalk } from "../../lib/content.mjs";
 import { CardGrid, Reflection, Resources, VideoFrame } from "../components/Blocks.jsx";
 import { SiteFooter, SiteHeader } from "../components/Chrome.jsx";
 import Markdown from "../components/Markdown.jsx";
@@ -53,12 +53,53 @@ function AiBadge({ entry }) {
   return <p className="ai-badge">Written with {entry.author}</p>;
 }
 
-function Pager({ previous, next }) {
-  if (!previous && !next) return null;
+const roman = (n) => ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][n - 1] || String(n);
+const home = { entry: { href: "/", title: "Home", description: "" }, section: { slug: "", title: "Home" }, project: null };
+
+// How big a jump the button makes, which sets its look: a step inside the same part (Week 3 → Week 4, Brainstorming →
+// Inspiration), a jump to another of the final projects, or a jump to another section (Weekly Work → Midterm).
+function jump(from, to) {
+  if (from.section.slug !== to.section.slug) return "section";
+  if (from.project?.slug !== to.project?.slug) return "project";
+  return "step";
+}
+
+function PagerLink({ here, there, direction }) {
+  const kind = jump(here, there);
+  const forward = direction === "next";
+  let label = forward ? "Next →" : "← Previous";
+  if (kind === "project") {
+    label = there.project
+      ? `${forward ? "Next" : "← Previous"} final project · ${roman(there.project.index + 1)} of ${roman(there.project.count)}${forward ? " →" : ""}`
+      : forward ? `Leaving the final projects →` : `← Back to ${there.entry.title}`;
+  }
+  if (kind === "section") {
+    label = forward
+      ? there.entry.href === "/" ? `End of the portfolio · You've finished ${here.section.title}` : `You've finished ${here.section.title} · Next section →`
+      : there.entry.href === "/" ? "← Home" : `← Back to ${there.section.title}`;
+  }
+  const title = kind === "section" && forward && there.entry.href === "/" ? "Back to the home page" : there.entry.title;
   return (
-    <nav className="pager" aria-label="More in this section">
-      {previous ? <Link href={previous.href}><span className="eyebrow">← Previous</span><strong>{previous.title}</strong></Link> : <span />}
-      {next ? <Link className="pager-next" href={next.href}><span className="eyebrow">Next →</span><strong>{next.title}</strong></Link> : <span />}
+    <Link className={`pager-link pager-${direction} pager-${kind}`} href={there.entry.href} rel={forward ? "next" : "prev"}>
+      <span className="eyebrow">{label}</span>
+      <strong>{title}</strong>
+      {kind === "section" && forward && there.entry.description && <span className="pager-summary">{there.entry.description}</span>}
+    </Link>
+  );
+}
+
+// One path through every page (see getWalk), so Next from Weekly Work reaches every page and ends back home.
+async function Pager({ slug }) {
+  const walk = await getWalk();
+  const index = walk.findIndex((stop) => stop.entry.slug === slug);
+  if (index < 0) return null;
+  const here = walk[index];
+  const previous = walk[index - 1] || home;
+  const next = walk[index + 1] || home;
+  return (
+    <nav className="pager" aria-label="Previous and next page">
+      <PagerLink here={here} there={previous} direction="previous" />
+      <PagerLink here={here} there={next} direction="next" />
     </nav>
   );
 }
@@ -114,6 +155,7 @@ function ProjectPage({ entry, trail }) {
         <CardGrid items={entry.folders} label="Parts" />
         {entry.docs.length > 0 && <div className="project-docs"><FolderList folder={entry} items={entry.docs} /></div>}
       </section>
+      <div className="project-pager"><Pager slug={entry.slug} /></div>
     </main>
   );
 }
@@ -122,31 +164,13 @@ export default async function EntryPage({ params }) {
   const { slug } = await params;
   const found = await getEntry(slug);
   if (!found) notFound();
-  const { entry, trail, siblings } = found;
+  const { entry, trail } = found;
   const section = entry.slug.split("/")[0];
 
   if (entry.kind === "folder" && entry.layout === "project") {
     return <><SiteHeader current={section} /><ProjectPage entry={entry} trail={trail} /><SiteFooter /></>;
   }
 
-  // A folder's pager walks its sibling folders (week 3 → week 4); a document's walks the documents beside it.
-  const parent = trail[trail.length - 1];
-  const neighbours = entry.kind === "folder" ? parent?.folders || [] : siblings;
-  const position = neighbours.indexOf(neighbours.find((item) => item.slug === entry.slug));
-  const previous = position > 0 ? neighbours[position - 1] : null;
-  let next = position >= 0 && position < neighbours.length - 1 ? neighbours[position + 1] : null;
-  // The last part of something leads on to whatever comes after it: Week 11 to the Midterm, the midterm's Reflection to
-  // the Final Projects, each final project's last part to the next project, and the last project's back to the home page.
-  if (!next && entry.kind === "folder" && trail.length > 0) {
-    const chain = [await getRoot(), ...trail];
-    let child = entry;
-    for (let i = chain.length - 1; i >= 0 && !next; i--) {
-      const folders = chain[i].folders;
-      next = folders[folders.findIndex((item) => item.slug === child.slug) + 1] || null;
-      child = chain[i];
-    }
-    next ||= { href: "/", title: "Home" };
-  }
   const cards = entry.kind === "folder" && entry.layout === "cards";
 
   return (
@@ -172,7 +196,7 @@ export default async function EntryPage({ params }) {
         ) : (
           <FolderList folder={entry} items={[...entry.folders, ...entry.docs]} />
         ))}
-        <Pager previous={previous} next={next} />
+        <Pager slug={entry.slug} />
       </main>
       <SiteFooter />
     </>

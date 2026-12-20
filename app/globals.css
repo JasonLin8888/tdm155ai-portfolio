@@ -559,3 +559,19 @@ body { background: var(--paper); color: var(--ink); }
 .chart-column ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 15px; line-height: 1.6; }
 .chart-column li + li { margin-top: 8px; }
 @media (max-width: 860px) { .chart-grid, .chart-grid-2 { grid-template-columns: 1fr; } }
+
+/* Previous / Next, in three sizes for three sizes of jump (see Pager): a step inside the same part, a jump to another
+   final project (gold rule, bigger title), and a jump to another section (a full-width dark banner). */
+.pager-link { min-width: 0; }
+.pager-project { padding: 22px 22px 24px !important; border-top: 3px solid var(--gold) !important; }
+.pager-project .eyebrow { color: var(--gold); }
+.pager-project strong { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.15; }
+.pager-previous.pager-section .eyebrow { color: var(--gold); }
+.pager-next.pager-section { grid-column: 1 / -1; gap: 12px !important; padding: clamp(28px, 4vw, 44px) clamp(24px, 4vw, 48px) !important; border: 0 !important; border-radius: 14px !important; background: var(--ink) !important; color: var(--paper) !important; text-align: left; }
+.pager-next.pager-section .eyebrow { color: #d8b46a; }
+.pager-next.pager-section strong { font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; }
+.pager-next.pager-section .pager-summary { color: #c9cddb; font-size: 16px; }
+.pager-next.pager-section:hover { background: #22305a !important; color: var(--paper) !important; }
+.pager-next.pager-section strong::after { content: " →"; font-family: "Inter Variable", Inter, system-ui, sans-serif; font-weight: 300; }
+.project-pager { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter) clamp(48px, 7vw, 88px); }
+.project-pager .pager { margin-top: 0; }
