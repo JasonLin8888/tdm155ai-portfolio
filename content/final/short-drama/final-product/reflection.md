@@ -116,6 +116,12 @@ The video makes a really good point that some of these stories have hints of the
 
 So if I were to create a story, what would make it not slop is having a purpose. Even while making this one, I've been thinking a lot about what my purpose is, what my goal is and what the moral of the story is, because I really like when stories have morals. I think that's what separates a story from slop. This story could just be entertaining, something cool to try out, but I really wish I had gone into it with a stronger moral.
 
+## What I wish I'd done differently
+
+After watching tutorial videos on making viral Claude animation content, I wish I had used Claude to analyze a bunch of AI dramas and figure out the script. I watched quite a few tutorials, but I think training Claude to think in that way would have made it a more helpful writing assistant.
+
+I also wish I had finished Higgsfield Academy and given myself more time to practice AI video generation.
+
 ## What I liked and what I didn't
 
 | What I liked | What I didn't like |
