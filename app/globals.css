@@ -13,7 +13,7 @@
   --code: #efe9dc;
   --ok: #2f7d32;
   --error: #a3261c;
-  --serif: "Fraunces Variable", Georgia, "Times New Roman", serif;
+  --serif: "DM Serif Display", Georgia, "Times New Roman", serif;
   --gutter: clamp(18px, 4vw, 64px);
   color-scheme: light;
 }
@@ -537,4 +537,125 @@ body { background: var(--paper); color: var(--ink); }
 @media (max-width: 560px) {
   .behind-grid-2, .behind-grid-3 { grid-template-columns: 1fr; }
 }
-.project .film-copy h1 { font-size: clamp(48px, 7.2vw, 108px); overflow-wrap: break-word; hyphens: auto; }
+.project .film-copy h1 { font-size: clamp(44px, 6vw, 92px); overflow-wrap: normal; hyphens: manual; }
+.film-repos { margin-top: 22px; }
+.document-list-plain .document-link { grid-template-columns: minmax(0, 1fr) 24px; }
+.behind-cover { display: block; width: 100%; aspect-ratio: 16 / 10; margin: 0; border: 1px solid var(--line); border-radius: 8px; object-fit: cover; object-position: top; background: var(--wash); }
+.behind-cover-empty { display: grid; place-items: center; color: var(--muted, #6b7280); font-size: 13px; }
+/* Cards are flat (head, foot just hold their children) unless they have pictures: then each card is three rows of
+   the grid (title and subtitle, picture, status) so the pictures line up across the row. */
+.behind-head, .behind-foot { display: contents; }
+.behind-grid-covers .behind-card { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 18px; }
+.behind-grid-covers .behind-head, .behind-grid-covers .behind-foot { display: flex; flex-direction: column; gap: 10px; }
+.behind-grid-covers .behind-foot .behind-arrow { margin-top: 0; padding-top: 4px; }
+
+
+/* A know / learned / want chart under a project's hero. */
+.chart { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter) clamp(48px, 7vw, 88px); }
+.chart-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.chart-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.chart-column { padding: 26px 24px 22px; border: 1px solid var(--line); border-top: 2px solid var(--gold); border-radius: 14px; background: var(--card); }
+.chart-column h3 { margin: 0 0 14px; font-family: var(--serif); font-size: clamp(21px, 1.9vw, 25px); font-weight: 500; letter-spacing: -.01em; }
+.chart-column ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.chart-column li + li { margin-top: 8px; }
+@media (max-width: 860px) { .chart-grid, .chart-grid-2 { grid-template-columns: 1fr; } }
+
+/* Previous / Next, in three sizes for three sizes of jump (see Pager): a step inside the same part, a jump to another
+   final project (gold rule, bigger title), and a jump to another section (a full-width dark banner). */
+.pager-link { min-width: 0; }
+.pager-project { padding: 22px 22px 24px !important; border-top: 3px solid var(--gold) !important; }
+.pager-project .eyebrow { color: var(--gold); }
+.pager-project strong { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.15; }
+.pager-previous.pager-section .eyebrow { color: var(--gold); }
+.pager-next.pager-section { grid-column: 1 / -1; gap: 12px !important; padding: clamp(28px, 4vw, 44px) clamp(24px, 4vw, 48px) !important; border: 0 !important; border-radius: 14px !important; background: var(--ink) !important; color: var(--paper) !important; text-align: left; }
+.pager-next.pager-section .eyebrow { color: #d8b46a; }
+.pager-next.pager-section strong { font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; }
+.pager-next.pager-section .pager-summary { color: #c9cddb; font-size: 16px; }
+.pager-next.pager-section:hover { background: #22305a !important; color: var(--paper) !important; }
+.pager-next.pager-section strong::after { content: " →"; font-family: "Inter Variable", Inter, system-ui, sans-serif; font-weight: 300; }
+.project-pager { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter) clamp(48px, 7vw, 88px); }
+.project-pager .pager { margin-top: 0; }
+
+/* On a side trip (a page opened from a link inside another page), the only button: back to the spot you left. */
+.pager-detour { grid-template-columns: minmax(0, 1fr); }
+.pager-back { padding: 22px 24px !important; border: 1px solid var(--accent) !important; }
+.pager-back .eyebrow { color: var(--accent); }
+.pager-back strong { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.15; }
+
+/* ---- Reading aids ---------------------------------------------------------------------------------------------- */
+
+/* The short version: three lines and a picture before a long page. */
+.short-version { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; align-items: start; max-width: 740px; margin: 0 0 40px; padding: 22px; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px; background: var(--card); }
+.short-version-text { grid-template-columns: minmax(0, 1fr); }
+.short-version img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--wash); }
+.short-version .eyebrow { color: var(--gold); }
+.short-version ul { margin: 10px 0 0; padding-left: 1.1em; font-size: 16px; line-height: 1.55; }
+.short-version li + li { margin-top: 6px; }
+.short-credit { margin: 12px 0 0; color: var(--muted); font-size: 12px; }
+@media (max-width: 640px) { .short-version { grid-template-columns: minmax(0, 1fr); } }
+
+/* On this page: a list at the top of the page; on wide screens it moves into the right margin and stays in view. */
+.prose { position: relative; }
+.toc { margin: 0 0 36px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.toc ol { margin: 10px 0 0; padding-left: 1.3em; columns: 2; column-gap: 32px; font-size: 15px; line-height: 1.5; }
+.toc li { break-inside: avoid; margin-bottom: 6px; }
+.toc a { color: var(--ink); text-decoration: none; }
+.toc a:hover { color: var(--accent); }
+@media (max-width: 640px) { .toc ol { columns: 1; } }
+@media (min-width: 1380px) {
+  .toc { position: absolute; top: 0; bottom: 0; left: calc(100% + 48px); width: 230px; margin: 0; padding: 0; border: 0; background: none; }
+  .toc-inner { position: sticky; top: 72px; max-height: calc(100vh - 96px); overflow: auto; padding-left: 16px; border-left: 1px solid var(--line); }
+  .toc ol { columns: 1; padding-left: 1.2em; font-size: 14px; }
+}
+
+/* Folded sections: each closed under its heading, with a marker that turns when open. */
+details.fold { border-bottom: 1px solid var(--line); }
+details.fold > summary { display: flex; align-items: baseline; gap: 14px; cursor: pointer; list-style: none; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::after { content: "+"; margin-left: auto; color: var(--gold); font-size: 26px; line-height: 1; transition: transform .2s; }
+details.fold[open] > summary::after { transform: rotate(45deg); }
+details.fold > summary h2 { margin: 1.1em 0 .9em; }
+details.fold > summary:hover h2 { color: var(--accent); }
+.fold-body { padding-bottom: 12px; }
+.table-fold details.fold-rows { border: 0; }
+details.fold-rows > summary { margin: 8px 0 18px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 8px; color: var(--accent); font-size: 14px; font-weight: 600; }
+details.fold-rows > summary::after { font-size: 18px; }
+details.fold-rows table { margin-top: 0; }
+
+/* Pictures in page lists. */
+.document-list-thumbs .document-link { grid-template-columns: 112px minmax(0, 1fr) 24px; align-items: center; }
+.document-thumb { display: block; width: 112px; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--wash); }
+.document-thumb img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 640px) { .document-list-thumbs .document-link { grid-template-columns: 72px minmax(0, 1fr) 18px; gap: 14px; } .document-thumb { width: 72px; } }
+
+/* A project's map: each part with every page in it. */
+.project-map { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; align-items: start; }
+.map-part { border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
+.map-head { display: grid; gap: 0; }
+.map-head img, .map-thumb-empty { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; background: var(--wash); border-bottom: 1px solid var(--line); }
+.map-copy { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px 14px; }
+.map-copy strong { font-family: var(--serif); font-size: 26px; font-weight: 400; line-height: 1.1; }
+.map-head:hover strong { color: var(--accent); }
+.map-copy .behind-status { align-self: flex-start; }
+.map-pages { margin: 0; padding: 4px 20px 18px; list-style: none; font-size: 14.5px; line-height: 1.4; }
+.map-pages li { display: flex; gap: 10px; justify-content: space-between; padding: 7px 0; border-top: 1px solid var(--line); }
+.map-pages a { color: var(--ink); }
+.map-pages a:hover { color: var(--accent); }
+.map-nested { padding-left: 14px !important; }
+.map-folder a { font-weight: 600; }
+.map-minutes { flex: none; color: var(--muted); font-size: 12px; }
+
+/* You are here: inside a project, the project, its parts (yours marked), and your place in it. Stays at the top. */
+.project-bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 22px; padding: 10px var(--gutter); border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); font-size: 14px; }
+.project-bar-name { font-family: var(--serif); font-size: 17px; white-space: nowrap; }
+.project-bar-name::before { content: "← "; font-family: "Inter Variable", Inter, system-ui, sans-serif; color: var(--muted); }
+.project-bar-parts { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.project-bar-parts a { padding: 5px 12px; border: 1px solid transparent; border-radius: 999px; color: var(--muted); white-space: nowrap; }
+.project-bar-parts a:hover { color: var(--accent); }
+.project-bar-parts a[aria-current] { border-color: var(--gold); color: var(--ink); background: var(--card); }
+.project-bar-count { margin-left: auto; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 760px) { .project-bar { flex-wrap: wrap; gap: 6px 14px; } .project-bar-parts { order: 3; width: 100%; } }
+.project-map { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .project-map { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .project-map { grid-template-columns: minmax(0, 1fr); } }
+.toc .eyebrow { margin: 0; color: var(--gold); font-family: "Inter Variable", Inter, system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; line-height: 1.4; }

@@ -38,4 +38,4 @@ Coming soon.
 
 ## Next
 
-Recording: filming yourself (with a countdown) or uploading a video, with the notes on screen.
+Blocking: dancers on a stage, set in formations on the counts.

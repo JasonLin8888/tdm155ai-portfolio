@@ -7,3 +7,9 @@ Jason's portfolio site for TDM 155AI (Fall 2026). Next.js 16 app router at the r
 - New pages: one Markdown file with `title`, `description`, and `order`. Pictures in an `_images/` folder beside it.
 - Verify with `pnpm build`: every page should prerender (no `force-dynamic`).
 - This Next version may differ from your training data; check `node_modules/next/dist/docs/` before using unfamiliar APIs.
+
+## Branches
+
+- Each final project has its own branch and its own folder: `choreographer-progress` → `content/final/choreographer/`, `short-drama-brainstorming` → `content/final/short-drama/`, `social-assistant-brainstorming` → `content/final/social-assistant/`. On a project branch, **only change files inside that project's folder.**
+- Everything else (`app/`, `lib/`, `content/_reading.md`, other sections) is managed from `main` by the portfolio chat, which merges the project branches in and merges `main` back out to them. If a page needs a site change (a new kind of block, a style), describe it to Jason instead of editing shared code on a project branch.
+- `content/_reading.md` holds the "short version" summaries, folding and summary pictures for long pages, so project pages stay untouched. If you rewrite a long page, tell Jason its summary may need updating.
