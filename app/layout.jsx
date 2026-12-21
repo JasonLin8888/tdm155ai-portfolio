@@ -2,6 +2,7 @@ import "@fontsource-variable/inter";
 import "@fontsource/dm-serif-display/400.css";
 import "@fontsource/dm-serif-display/400-italic.css";
 import "./globals.css";
+import { DetourTracker } from "./components/Detour.jsx";
 
 export const metadata = {
   title: { default: "Jason Lin · TDM 155AI Portfolio", template: "%s · Jason Lin · TDM 155AI" },
@@ -19,6 +20,7 @@ export default function RootLayout({ children }) {
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
         {children}
+        <DetourTracker />
       </body>
     </html>
   );

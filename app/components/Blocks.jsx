@@ -31,17 +31,25 @@ export function VideoFrame({ src, title, vertical: forceVertical }) {
 // A folder's subfolders (and documents) as a grid of numbered cards. `numbering`: "roman" (I, II…), "week" (01, 02…).
 export function CardGrid({ items, numbering = "roman", label }) {
   if (!items.length) return <p className="empty-state">Nothing here yet.</p>;
+  const covers = items.some((item) => item.cover);
   return (
-    <nav className={`behind-grid behind-grid-${Math.min(items.length, 4)}`} aria-label={label}>
+    <nav className={`behind-grid behind-grid-${Math.min(items.length, 4)}${covers ? " behind-grid-covers" : ""}`} aria-label={label}>
       {items.map((item, index) => (
         <Link href={item.href} className={`behind-card${item.status ? " behind-card-pending" : ""}`} key={item.slug}>
-          <span className="behind-numeral" aria-hidden="true">
-            {numbering === "week" ? String(index + 1).padStart(2, "0") : numerals[index] || index + 1}
+          <span className="behind-head">
+            <span className="behind-numeral" aria-hidden="true">
+              {numbering === "week" ? String(index + 1).padStart(2, "0") : numerals[index] || index + 1}
+            </span>
+            <strong>{item.title}</strong>
+            {(item.subtitle || item.description) && <span className="behind-summary">{item.subtitle || item.description}</span>}
           </span>
-          <strong>{item.title}</strong>
-          {(item.subtitle || item.description) && <span className="behind-summary">{item.subtitle || item.description}</span>}
-          {item.status && <span className="behind-status">{item.status}</span>}
-          <span className="behind-arrow" aria-hidden="true">→</span>
+          {covers && (item.cover
+            ? <img className="behind-cover" src={item.cover} alt="" loading="lazy" />
+            : <span className="behind-cover behind-cover-empty">Preview coming soon</span>)}
+          <span className="behind-foot">
+            {item.status && <span className="behind-status">{item.status}</span>}
+            <span className="behind-arrow" aria-hidden="true">→</span>
+          </span>
         </Link>
       ))}
     </nav>

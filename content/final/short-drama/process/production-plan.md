@@ -33,7 +33,7 @@ People and places are extremely realistic, like real photography. The mascot and
 | Job | Tool | Why |
 | --- | --- | --- |
 | Script | Claude | It works from my saved story notes, but I write or heavily edit the dialogue so it sounds human |
-| Images and character sheets | Higgsfield (Nano Banana Pro) | Good at multi-view sheets from my Pinterest references |
+| Images and character sheets | Higgsfield (Nano Banana Pro, then Nano Banana 3) | Good at multi-view sheets from my Pinterest references. My first images were Nano Banana Pro; after I made a test video, I switched to Nano Banana 3, starting with the monsters |
 | Character consistency | Higgsfield Soul ID and Elements | Soul ID locks a face; Elements reuse places and props |
 | Video | Seedance on Higgsfield | What I used for the midterm |
 | Voices | Higgsfield | I already have credits; ElevenLabs is the backup |
@@ -61,6 +61,30 @@ Other creators use ChatGPT for the script, Nano Banana for casting, Seedance for
 
 The midterm's biggest problem. Each speaking character gets one voice brief, one test line, and one saved voice that never changes. Accents should sound natural and light, never a caricature. For the most authentic accents, friends with those backgrounds could record lines, with their permission.
 
+### Generating the voices (December 15)
+
+I didn't do this in the midterm, and the midterm had inconsistent voices, so now I'm generating each voice on purpose before making any video. In Higgsfield's Text to Speech with Seed Audio 1.0, I write one voice description per character and generate 4 takes of the same test line at a time to compare. Once I pick a take, I download it and upload it as the reference for every line that character says.
+
+My first try for Oliver had two problems. The test line was a shout, but the expression intensity was only at 5, so it didn't sound right. And his voice wasn't hot enough: it was giving more Harry Potter side character than BL protagonist with multiple love interests. So I switched to a calm test line and rewrote his voice description to be lower, smoother and more confident. That made him sound a bit too old and manly, so I made him younger.
+
+Here are Oliver's voices in the order I made them, from what I first thought sounded good to what I landed on:
+
+![1. My first pick: the short take I first thought sounded good](_images/oliver-voice-1-first-pick.mp3)
+
+![2. A longer, calm reference read made from the first pick](_images/oliver-voice-2-calm-reference.mp3)
+
+When I tried to make the longer reference more expressive, the voice drifted and got too husky, further from the romance drama voice I was looking for. Changing the description to "clear and bright" helped, but I thought it was only good enough for the narrator. So I landed on two voices for Oliver: the narrator, and a more drama-y voice for him in the story.
+
+![3. Final: Oliver as the narrator](_images/oliver-voice-3-narrator-final.mp3)
+
+![4. Final: Oliver in the story](_images/oliver-voice-4-in-scene-final.mp3)
+
+Rhyder's final voice. His voice details: "cocky young man aged 18, youthful voice in a low-mid register, American accent, lazy careless drawl, a short laugh under his breath, arrogant and teasing, dangerous charm, casual and a little reckless, slight rough edge, bad-boy romance drama lead."
+
+![Rhyder's final voice](_images/rhyder-voice-final.mp3)
+
+![Generating Oliver's voice: 4 takes of the shouted line at the bottom, then 4 takes of the calm line with the new voice description](_images/voice-generation.jpg)
+
 ## Background crowds
 
 About 70 unnamed extras, made as six crowd sheets of 10 to 12 people, grouped by where they appear, so each sheet doubles as a ready-made crowd: campus students, staff and instructors, city streets, cafés and restaurants, shops and markets, and the magic world. Each sheet names specific people by background, class and accent, and includes same-sex couples and mixed groups, so the accepting world shows quietly in every scene.
@@ -70,3 +94,7 @@ Hyper-realistic full-body lineup of 12 ordinary people, standing in two rows of 
 Mixed ages, ethnicities, body types and heights. Each person has a distinct face, hairstyle and outfit. Realistic everyday clothing, not runway fashion. Subtle magical details only: a faint glowing wrist mark on some people.
 Setting group: [GROUP]. People include: [LIST]
 ```
+
+## Things I want to test
+
+- **Video Elements** (December 16). In Higgsfield I can turn my Elements into Video Elements for 160 credits each, and add a voice reference to them. That's about the cost of all of Episode 1, so I'm not doing it for now. If I have time at the end, I'll go back and test it, most likely on Oliver since he's in almost every clip.
