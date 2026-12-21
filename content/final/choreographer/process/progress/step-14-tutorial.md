@@ -34,7 +34,7 @@ The buttons follow the examples:
 
 ![Blocking: "Drag dancers on stage", pointing at the stage](_images/step-14-blocking-tour.jpg)
 
-**ⓘ icons.** About 60 small ⓘ icons sit next to controls whose purpose isn't obvious, like snapping, fade shapes, transition counts, planned paths, Time the words, and export size. Hovering or tapping one shows what the control does.
+**ⓘ icons.** About 50 small ⓘ icons sit next to controls whose purpose isn't obvious, like snapping, fade shapes, transition counts, planned paths, Time the words, and export size. Hovering or tapping one shows what the control does.
 
 **Tips any time.** The ? at the top right has "Show this page's tips" and "Restart the tutorial".
 
