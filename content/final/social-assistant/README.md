@@ -7,6 +7,11 @@ description: "An AI assistant that helps me make Instagram content: reels, and m
 layout: project
 order: 3
 status: In progress
+cover: _images/card.jpg
 # The finished piece: a YouTube, Vimeo, or Google Drive link. Empty shows a placeholder.
 video: ""
+# Two things Clipper made, side by side: a clip from my talking video, and an AI story.
+videos:
+  - https://youtube.com/shorts/WvwiUG5gl5M
+  - https://youtube.com/shorts/-z4M9E7XQCw
 ---

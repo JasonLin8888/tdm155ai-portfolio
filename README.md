@@ -42,6 +42,8 @@ order: 3                # position among its siblings
 status: Coming soon     # small label on its card; remove when done
 layout: project         # a hero with the video, then its parts as cards (or "cards", or nothing)
 video: https://…        # YouTube, Vimeo, or Google Drive link
+videos: [https://…, https://…]  # project page: several videos side by side instead
+picture: _images/x.jpg  # project page: a picture under the videos (picture_caption: its caption)
 doc: https://…          # Google Doc (share "anyone with the link" so it previews on the page)
 repo: https://…         # or repos: [{ title, href }]
 links: [{ title, href }]

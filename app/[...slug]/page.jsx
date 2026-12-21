@@ -201,11 +201,12 @@ async function Pager({ slug }) {
 
 // layout: project: the finished piece and its description, then its parts (brainstorming, inspiration, …) as cards.
 function ProjectPage({ entry, trail }) {
-  const vertical = entry.vertical || !entry.video || Boolean(entry.video.match(/youtube\.com\/shorts\//));
+  const videos = entry.videos.length ? entry.videos : [entry.video];
+  const vertical = entry.vertical || videos.some((video) => !video || /youtube\.com\/shorts\//.test(video));
   return (
     <main id="main" className="home project">
       <div className="project-crumbs"><Breadcrumbs trail={trail} title={entry.title} /></div>
-      <section className={`film${vertical ? " film-vertical" : ""}`} aria-labelledby="project-title">
+      <section className={`film${vertical ? " film-vertical" : ""}${videos.length > 1 ? " film-two" : ""}`} aria-labelledby="project-title">
         <div className="film-copy">
           {entry.kicker && <p className="kicker">{entry.kicker}</p>}
           <h1 id="project-title">{entry.title}</h1>
@@ -224,7 +225,11 @@ function ProjectPage({ entry, trail }) {
             </div>
           )}
         </div>
-        <VideoFrame src={entry.video} title={entry.title} vertical={vertical} />
+        {videos.length > 1 ? (
+          <div className="film-pair">
+            {videos.map((video, index) => <VideoFrame key={video} src={video} title={`${entry.title}: video ${index + 1}`} vertical={vertical} />)}
+          </div>
+        ) : <VideoFrame src={videos[0]} title={entry.title} vertical={vertical} />}
       </section>
       {entry.chart && (
         <section className="chart" aria-labelledby="chart-title">
@@ -241,6 +246,12 @@ function ProjectPage({ entry, trail }) {
             ))}
           </div>
         </section>
+      )}
+      {entry.picture && (
+        <figure className="project-picture">
+          <img src={entry.picture} alt={entry.pictureCaption} />
+          {entry.pictureCaption && <figcaption>{entry.pictureCaption}</figcaption>}
+        </figure>
       )}
       <section className="behind" aria-labelledby="parts-title">
         <header className="behind-heading">
