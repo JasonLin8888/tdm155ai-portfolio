@@ -35,7 +35,7 @@ Each entry has where it comes from, who created it where that's known, its cultu
 - **What it knows:** that part's music, lyrics, notes, parts and formation. On Record it also gets a few still frames and body-tracking measures, like how high or low you are and how big your movement is.
 - **Credit:** ideas from the library are cited with their history. Anything else is marked as Groovy's own idea.
 - **Comments:** it replies to every new note and comment, labeled as AI, with a switch to turn that off.
-- **The model:** Claude, through the class's Harvard HUIT key, on Groovy's server.
+- **The model:** first built on Claude through the class's Harvard HUIT key, then switched to **Claude Opus 5.5 through the Claude API** (Anthropic's SDK) on Groovy's server ([commit](https://github.com/JasonLin8888/choreographer/commit/dbbc188)). Answers come back as structured output in a fixed JSON shape, and a declined harmless question is retried on Anthropic's fallback model.
 
 ![Ask Groovy on Notes, with quick prompts for the 8-count at the playhead](_images/step-15-ask-groovy.jpg)
 
