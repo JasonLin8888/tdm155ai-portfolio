@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getEntries, getEntry, getWalk } from "../../lib/content.mjs";
 import { CardGrid, Reflection, Resources, VideoFrame } from "../components/Blocks.jsx";
+import { DetourPager } from "../components/Detour.jsx";
 import { SiteFooter, SiteHeader } from "../components/Chrome.jsx";
 import Markdown from "../components/Markdown.jsx";
 
@@ -155,7 +156,7 @@ function ProjectPage({ entry, trail }) {
         <CardGrid items={entry.folders} label="Parts" />
         {entry.docs.length > 0 && <div className="project-docs"><FolderList folder={entry} items={entry.docs} /></div>}
       </section>
-      <div className="project-pager"><Pager slug={entry.slug} /></div>
+      <div className="project-pager"><DetourPager><Pager slug={entry.slug} /></DetourPager></div>
     </main>
   );
 }
@@ -196,7 +197,7 @@ export default async function EntryPage({ params }) {
         ) : (
           <FolderList folder={entry} items={[...entry.folders, ...entry.docs]} />
         ))}
-        <Pager slug={entry.slug} />
+        <DetourPager><Pager slug={entry.slug} /></DetourPager>
       </main>
       <SiteFooter />
     </>
