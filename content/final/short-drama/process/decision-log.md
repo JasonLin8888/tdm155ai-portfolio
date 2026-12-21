@@ -9,14 +9,47 @@ Every decision about the series, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 19 | Shot 12 sets up a good ending, so Episode 1 ends there, without the ending transition effect for now. Shots 13 (moving in with Adrian) and 14 (Des) move to the start of Episode 2 |
+| Dec 19 | Claude edited Episode 1 together (1:48): clips in script order, the "Back to the present" card with the narration starting under it, captions burned in, one colour grade, matched loudness and a short fade out |
+| Dec 19 | Shot 13 shows Oliver walking through his dorm to his room. Adrian is already there, moving in; he goes "hmph" and goes back to what he's doing. As Oliver starts to move in, Adrian says, "Stay on your side and we won't have any problems" |
+| Dec 19 | Shot 11 is split into three clips I make as I go. 11a, Des: "Ahhh, finally, I get to stretch my limbs!" 11b, Oliver: "What in the world!? What are you..." then, looking back at the fire hound, "Watch out, there's a monster!" 11c, Des: "Huh, oh yeah, there is. What's there to worry about? It's just a lil pup," then, looking at himself in shock, "Oh my gosh, what happened to me!?" |
+| Dec 19 | The newsreader in shot 8 says "Wales" instead of "Wolds." I kept it, and changed the script and captions to match the output |
+| Dec 19 | Instead of the cliché AI-drama opening that explains how this world is different from ours, Oliver normalizes it: "Three months ago, I was spending the summer at my grandad's. Dungeons were just something on the news." Then it switches to the TV, where the newsreader reports a dungeon break in the area. In the attic he says, "Only a handful of people ever awaken as hunters. I never thought I'd be one" |
+| Dec 19 | Clip 1C includes Oliver's narration, timed by saying the lines myself: "What they didn't know was that three months ago, I signed a contract. Now whatever I draw..." over the first 6 seconds, then the dragon materializes and he says "...comes to life" in the last 2 seconds. It moves from Kling to Seedance so the narration is in Oliver's voice |
+| Dec 19 | Shot 3 is no longer a Harvey still: it's an overhead shot of Harvey with some movement, not a push-in or a pan-over but a bit of both, like a C-arc in the air, that transitions to Oliver walking in Harvey's hallways around "somehow, it took me." Made in Seedance so the video model does the narration |
+| Dec 19 | A lot of the scenes were too quiet: every clip now has audio, either Oliver narrating or characters talking. Episode 1 is rearranged to fit in what we originally wanted for it: after the crystal cracks, it flashes back to Oliver saving his grandad, which explains how he could crack it. Back in the present, Oliver says "So that's how I ended up at Harvey. Now I'm moving in" as he walks the hallways with his luggage, then the dorm scenes end the episode. Episode 1 is now about 2 minutes |
+| Dec 19 | Oliver keeps narrating in Clip 1B to set up the underdog scene, so Marsh doesn't need to say anything: the audio is just Oliver speaking over a clip of him scoring low. Made with Seedance so it handles the audio too |
+| Dec 18 | The episode ending: the last frame freezes and pushes in, then on the whoosh the screen flashes white, the subjects are masked and zoomed in, the screen shakes, and it settles into an opaque white-out. The sound is the riser and whoosh from Pixabay, shortened to about 1.4 seconds. Only at the end of episodes |
+| Dec 18 | As a hook, the cold open needs dialogue, so Oliver narrates over it: "Twelve years ago, the sky started opening. Now they train us to fight what comes out." / "Some of us... aren't very good at it." / "Yet." |
+| Dec 18 | The cold open shows the construct actually hurting Oliver: it punches him across the room, then he fights back. Clip 1A now has an end frame and runs 8 seconds, quicker so the hit lands right away |
+| Dec 18 | The series is called **Inkbound**, with the subtitle *I Signed a Contract in Blood, and Now My Drawings Bite*. A short title works as a logo and on merch, and the sentence underneath does the hooking, the way webtoons do |
+| Dec 17 | Des floats in midair in the dorm scene instead of sitting on Oliver's shoulder, since he wouldn't fit there |
+| Dec 17 | No start frame for Clip 1D (the crystal cracking) for now: referencing the generated image would make it so obviously AI. If the video is bad, I'll come back and make one |
+| Dec 17 | Rooms get a diagonal view, a tip from Higgsfield, so the video model can better predict the space |
+| Dec 17 | Skip Video Elements (160 credits each) for now; test them at the end if there's time |
+| Dec 16 | The students wear a Harvey training kit for assessments and combat classes only; Oliver is the only one in his own clothes |
+| Dec 16 | The training construct is a real stone and brass prop, with amber-white glowing lines instead of blue, so it doesn't blur into Oliver's dragon |
+| Dec 16 | The story opens in the middle of the assessment fight instead of in Grandad's kitchen, which wasn't a good hook. The summer at Grandad's becomes a flashback in Ep 2, triggered when the alley monster turns out to be the same kind of fire hound |
+| Dec 16 | Oliver's power is ink and watercolor. His signature creation is a dragon. Its main color is a bright, magical blue that reads as ink and watercolor, with other colors (red, gold, orange) mixed through the wash; violet and black are secondary colors, on the underside of the dragon. At the assessment it destroys the construct and the ranking crystal cracks |
+| Dec 16 | The big reveal that Adrian is the childhood best friend comes later: his hidden magic sigil is the hero emblem Oliver drew for him as a kid. The tea and a childhood nickname are smaller hints before it |
+| Dec 16 | Cut Adrian's line "You still draw when you're sad." It doesn't suit Oliver |
+| Dec 16 | Des's full name is Daedric Orrin Ardesmonde. Pygmalion made me think of pig, and Momus sounded stupid |
+| Dec 15 | Custom reference voices only for Des and the main romantic leads, not the side characters. I don't have the credits, and refining each voice takes too much time |
+| Dec 15 | Extra angles of each location only for Episode 1. It's too much work, so for later episodes I'd rather test my luck with some inconsistencies and use one image per location |
+| Dec 15 | Grandad's cottage becomes a Cotswold manor house. The cottage felt too quaint, and in a lot of dramas the characters tend to be rich |
+| Dec 15 | Des should look like a magical creature if it existed in real life, instead of painted-3D like *Arcane* |
 | Dec 15 | Monsters come from different dungeons with their own themes (fire, ice, moss and stone, lightning, shadow) instead of one shared look, which made them too plain |
 | Dec 15 | Cut what gets made to 5 episodes, about 7 minutes, because my credits cover only about 8 minutes of 480p video. The 16-episode season stays as the long-term plan |
-| Dec 15 | Ryder: a bit of a bad boy with a deep voice; an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit |
+| Dec 15 | Rhyder: a bit of a bad boy with a deep voice; an overpowered lightning user who moves by shadow-walking, with chains as one move in his kit |
 | Dec 15 | The first female love interest is decisive, not bossy: she knows what she wants and isn't afraid to say it. She's a new character, not Vanessa |
 | Dec 15 | The narrator returns as Oliver telling the story from a little later; every episode now opens on its most intense 10 seconds. From [Six elements of a viral drama](/final/short-drama/inspiration/six-elements-of-a-viral-drama) |
 | Dec 15 | Episode 1 opens on the monster crashing through the kitchen window, then jumps back to "3 hours earlier" |
 | Dec 15 | Realism look changed to a bright, clean, high-budget vertical-drama style (deep focus, no film grain) instead of the film-photo look; all prompts now live in one prompt library |
 | Dec 14 | Two female love interests added: a bossy, dominant extrovert and an introverted, nerdy, conservative bookworm |
+| Dec 16 | No location image for the playground: it isn't important enough to keep consistent. I'll consider the 3D scene feature for the party house, since it may need multiple angles |
+| Dec 16 | The party in Ep 4 is at a rich student's mansion: a loud American college party |
+| Dec 15 | Ryder is renamed Rhyder |
+| Dec 15 | Adrian can look and sound older and more macho. It's a fictional story, so he's not the usual college guy: audience members want to see a man of their dreams and fantasies. Keeping the midterm look, but making him look more real |
 | Dec 14 | The endgame love interest is named Ryder |
 | Dec 14 | The fake-dating friend is Dani, reusing her existing Higgsfield sheet |
 | Dec 14 | Vanessa is no longer a love interest, so she keeps her name |

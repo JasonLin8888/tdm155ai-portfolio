@@ -9,4 +9,8 @@ order: 1
 status: In progress
 # The finished piece: a YouTube, Vimeo, or Google Drive link. Empty shows a placeholder.
 video: ""
+# The picture on its card on the Final Projects page, under the title and subtitle.
+cover: process/progress/_images/step-03-blocking.jpg
+# The code on GitHub, shown as a "GitHub repo" button under the description.
+repo: https://github.com/JasonLin8888/choreographer
 ---
