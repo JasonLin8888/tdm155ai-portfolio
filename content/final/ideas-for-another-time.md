@@ -28,3 +28,22 @@ Military virtual reality training: living in peaceful times leads to soldiers ge
 ## Arranging my friends
 
 A software for me to arrange my friends. I want to be able to add ppl and include a photo of them, and facts like name mutual friends, hometown, how we met, bday, favorites, hobbies, etc. then I have a gui where I can drag them between bff to best friend to friend to acquaintance. It can also plot the network. I also want to change views. For example, concentric circles, then tier list from A-tier to f tier like in video games, then plot on maps for hometown or on a big canvas and grouped by hobbies or how we met.
+
+## Making saved reels actionable
+
+I save a lot of reels and tell myself I'll go back to them. They're cool singing videos I want to sing, or cool dance videos I want to replicate. Or they're videos on recruiting, interview tips, LeetCode tips, projects to do and repos to look at. For other people this might include cooking recipes. But for me, and I'm sure a lot of people, we save these reels and then never look at them again.
+
+So I think it'd be really nice if there was an app where you could share a reel to it, and it takes the link, watches the video and understands what's in it. Then it either categorizes it automatically, lets us categorize it, or links up to my Instagram saved reels, because I have so many saved reels and they're already sorted into categories. Then it plans out how long it would actually take to watch and learn from them, and books a slot in my calendar for going through my reels. I think the biggest issue is that I don't set aside time to look at these reels again, so I look at them once, never again, and never act on them.
+
+Some of these reels give advice that you need to follow constantly, once a day or once a week, or consistently over a longer period of time, not just look at once. For example, morning stretches or workout videos.
+
+Another big one is recruiting and job advice. I'm a college student who's graduating, I study computer science and I'm trying to get tech roles, so I get a lot of videos with advice on this. I want an app where I can just send all these reels, and it processes them and stores all the interview tips, the GitHub repos that can help me, and the project ideas, or even walks me through a project, all organized for me. If I want to look at interview tips, boom, all my interview tips are there. If I want to look at technical skills I should develop, boom, all of them are listed. And if I tap on a technical skill, all the Git repos and advice for it are right there. It's about organizing all the helpful advice I see through my algorithm and actually making it actionable.
+
+Some extended features that aren't for me, but that I can predict a user wanting, are for cooking recipes:
+
+- Break down the recipe, maybe by copying it from the caption.
+- Sort recipes: breakfast, lunch, dinner, dessert or drink; whether it's seasonal; what cuisine it is. Then you can sort through all your recipes and find one again.
+- Create a grocery list, and list the steps.
+- Keep the link to the original video, or even better, download the original video, so you still have it if the link gets lost or changed or the creator deletes it.
+
+There's so much knowledge on social media, and it's really easy to see it once and then forget about it. I want to make it easier to actually make use of all the information you get from social media.
