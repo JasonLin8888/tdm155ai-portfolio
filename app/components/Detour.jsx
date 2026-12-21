@@ -107,8 +107,9 @@ export function DetourTracker() {
   return null;
 }
 
-// Wraps the page's Previous / Next. On a side trip it shows only the way back.
-export function DetourPager({ children }) {
+// Wraps the page's buttons. Pages on the walk always keep Previous / Next, however you got there. A page off the walk
+// shows one Back button: to the exact spot you came from, if you came by a link, else (the server's) to its parent.
+export function DetourPager({ offWalk = false, children }) {
   const pathname = usePathname();
   const [trip, setTrip] = useState(null);
 
@@ -117,7 +118,7 @@ export function DetourPager({ children }) {
     setTrip(trips[trips.length - 1] || null);
   }, [pathname]);
 
-  if (!trip) return children;
+  if (!offWalk || !trip) return children;
   return (
     <nav className="pager pager-detour" aria-label="Back to where you were">
       <a
