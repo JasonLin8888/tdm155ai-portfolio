@@ -57,6 +57,8 @@ export function DetourTracker() {
     const restore = read(RESTORE, null);
     if (restore && restore.path === here) {
       write(RESTORE, null);
+      // Reopen the folded sections that were open, so the spot is where it was.
+      for (const id of restore.open || []) document.getElementById(id)?.setAttribute("open", "");
       // Pictures above the spot can still be loading and push it down, so settle the scroll a few times, and stop if
       // you start scrolling yourself.
       let moved = false;
@@ -66,6 +68,22 @@ export function DetourTracker() {
       const timers = [0, 80, 250, 600, 1200].map((delay) => setTimeout(() => { if (!moved) window.scrollTo(0, restore.y); }, delay));
       return () => { timers.forEach(clearTimeout); window.removeEventListener("wheel", stop); window.removeEventListener("touchmove", stop); };
     }
+  }, [pathname]);
+
+  // A link to a section folded away (from "On this page", or an address with #section) opens it first.
+  useEffect(() => {
+    const reveal = () => {
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      const target = id ? document.getElementById(id) : null;
+      const fold = target?.closest("details");
+      if (fold && !fold.open) {
+        fold.open = true;
+        target.scrollIntoView();
+      }
+    };
+    reveal();
+    window.addEventListener("hashchange", reveal);
+    return () => window.removeEventListener("hashchange", reveal);
   }, [pathname]);
 
   useEffect(() => {
@@ -79,7 +97,8 @@ export function DetourTracker() {
       const to = clean(url.pathname);
       if (to === from) return;
       const title = document.querySelector("main h1")?.textContent?.trim() || "the last page";
-      write(TRIPS, [...tripsFor(from), { from, to, y: window.scrollY, title }]);
+      const open = [...document.querySelectorAll("details[open][id]")].map((item) => item.id);
+      write(TRIPS, [...tripsFor(from), { from, to, y: window.scrollY, title, open }]);
     };
     document.addEventListener("click", onClick, true);
     return () => document.removeEventListener("click", onClick, true);
@@ -104,7 +123,7 @@ export function DetourPager({ children }) {
       <a
         className="pager-link pager-back"
         href={trip.from}
-        onClick={() => write(RESTORE, { path: trip.from, y: trip.y })}
+        onClick={() => write(RESTORE, { path: trip.from, y: trip.y, open: trip.open })}
       >
         <span className="eyebrow">← Back to where you were</span>
         <strong>{trip.title}</strong>

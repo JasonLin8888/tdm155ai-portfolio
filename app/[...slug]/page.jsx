@@ -19,6 +19,8 @@ export async function generateMetadata({ params }) {
   return found ? { title: found.entry.title, description: found.entry.description } : {};
 }
 
+const roman = (n) => ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][n - 1] || String(n);
+
 function Breadcrumbs({ trail, title }) {
   return (
     <nav className="breadcrumbs" aria-label="Breadcrumb">
@@ -31,13 +33,21 @@ function Breadcrumbs({ trail, title }) {
 
 function FolderList({ folder, items, plain = false }) {
   if (!items.length) return null;
+  const thumbs = items.some((item) => item.thumb);
   return (
-    <nav className={`document-list${plain ? " document-list-plain" : ""}`} aria-label={`In ${folder.title}`}>
+    <nav className={`document-list${plain ? " document-list-plain" : ""}${thumbs ? " document-list-thumbs" : ""}`} aria-label={`In ${folder.title}`}>
       {items.map((item, index) => (
         <Link className="document-link" href={item.href} key={item.slug}>
-          {!plain && <span className="document-number">{item.kind === "folder" ? "▸" : String(index + 1).padStart(2, "0")}</span>}
+          {thumbs
+            ? <span className="document-thumb">{item.thumb && <img src={item.thumb} alt="" loading="lazy" />}</span>
+            : !plain && <span className="document-number">{item.kind === "folder" ? "▸" : String(index + 1).padStart(2, "0")}</span>}
           <span className="document-copy">
-            {!plain && <span className="eyebrow">{item.kind === "folder" ? `Folder · ${item.count} page${item.count === 1 ? "" : "s"}` : item.eyebrow}</span>}
+            {!plain && (
+              <span className="eyebrow">
+                {item.kind === "folder" ? `Folder · ${item.count} page${item.count === 1 ? "" : "s"}` : item.eyebrow}
+                {item.kind === "doc" && item.minutes >= 3 && ` · ${item.minutes} min read`}
+              </span>
+            )}
             <strong>{item.title}</strong>
             {item.description && <span>{item.description}</span>}
           </span>
@@ -48,13 +58,84 @@ function FolderList({ folder, items, plain = false }) {
   );
 }
 
+// "The short version" (content/_reading.md): three lines and a picture before a long page, so you can stop there.
+function ShortVersion({ entry }) {
+  if (!entry.summary.length) return null;
+  return (
+    <aside className={`short-version${entry.picture ? "" : " short-version-text"}`} aria-label="The short version">
+      {entry.picture && <img src={entry.picture} alt="" />}
+      <div>
+        <p className="eyebrow">The short version · the full page is a {entry.minutes} min read</p>
+        <ul>{entry.summary.map((line, index) => <li key={index}>{line}</li>)}</ul>
+        <p className="short-credit">Summary written with Claude</p>
+      </div>
+    </aside>
+  );
+}
+
+// Everything in a project, one click from its page: each part with all of its pages (and its folders' pages).
+function ProjectMap({ entry }) {
+  const pages = (folder, depth = 0) => [
+    ...folder.folders.flatMap((child) => [{ item: child, depth }, ...pages(child, depth + 1)]),
+    ...folder.docs.map((doc) => ({ item: doc, depth })),
+  ];
+  return (
+    <div className="project-map">
+      {entry.folders.map((part, index) => (
+        <section className="map-part" key={part.slug}>
+          <Link className="map-head" href={part.href}>
+            {part.thumb && <img src={part.thumb} alt="" loading="lazy" />}
+            <span className="map-copy">
+              <span className="behind-numeral" aria-hidden="true">{roman(index + 1)}</span>
+              <strong>{part.title}</strong>
+              {(part.subtitle || part.description) && <span className="behind-summary">{part.subtitle || part.description}</span>}
+              {part.status && <span className="behind-status">{part.status}</span>}
+            </span>
+          </Link>
+          {part.count > 0 && (
+            <ol className="map-pages">
+              {pages(part).map(({ item, depth }) => (
+                <li key={item.slug} className={`${depth ? "map-nested" : ""}${item.kind === "folder" ? " map-folder" : ""}`}>
+                  <Link href={item.href}>{item.title}</Link>
+                  {item.kind === "doc" && item.minutes >= 3 && <span className="map-minutes">{item.minutes} min</span>}
+                </li>
+              ))}
+            </ol>
+          )}
+        </section>
+      ))}
+    </div>
+  );
+}
+
+// Inside a project: where you are. The project, its parts (yours marked), and your place in it.
+async function ProjectBar({ slug }) {
+  const walk = await getWalk();
+  const stop = walk.find((item) => item.entry.slug === slug);
+  if (!stop?.project || stop.project.slug === slug) return null;
+  const project = walk.find((item) => item.entry.slug === stop.project.slug).entry;
+  const inside = walk.filter((item) => item.project?.slug === stop.project.slug);
+  const position = inside.findIndex((item) => item.entry.slug === slug);
+  const part = project.folders.find((folder) => slug === folder.slug || slug.startsWith(`${folder.slug}/`));
+  return (
+    <nav className="project-bar" aria-label={`In ${project.title}`}>
+      <Link className="project-bar-name" href={project.href}>{project.title}</Link>
+      <span className="project-bar-parts">
+        {project.folders.map((folder) => (
+          <Link key={folder.slug} href={folder.href} aria-current={folder === part ? "true" : undefined}>{folder.title}</Link>
+        ))}
+      </span>
+      <span className="project-bar-count">{position} of {inside.length - 1}</span>
+    </nav>
+  );
+}
+
 function AiBadge({ entry }) {
   const author = entry.author.toLowerCase();
   if (!author || author === "me" || author === "jason") return null;
   return <p className="ai-badge">Written with {entry.author}</p>;
 }
 
-const roman = (n) => ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][n - 1] || String(n);
 const home = { entry: { href: "/", title: "Home", description: "" }, section: { slug: "", title: "Home" }, project: null };
 
 // How big a jump the button makes, which sets its look: a step inside the same part (Week 3 → Week 4, Brainstorming →
@@ -151,9 +232,9 @@ function ProjectPage({ entry, trail }) {
       <section className="behind" aria-labelledby="parts-title">
         <header className="behind-heading">
           <h2 id="parts-title">Behind the work</h2>
-          <p>How it was made, in {entry.folders.length} parts</p>
+          <p>How it was made, in {entry.folders.length} parts. Every page is one click away</p>
         </header>
-        <CardGrid items={entry.folders} label="Parts" />
+        <ProjectMap entry={entry} />
         {entry.docs.length > 0 && <div className="project-docs"><FolderList folder={entry} items={entry.docs} /></div>}
       </section>
       <div className="project-pager"><DetourPager><Pager slug={entry.slug} /></DetourPager></div>
@@ -177,6 +258,7 @@ export default async function EntryPage({ params }) {
   return (
     <>
       <SiteHeader current={section} />
+      <ProjectBar slug={entry.slug} />
       <main id="main" className={`article-shell${cards ? " article-shell-wide" : ""}`}>
         <Breadcrumbs trail={trail} title={entry.title} />
         <header className="article-heading">
@@ -186,6 +268,7 @@ export default async function EntryPage({ params }) {
           {entry.description && <p className="lede">{entry.description}</p>}
           {entry.updated && <p className="updated">Updated {entry.updated}</p>}
         </header>
+        <ShortVersion entry={entry} />
         <Resources entry={entry} />
         {entry.content.trim() && <article className={`prose colors-${entry.colors}`}><Markdown doc={entry} /></article>}
         <Reflection entry={entry} />
