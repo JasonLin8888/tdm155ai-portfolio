@@ -67,6 +67,12 @@ Each stage is saved as it finishes, so a stopped job picks up where it left off.
 
 ![The second three sisters video: one seed, the mounds, the squash between them, and the deer](_images/m9-drawings-v2.jpg)
 
+**Real pictures from the sources.** The videos now use real pictures, all from licence-checked sources and credited. A Hidden landmark ends on a real photo of the landmark, with the name over it and the photographer's credit on screen for as long as the photo is up. During the rounds, short "source" cards slide in for about two seconds: an old print of a Roman surveying tool, or a photo of the Pont du Gard. A card is only used if it shows the actual thing the video talks about, never something that only shares a word with it. The caption lists the pictures under the sources. Finding pictures is slow, from 6 to 11 minutes, because Wikimedia limits apps that don't sign in.
+
+**A third format: How it works.** "Your touchscreen is a sandwich of layers": each round lifts one layer out of the stack, from the outside in, says what goes wrong without it, and names the real part. The stack closes again at the end.
+
+![Source cards in a Roman aqueducts video, the Opera House reveal photo, and a touchscreen taken apart layer by layer](_images/m9-pictures.jpg)
+
 **Also new.**
 - A narrator voice tuned to sound like the explainer voice I liked. It lands within a few hertz of it in pitch and pace, using one of the built-in voices with delivery instructions.
 - Sound cues: music that stays muffled until the reveal, a ding on each named term, and a riser and impact for the reveal.
