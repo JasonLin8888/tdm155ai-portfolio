@@ -18,7 +18,7 @@ function caption(alt = "") {
   return alt.replace(/^(?:video|audio|youtube)\s*:\s*/i, "").trim();
 }
 
-// ![caption](link): a picture, or a player when the link is a YouTube/Vimeo/Drive video, a video file, or audio.
+// ![caption](link): a picture, or a player when the link is a YouTube/Vimeo/Drive video, a video file, audio, or a PDF.
 function Media({ src, alt = "" }) {
   if (typeof src !== "string") return null;
   const label = caption(alt);
@@ -26,6 +26,14 @@ function Media({ src, alt = "" }) {
   const video = /^video\s*:/i.test(alt) || isVideoFile(src);
   const audio = /^audio\s*:/i.test(alt) || /\.(?:mp3|m4a|wav|ogg)(?:[?#]|$)/i.test(src);
 
+  if (/\.pdf(?:[?#]|$)/i.test(src)) {
+    return (
+      <span className="media-embed pdf-embed">
+        <iframe src={`${src}#view=FitH`} title={label || "PDF"} loading="lazy" />
+        <a className="media-caption" href={src} target="_blank" rel="noreferrer">{label ? `${label} · ` : ""}Open the PDF ↗</a>
+      </span>
+    );
+  }
   if (embed) {
     return (
       <span className="media-embed video-embed">
@@ -58,21 +66,63 @@ function Media({ src, alt = "" }) {
   );
 }
 
+const text = (node) => node.type === "text" ? node.value : (node.children || []).map(text).join("");
+const el = (tagName, properties, children) => ({ type: "element", tagName, properties, children });
+
 // Each ## heading and what follows it, up to the next ##, becomes a <section class="note-section">: one topic, so the
 // "sections" color mode can alternate colors between them. Anything before the first ## stays as it is.
-function rehypeSections() {
+//   toc: an "On this page" menu goes first, linking to each section.
+//   fold: each section closes under its heading (a <details>), and a long table shows its first rows, the rest behind
+//   "Show all". Opening a link to a folded section opens it (see Detour.jsx).
+function rehypeSections({ toc = false, fold = false } = {}) {
   return (tree) => {
     const children = [];
+    const sections = [];
     let section = null;
     for (const node of tree.children) {
       if (node.type === "element" && node.tagName === "h2") {
-        section = { type: "element", tagName: "section", properties: { className: ["note-section"] }, children: [] };
+        section = { heading: node, body: [] };
+        sections.push(section);
         children.push(section);
+        continue;
       }
-      (section ? section.children : children).push(node);
+      (section ? section.body : children).push(node);
     }
-    tree.children = children;
+    let tables = 0;
+    const foldTable = (node) => foldTables(node, fold, () => `table-fold-${++tables}`);
+    tree.children = children.map((item) => {
+      if (!item.heading) return foldTable(item);
+      const body = item.body.map(foldTable);
+      if (!fold) return el("section", { className: ["note-section"] }, [item.heading, ...body]);
+      return el("details", { className: ["note-section", "fold"], id: `${item.heading.properties.id}-fold` }, [
+        el("summary", {}, [item.heading]),
+        el("div", { className: ["fold-body"] }, body),
+      ]);
+    });
+    if (toc && sections.length) {
+      const links = sections.map(({ heading }) => el("li", {}, [el("a", { href: `#${heading.properties.id}` }, [{ type: "text", value: text(heading) }])]));
+      tree.children.unshift(el("nav", { className: ["toc"], ariaLabel: "On this page" }, [
+        el("div", { className: ["toc-inner"] }, [el("p", { className: ["eyebrow"] }, [{ type: "text", value: "On this page" }]), el("ol", {}, links)]),
+      ]));
+    }
   };
+}
+
+// A table with more than 10 rows, on a folded page: the first 8 rows, then the rest behind "Show all".
+function foldTables(node, fold, nextId) {
+  if (!fold || node.type !== "element" || node.tagName !== "table") return node;
+  const head = node.children.find((child) => child.tagName === "thead");
+  const bodyEl = node.children.find((child) => child.tagName === "tbody");
+  const rows = (bodyEl?.children || []).filter((child) => child.tagName === "tr");
+  if (rows.length <= 10) return node;
+  const table = (some) => el("table", node.properties, [...(head ? [head] : []), el("tbody", {}, some)]);
+  return el("div", { className: ["table-fold"] }, [
+    table(rows.slice(0, 8)),
+    el("details", { className: ["fold", "fold-rows"], id: nextId() }, [
+      el("summary", {}, [{ type: "text", value: `Show the other ${rows.length - 8} rows` }]),
+      table(rows.slice(8)),
+    ]),
+  ]);
 }
 
 // The text of a ```mermaid block, or null for any other <pre>.
@@ -89,14 +139,20 @@ export default function Markdown({ doc }) {
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
-      rehypePlugins={[rehypeSlug, rehypeSections]}
+      rehypePlugins={[rehypeSlug, [rehypeSections, { toc: Boolean(doc.toc), fold: Boolean(doc.fold) }]]}
       components={{
-        a: ({ href, children }) => {
+        // [Label](https://… "button") on a line of its own: a large call-to-action button.
+        a: ({ href, title, children }) => {
           // A relative link to a file beside the document (a PDF, an image) opens the file itself.
           const file = typeof href === "string" && /\.(?:pdf|png|jpe?g|gif|webp|svg|mp3|m4a|wav)(?:[?#]|$)/i.test(href);
           const resolved = file ? resolveMediaSrc(href, dir) : resolveMarkdownHref(href, dir);
           const external = /^https?:\/\//i.test(resolved);
-          return <a href={resolved} {...(external ? { target: "_blank", rel: "noreferrer" } : {})}>{children}</a>;
+          const button = title === "button";
+          return (
+            <a href={resolved} className={button ? "markdown-button" : undefined} title={button ? undefined : title} {...(external ? { target: "_blank", rel: "noreferrer" } : {})}>
+              {children}{button && external && <span aria-hidden="true"> ↗</span>}
+            </a>
+          );
         },
         img: ({ src, alt }) => {
           const resolved = resolveMediaSrc(src, dir);
@@ -106,7 +162,12 @@ export default function Markdown({ doc }) {
           const source = mermaidSource(node);
           return source === null ? <pre>{children}</pre> : <Diagram source={source} />;
         },
-        p: ({ node, children }) => node?.children?.length === 1 && node.children[0]?.tagName === "img" ? <div className="media-paragraph">{children}</div> : <p>{children}</p>,
+        p: ({ node, children }) => {
+          const only = node?.children?.length === 1 ? node.children[0] : null;
+          if (only?.tagName === "img") return <div className="media-paragraph">{children}</div>;
+          if (only?.tagName === "a" && only.properties?.title === "button") return <div className="button-paragraph">{children}</div>;
+          return <p>{children}</p>;
+        },
       }}
     >
       {body}

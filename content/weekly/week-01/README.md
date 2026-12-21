@@ -1,15 +1,21 @@
 ---
 title: Week 1
 eyebrow: Weekly Work
-# The topic of the week, shown on its card and under the title.
-subtitle: ""
-description: ""
+subtitle: "A comic strip, a Suno song, and the studio"
+description: "My first experiments: an AI comic strip and song about where I'm from, and a \"What's in my bag\" shoot in the studio."
 order: 1
-# Remove this line once the week is filled in.
-status: Coming soon
-# Links: the Google Doc (share it "anyone with the link" so it previews here), the video (YouTube, Vimeo, or Google
-# Drive), and the repo. Leave any of them empty.
-doc: ""
+doc: "https://docs.google.com/document/d/1or_AYnrbPXUTc6UBJniSy-fqrfwzvjMopLZTiXhamv4/edit?usp=sharing"
 video: ""
 repo: ""
+reflection:
+  - title: "Part 1"
+    href: "https://drive.google.com/file/d/1e6M_thYQoFxRrTyPpPNxHop9iY_O1eFA/view?usp=sharing"
+  - title: "Part 2"
+    href: "https://drive.google.com/file/d/1YFUjtxHCbRGzrgHHnoneudPrmFRx0d34/view?usp=sharing"
+  - title: "Part 3"
+    href: "https://drive.google.com/file/d/1fbRwS-_s2mNw2RggJVLtikKGBSDJb_oR/view?usp=sharing"
 ---
+
+![Comic strip](_images/comic-strip.png)
+
+[Listen to my song on Suno](https://suno.com/s/ew0CAYc44BusV19e "button")

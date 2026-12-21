@@ -1,15 +1,15 @@
 ---
 title: Week 2
 eyebrow: Weekly Work
-# The topic of the week, shown on its card and under the title.
-subtitle: ""
-description: ""
+subtitle: "Practice talking to Claude"
+description: "Talking with Claude in voice mode, then running the conversation again from its transcript."
 order: 2
-# Remove this line once the week is filled in.
-status: Coming soon
-# Links: the Google Doc (share it "anyone with the link" so it previews here), the video (YouTube, Vimeo, or Google
-# Drive), and the repo. Leave any of them empty.
 doc: ""
-video: ""
+video: "https://drive.google.com/file/d/12kzmOfgDN1sxEtwU9n683OY6COz2LnAo/view?usp=sharing"
 repo: ""
+links:
+  - title: "Assignment (PDF)"
+    href: "/media/weekly/week-02/_files/weekly-assignment-2.pdf"
 ---
+
+![Weekly Assignment 2](_files/weekly-assignment-2.pdf)

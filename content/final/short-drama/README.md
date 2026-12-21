@@ -36,6 +36,8 @@ chart:
         - The AI influencer section and Higgsfield's other features
         - More anime styles
         - A story process that goes from web novel to web comic to drama, the way novels become movies. The web novel makes sure the story is good, the web comic makes sure the visuals look good, and the drama adds the sound, the 3D-ness and the movement at the very end
+# The picture on its card on the Final Projects page, under the title and subtitle.
+cover: _images/card-cover.jpg
 ---
 I continued the story from my midterm as a new series. Oliver is a struggling artist who signs a contract in blood with a magical creature, Des, hidden in his grandad's attic. Now whatever he draws comes to life. At Harvey, the hunter academy, he's ranked F on his first day, and his new roommate, Adrian, wants nothing to do with him.
 

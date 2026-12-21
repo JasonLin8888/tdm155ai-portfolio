@@ -1,5 +1,5 @@
 ---
-title: Project 2
+title: Midterm Project
 kicker: "TDM 155AI · Midterm · Fall 2026"
 tagline: "A short drama, made with AI"
 subtitle: An AI short drama

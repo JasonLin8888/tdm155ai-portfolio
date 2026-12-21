@@ -1,15 +1,13 @@
 ---
 title: Week 6
 eyebrow: Weekly Work
-# The topic of the week, shown on its card and under the title.
-subtitle: ""
-description: ""
+subtitle: "Learning a skill: character sheets"
+description: "Practicing character sheets for my AI shorts, starting with a mascot."
 order: 6
-# Remove this line once the week is filled in.
-status: Coming soon
-# Links: the Google Doc (share it "anyone with the link" so it previews here), the video (YouTube, Vimeo, or Google
-# Drive), and the repo. Leave any of them empty.
-doc: ""
-video: ""
+doc: "https://docs.google.com/document/d/10Bx1GODoJpUZff1H3J1-CUVwOwBAcLTnPye9DnTLAEY/edit?usp=sharing"
+video: "https://drive.google.com/file/d/17kcmwr3YgwMTKOdN9LXhSDHRRimuaGHx/view?usp=sharing"
 repo: ""
+links:
+  - title: "Media inspiration board"
+    href: "https://docs.google.com/document/d/17gIm47t000_5_PasGklTHhs3f8hmvAtOcnp2sxa1ZIo/edit?usp=sharing"
 ---

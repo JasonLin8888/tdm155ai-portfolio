@@ -1,15 +1,13 @@
 ---
 title: Week 5
 eyebrow: Weekly Work
-# The topic of the week, shown on its card and under the title.
-subtitle: ""
-description: ""
+subtitle: "Finding project inspiration"
+description: "A first draft of the story with Claude, and the problems I noticed in AI shorts."
 order: 5
-# Remove this line once the week is filled in.
-status: Coming soon
-# Links: the Google Doc (share it "anyone with the link" so it previews here), the video (YouTube, Vimeo, or Google
-# Drive), and the repo. Leave any of them empty.
-doc: ""
-video: ""
+doc: "https://docs.google.com/document/d/1-uPSWRjEaZ-6ZulI2KgYycfIzyIeZlI8hmlpceSk-TM/edit?usp=sharing"
+video: "https://drive.google.com/file/d/1-iQ8sQEMw9pShrNgOMrW-0qYauB42fdq/view?usp=sharing"
 repo: ""
+links:
+  - title: "Media inspiration board"
+    href: "https://docs.google.com/document/d/17gIm47t000_5_PasGklTHhs3f8hmvAtOcnp2sxa1ZIo/edit?usp=sharing"
 ---
