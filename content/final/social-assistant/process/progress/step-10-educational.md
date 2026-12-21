@@ -73,6 +73,10 @@ Each stage is saved as it finishes, so a stopped job picks up where it left off.
 
 ![Source cards in a Roman aqueducts video, the Opera House reveal photo, and a touchscreen taken apart layer by layer](_images/m9-pictures.jpg)
 
+**The Toy diorama look (built).** The second look is a 3D cutaway rendered in Blender, a free 3D program. Claude writes the scene as code from the plan: the ground cut open to show its layers, the pond being dug, lined, pumped and planted, people and animals. Then it looks at stills of its own scene and fixes what doesn't read. The camera moves in on whatever changes in each round. The captions, labels, dings, voice and music are the same as in Blueprint. It's slow: about an hour and a half for a one-minute video at full quality, or about 40 minutes for a draft. Because it takes so long, it picks up where it left off if my Mac sleeps or the job stops, and I tested both. It only keeps rendering while my Mac is plugged in.
+
+![The Toy diorama look: water soaking away through loose soil, algae, the pump, and the finished pond](_images/m9-diorama.jpg)
+
 **Also new.**
 - A narrator voice tuned to sound like the explainer voice I liked. It lands within a few hertz of it in pitch and pace, using one of the built-in voices with delivery instructions.
 - Sound cues: music that stays muffled until the reveal, a ding on each named term, and a riser and impact for the reveal.
