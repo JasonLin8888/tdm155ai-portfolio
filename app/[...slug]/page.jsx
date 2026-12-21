@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getEntries, getEntry, getWalk } from "../../lib/content.mjs";
+import { WALK_DEPTH, getEntries, getEntry, getWalk } from "../../lib/content.mjs";
 import { CardGrid, Reflection, Resources, VideoFrame } from "../components/Blocks.jsx";
 import { DetourPager } from "../components/Detour.jsx";
 import { SiteFooter, SiteHeader } from "../components/Chrome.jsx";
@@ -31,9 +31,9 @@ function Breadcrumbs({ trail, title }) {
   );
 }
 
-function FolderList({ folder, items, plain = false }) {
+function FolderList({ folder, items, plain = false, noThumbs = false }) {
   if (!items.length) return null;
-  const thumbs = items.some((item) => item.thumb);
+  const thumbs = !noThumbs && items.some((item) => item.thumb);
   return (
     <nav className={`document-list${plain ? " document-list-plain" : ""}${thumbs ? " document-list-thumbs" : ""}`} aria-label={`In ${folder.title}`}>
       {items.map((item, index) => (
@@ -110,7 +110,7 @@ function ProjectMap({ entry }) {
 
 // Inside a project: where you are. The project, its parts (yours marked), and your place in it.
 async function ProjectBar({ slug }) {
-  const walk = await getWalk();
+  const walk = await getWalk({ all: true });
   const stop = walk.find((item) => item.entry.slug === slug);
   if (!stop?.project || stop.project.slug === slug) return null;
   const project = walk.find((item) => item.entry.slug === stop.project.slug).entry;
@@ -174,7 +174,20 @@ function PagerLink({ here, there, direction }) {
 async function Pager({ slug }) {
   const walk = await getWalk();
   const index = walk.findIndex((stop) => stop.entry.slug === slug);
-  if (index < 0) return null;
+  if (index < 0) {
+    // Off the walk (a page inside an Inspiration, a Process, …): the only button goes back. To the page it's in, unless
+    // you came from a link somewhere else, in which case DetourPager takes you back to that spot instead.
+    const parent = (await getWalk({ all: true })).find((stop) => stop.entry.slug === slug.split("/").slice(0, -1).join("/"))?.entry;
+    if (!parent) return null;
+    return (
+      <nav className="pager pager-detour" aria-label="Back">
+        <Link className="pager-link pager-back" href={parent.href}>
+          <span className="eyebrow">← Back to</span>
+          <strong>{parent.title}</strong>
+        </Link>
+      </nav>
+    );
+  }
   const here = walk[index];
   const previous = walk[index - 1] || home;
   const next = walk[index + 1] || home;
@@ -237,7 +250,7 @@ function ProjectPage({ entry, trail }) {
         <ProjectMap entry={entry} />
         {entry.docs.length > 0 && <div className="project-docs"><FolderList folder={entry} items={entry.docs} /></div>}
       </section>
-      <div className="project-pager"><DetourPager><Pager slug={entry.slug} /></DetourPager></div>
+      <div className="project-pager"><DetourPager offWalk={entry.slug.split("/").length > WALK_DEPTH}><Pager slug={entry.slug} /></DetourPager></div>
     </main>
   );
 }
@@ -275,12 +288,12 @@ export default async function EntryPage({ params }) {
         {entry.kind === "folder" && (cards ? (
           <>
             <CardGrid items={entry.folders} numbering={entry.slug === "weekly" ? "week" : "roman"} label={`In ${entry.title}`} />
-            {entry.docs.length > 0 && <FolderList folder={entry} items={entry.docs} plain />}
+            {entry.docs.length > 0 && <FolderList folder={entry} items={entry.docs} plain noThumbs />}
           </>
         ) : (
           <FolderList folder={entry} items={[...entry.folders, ...entry.docs]} />
         ))}
-        <DetourPager><Pager slug={entry.slug} /></DetourPager>
+        <DetourPager offWalk={entry.slug.split("/").length > WALK_DEPTH}><Pager slug={entry.slug} /></DetourPager>
       </main>
       <SiteFooter />
     </>
