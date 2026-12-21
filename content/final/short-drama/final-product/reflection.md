@@ -122,6 +122,15 @@ After watching tutorial videos on making viral Claude animation content, I wish 
 
 I also wish I had finished Higgsfield Academy and given myself more time to practice AI video generation.
 
+## Lip movement during narration
+
+Writing "internal monologue" and "his lips don't move" in the prompt isn't enough to stop the model from making his lips move. In Episode 2, shot 4, Oliver's thought "I thought this guy hates me" came out sounding spoken, so the line was turned quieter in the edit to make it feel more like a thought.
+
+## Notes from Episode 2
+
+- In shot 4, I wanted there to be a few more students when Oliver walked into the room. I also don't think it was super obvious that the "Aw, great" was directed at Professor Marsh.
+- In shot 6, I don't like how short they made Adrian. They kind of reversed roles: Oliver is supposed to be leaning more towards the twink side, and Adrian is supposed to be a big friendly giant. I'll have to remember to keep this in mind for future prompts.
+
 ## What I liked and what I didn't
 
 | What I liked | What I didn't like |
