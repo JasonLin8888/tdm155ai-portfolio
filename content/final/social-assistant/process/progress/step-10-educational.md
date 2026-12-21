@@ -77,6 +77,21 @@ Each stage is saved as it finishes, so a stopped job picks up where it left off.
 
 ![The Toy diorama look: water soaking away through loose soil, algae, the pump, and the finished pond](_images/m9-diorama.jpg)
 
+**Two more looks and two more formats.** Both new looks come from the same Blender kit as the Toy diorama, so Claude writes them the same way:
+- **White model:** an architect's all-white model. Every material turns matte white, the soil layers turn light grey, and only the water stays teal. The shapes have to carry the picture, and the camera circles slowly above it.
+- **Studio product:** one object on a dark studio backdrop, with brushed metal, glossy plastic and a blurred background. It can come apart into an exploded view and go back together. In a short test, Claude built and checked a click pen in about two minutes.
+
+The two new formats:
+- **What if:** "What happens if lightning hits your plane?" Each round gets one step worse, and a real safety system answers it.
+- **Modern product:** a Build it that follows the real history of a product up to the one in your home.
+
+Some fixes came out of the earlier tests:
+- The diorama's last shot now fills the screen instead of leaving the pond small in an empty frame.
+- The Blueprint camera keeps to parts that are near each other.
+- A finished video's 3D frames are packed into a small file instead of taking up 1 to 3 GB.
+
+![The tighter Toy diorama ending, the same pond as a White model, and a pen in the Studio product look, taken apart and put back together](_images/m9-looks.jpg)
+
 **Also new.**
 - A narrator voice tuned to sound like the explainer voice I liked. It lands within a few hertz of it in pitch and pace, using one of the built-in voices with delivery instructions.
 - Sound cues: music that stays muffled until the reveal, a ding on each named term, and a riser and impact for the reveal.
