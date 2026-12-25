@@ -9,6 +9,7 @@ Every decision about the app, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 25 | Talking clips get a hook check: Claude says whether each clip already opens on a good spoken hook, and if not, suggests one. I can film that hook on my phone (in the app or upload it afterwards) and the app adds it to the start of the clip. To be designed before it's built |
 | Dec 21 | Run one AI agent at a time from now on. Running two or three at once to build faster used up my usage limit within a few hours |
 | Dec 21 | Publish the portfolio through this project's own branch. Each of my three final projects has a branch, and a separate session merges them into the site |
 | Dec 21 | Pictures in educational videos come only from licence-checked sources (public domain, CC BY, CC BY-SA), credited on screen and in the caption. A source card has to show the actual thing the video talks about, or it isn't used |
