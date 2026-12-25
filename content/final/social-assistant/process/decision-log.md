@@ -9,6 +9,8 @@ Every decision about the app, newest first. This page is updated as I work.
 
 | Date | Decision |
 | --- | --- |
+| Dec 25 | Filmed hooks, built with Claude's suggested defaults: Claude checks each clip's first spoken line and suggests a better one in my own words when it's weak. I film it in the app with the line on screen, or upload a take, and choose whether it goes before the clip's opening or replaces it. The on-screen hook text stays, timed over the filmed hook |
+| Dec 25 | Talking clips get the editing they were missing: every clip's sound is levelled (with my own louder or quieter setting), punch-in zooms at the cuts that a creator can turn off or tone down, and photos timed to what I'm saying, either my own uploads or ones the app finds in licence-checked archives. Music stays something I add in Instagram, with a suggestion of what to search for |
 | Dec 25 | Talking clips get a hook check: Claude says whether each clip already opens on a good spoken hook, and if not, suggests one. I can film that hook on my phone (in the app or upload it afterwards) and the app adds it to the start of the clip. To be designed before it's built |
 | Dec 21 | Run one AI agent at a time from now on. Running two or three at once to build faster used up my usage limit within a few hours |
 | Dec 21 | Publish the portfolio through this project's own branch. Each of my three final projects has a branch, and a separate session merges them into the site |
