@@ -38,4 +38,4 @@ Coming soon.
 
 ## What I didn't like
 
-Coming soon.
+MediaPipe struggled with a whole group of dancers, but when only one person was standing front and center, it was really good.
